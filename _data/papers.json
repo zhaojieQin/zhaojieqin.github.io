@@ -1,5 +1,43 @@
 [
   {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Modeling Cloud Condensation Nuclei and Cloud Droplets Over China's Marginal Seas Using WRF‐Chem: Effects of Competitive Aerosol Activation",
+    "doi": "10.1029/2026jd047322",
+    "url": "https://doi.org/10.1029/2026jd047322",
+    "abstract": "Abstract Cloud condensation nuclei (CCN) link aerosols to cloud formation, yet their simulation remains substantially biased. This study used WRF‐Chem to simulate particle number size distributions (PNSD), CCN number concentration ( N CCN ), and cloud droplet number concentration ( N d ) during a cruise over the Yellow and Bohai Seas in December 2019. While PM 2.5 composition and PNSD were reasonably reproduced, the default CCN diagnostic markedly overestimated N CCN , approaching a factor of two at 0.6% supersaturation (SS). Implementing a size‐resolved CCN calculation that accounts for competition for water vapor during activation improved N CCN simulations, yielding nearly unbiased regression slopes of 0.98 and 1.15 at 0.2% and 0.6% SS, respectively. Accounting for competitive activatio…",
+    "authors": "Xing Wei, Xianda Gong, Yuzhong Zhang, Ling Li et al.",
+    "published": "2026-11-28",
+    "keywords_matched": [
+      "WRF",
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Convective Available Potential Energy and the Diurnal Timing of Indian Summer Monsoon Rainfall",
+    "doi": "10.1029/2026jd047878",
+    "url": "https://doi.org/10.1029/2026jd047878",
+    "abstract": "Abstract The diurnal variation of rainfall is modulated by convective instability, location‐specific features and large‐scale dynamics. Understanding the phase relationship between convective available potential energy (CAPE, seen as a proxy for convective instability) and rainfall remains a challenging but important problem. Using 22 years (2000–2021) of reanalysis‐derived surface CAPE and satellite precipitation during June–September, this study investigates the diurnal CAPE‐precipitation relationship over Indian region on rainy days. Diurnal phases of precipitation initiation and peak are investigated. Over land, CAPE peaks around 1130–1430 local solar time. Precipitation peaks around 1530–2030 local solar time over the plain regions, consistent with surface‐heating driven convection. I…",
+    "authors": "Thanangka Chutia, Arindam Chakraborty, G. S. Bhat",
+    "published": "2026-11-28",
+    "keywords_matched": [
+      "diurnal variation",
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Deuterium Excess of Evapotranspiration Measured Over an Evergreen Coniferous Forest",
+    "doi": "10.1029/2026jd047950",
+    "url": "https://doi.org/10.1029/2026jd047950",
+    "abstract": "Abstract Deuterium excess of ecosystem‐scale evapotranspiration ( d ET ) provides information on evapotranspiration (ET) partitioning and water‐cycle processes. To date, experimental data on d ET are scarce. This study reported the results of near‐continuous, in situ observation of d ET in an evergreen coniferous forest over 4.5 years. The objectives were to characterize d ET variability at diurnal, monthly and seasonal time scales, assess its relationship with ecosystem water pools, and test the hypothesis that d ET is negatively correlated with transpiration fraction (T/ET). Results show robust diurnal cycles in d ET , with higher values during daytime and lower values at night. Higher d ET values in the early afternoon coincided with increased vapor deuterium excess, indicating the domi…",
+    "authors": "Wei Xiao, Jingzheng Xu, Le Xin, Xuefa Wen et al.",
+    "published": "2026-11-28",
+    "keywords_matched": [
+      "diurnal cycle"
+    ]
+  },
+  {
     "journal": "Geoscientific Model Development",
     "title": "Joint Bayesian calibration of frontal ablation and climatic mass balance in global glacier models (PyGEM-OGGM-SERMeQ v1.0)",
     "doi": "10.5194/gmd-19-11389-2026",
@@ -6132,44 +6170,6 @@
     "keywords_matched": [
       "turbulence",
       "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Wettability-induced asymmetry in interfacial particle trapping in turbulent oil–water emulsions",
-    "doi": "10.1017/jfm.2026.11959",
-    "url": "https://doi.org/10.1017/jfm.2026.11959",
-    "abstract": "We investigate the role of particle wettability in interfacial trapping by oil drops in a turbulent oil–water emulsion, using interface-resolved numerical simulations that account for turbulence, interface deformation, and particle–interface interactions. Using this framework, we characterise the trapping efficiency of hydrophilic, neutrally wetting and lipophilic particles. The oil–water interface is described by a phase-field method, while particle motion is resolved through a Lagrangian approach that accounts for both interfacial adhesion and wettability effects, enabling the direct simulation of asymmetric particle capture under turbulent conditions. Our results show a pronounced asymmetry in trapping efficiency with respect to neutral wetting, with a maximum attained for lipophilic pa…",
-    "authors": "Umberto Baù, Domenico Zaza, Alessio Roccon, Alfredo Soldati",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "turbulence",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Interfacial instabilities and thermo-hydrodynamic mechanisms in high-temperature vapour-ventilated supercavitation",
-    "doi": "10.1017/jfm.2026.11897",
-    "url": "https://doi.org/10.1017/jfm.2026.11897",
-    "abstract": "This study experimentally investigates the interfacial instabilities and thermo-hydrodynamic mechanisms of supercavities ventilated by high-temperature condensable vapour. Using high-speed imaging with an AI-based segmentation model, we establish a flow regime map that delineates the supercavitation envelope, identifying a distinct rough supercavity regime associated with the interaction between phase change and turbulence. A key finding is the non-monotonic cavity-length response of condensable vapour ventilation, in which high-flow regression is governed by a condensation-assisted source–sink imbalance, and differs mechanistically from the leakage/closure response observed in air ventilation. Specifically, condensation-induced mass loss acts as an internal sink that can exceed the vapour…",
-    "authors": "Chunhao Liu, Chengwang Xiong, Shiping Wang, A-Man Zhang et al.",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "turbulence",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "The effects of aspect ratio on flow states and heat transport in vertical convection",
-    "doi": "10.1017/jfm.2026.11926",
-    "url": "https://doi.org/10.1017/jfm.2026.11926",
-    "abstract": "We present direct numerical simulations of two-dimensional vertical convection (VC) to investigate how the aspect ratio upper A A $A$ influences the evolution of flow states and heat transport. The study covers a Rayleigh number range of 10 Superscript 7 Baseline less than or equals italic Ra Subscript upper H Baseline less than or equals 10 Superscript 11 10 7 ≤ Ra H ≤ 10 11 $10^{7}\\le \\textit{Ra}_H \\le 10^{11}$ at a fixed Prandtl number of italic probability equals 1 Pr = 1 $\\textit{Pr}=1$ with upper A A $A$ varying in the range of 1 divided by 50 less than or equals upper A less than or equals 8 1 / 50 ≤ A ≤ 8 $1/50\\le A \\le 8$ . It is found that, for a fixed value of upper A A $A$ , the flow evolves from steady convection to periodic oscillations, chaotic flows and finally turbulence a…",
-    "authors": "Ning Wei, Jing-Zhi Gao, Yi-Chao Xie",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "turbulence"
     ]
   }
 ]
