@@ -1,5 +1,41 @@
 [
   {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Experimental observation of bifractality for area-integrated passive scalar fluctuations in turbulent pipe flow",
+    "doi": "10.1017/jfm.2026.12360",
+    "url": "https://doi.org/10.1017/jfm.2026.12360",
+    "abstract": "Scalar turbulence has been evidenced to display multifractality, complicating fundamental understanding and flow modelling. Recent studies demonstrate that the area integral of vorticity fluctuations gives approximate bifractal statistics, simplifying the problem description. In this study, we examine the area-integrated passive scalar fluctuations. The data are from passive scalar mixing in experiments of turbulent pipe flow (at a Schmidt number of 2000 2000 $2000$ ). We show that the ansatz of area rule, which was originally derived for velocity circulation, approximately holds in both the viscous-convective (VCR) and inertial-convective (ICR) ranges for passive scalar turbulence by replacing vorticity fluctuations with scalar fluctuations. In both convective ranges, the area-integrated …",
+    "authors": "Huixin Li, Jin-Han Xie, Guowei He, Duo Xu",
+    "published": "2026-11-30",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Geoscientific Model Development",
+    "title": "A raster–vector framework for multi-scale hydrological–hydraulic modeling across large domains",
+    "doi": "10.5194/gmd-19-11419-2026",
+    "url": "https://doi.org/10.5194/gmd-19-11419-2026",
+    "abstract": "Hydrological models are widely used for large-scale flood modeling but typically rely on simplified routing schemes and a grid-based discretization that poorly capture river flow dynamics and geometry. Conversely, hydraulic models enable more accurate representation of flow dynamics through physically based routing schemes and vector-based geometry, but their application to large domains is constrained by significant parametrization challenges. Bridging these limitations requires integrated hydrological–hydraulic (H&amp;H) modeling approaches capable of reconciling the spatial scale and structural mismatch between the two models while ensuring seamless coupling and computational efficiency for large-scale applications. We present an integrated raster–vector H&amp;H modeling framework that …",
+    "authors": "Mohamed Amine Berkaoui, Mohamed Saadi, François Colleoni, Ngo Nghi Truyen Huynh et al.",
+    "published": "2026-11-30",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Modulation of the Western Pacific Subtropical High Three‐Dimensional Structure by FY‐4B AGRI Assimilation and Its Impact on Typhoon Bebinca (2024) Track",
+    "doi": "10.1029/2026jd047713",
+    "url": "https://doi.org/10.1029/2026jd047713",
+    "abstract": "Abstract This study investigates the mechanism by which assimilating clear‐sky radiance (CSR) from the FY‐4B Advanced Geostationary Radiation Imager (AGRI) improves the forecast of Typhoon Bebinca (2024) through adjustment of the Western Pacific Subtropical High (WPSH). Seven parallel experiments are designed to evaluate how AGRI CSR assimilation affects the three‐dimensional (3D) structure simulation of WPSH and the typhoon track forecasting, as well as the sensitivity to different channel combinations. Results show that assimilating AGRI CSR improves the 3D structure of the WPSH and the steering flow by adjusting temperature and wind fields between 400 and 700 hPa. The thermal adjustment forces a dynamical response that reconfigures the WPSH, thereby establishing a more southerly steerin…",
+    "authors": "Lan Xu, Ruojing Yan, Juanjuan Liu, Shenming Fu et al.",
+    "published": "2026-11-29",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
     "journal": "Journal of Geophysical Research: Atmospheres",
     "title": "Modeling Cloud Condensation Nuclei and Cloud Droplets Over China's Marginal Seas Using WRF‐Chem: Effects of Competitive Aerosol Activation",
     "doi": "10.1029/2026jd047322",
@@ -293,6 +329,55 @@
       "turbulence",
       "ABL",
       "tidal"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "A spherical multipole expansion of acoustic analogy for propeller noise",
+    "doi": "10.1017/jfm.2026.12271",
+    "url": "https://doi.org/10.1017/jfm.2026.12271",
+    "abstract": "This work develops a spherical-multipole expansion of the surface terms of an acoustic-analogy formulation, for the prediction of tonal noise from rotating propellers. The acoustic field is expressed through spherical multipoles, which separate source integrals from the observer dependence. This decoupling leads to computational efficiency: once the multipole coefficients are computed from blade geometry and aerodynamics, the sound field at any observer location is obtained by a simple evaluation of spherical harmonics and radial propagation factors, avoiding repeated integrations for each observer point. Moreover, this enables a straightforward radiated power calculation, without resorting to far-field pressure integrals. For hovering subsonic propellers, the results show a rapid converge…",
+    "authors": "Felice Fruncillo, Paolo Luchini, Flavio Giannetti",
+    "published": "2026-11-25",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Wave–current interaction over vortex ripples: skimming behaviour and enhanced apparent roughness for the current",
+    "doi": "10.1017/jfm.2026.12317",
+    "url": "https://doi.org/10.1017/jfm.2026.12317",
+    "abstract": "Wave–current interaction over vortex ripples generates spanwise coherent vortices (SCVs) that modulate near-bed momentum exchange, yet most engineering models represent ripples only through a physical roughness. We analyse flow measurements from an oscillating water tunnel over fixed vortex ripples to identify how SCV dynamics alters the current profile, and the stress and pressure balances. Two wave conditions were selected such that the orbital excursion remained comparable to the ripple length scale, with the combined flows spanning conditions from wave-dominated flow to comparable wave and current velocities. We show that wave forcing enlarges the mean lee-side separation zone and can lift the overlying current away from the trough, yielding a skimming mean flow in which the trough is …",
+    "authors": "Jing Yuan, Yiheng Ji",
+    "published": "2026-11-25",
+    "keywords_matched": [
+      "ABL",
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "On the role of inertia and self-sustaining mechanism in two-dimensional elasto-inertial turbulence",
+    "doi": "10.1017/jfm.2026.12325",
+    "url": "https://doi.org/10.1017/jfm.2026.12325",
+    "abstract": "Elasto-inertial turbulence (EIT) is primarily driven by polymer elasticity, yet the modulating role of fluid inertia is non-negligible and remains unclear. To investigate the role of inertia, we perform direct numerical simulations of two-dimensional (2-D) EIT in channel flow over a wide range of Reynolds numbers ( italic Re Re $\\textit{Re}$ ) and Weissenberg numbers ( italic Wi Wi $\\textit{Wi}$ ). Increasing inertia intensifies the overall velocity fluctuations and polymer extension, fragments vortical structures, and shifts the principal dynamical activity wallward. The peak locations of polymer-turbulent kinetic energy (TKE) energy exchange and nonlinear elastic stress follow y Superscript plus Baseline proportional to italic Re Subscript tau Superscript 0.1 y + ∝ Re τ 0.1 $y^+\\propto \\…",
+    "authors": "Haotian Cheng, Hongna Zhang, Wenhua Zhang, Yuke Li et al.",
+    "published": "2026-11-25",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "A real-variable unidirectional reduction of deep-water gravity waves",
+    "doi": "10.1017/jfm.2026.12307",
+    "url": "https://doi.org/10.1017/jfm.2026.12307",
+    "abstract": "A unidirectional reduction of the deep-water surface gravity-wave problem is derived in physical space using real variables. By employing a near-identity canonical transformation, cubic interactions are eliminated from the Hamiltonian, resulting in a bidirectional system analogous to the one-dimensional Zakharov equation. An exact factorisation of the linear dynamics then selects the rightward-propagating branch, which is carried to second order in the wave steepness, yielding a single non-local evolution equation with full linear dispersion. The model admits an exact monochromatic solution whose reconstructed surface elevation is the third-order Stokes wave, and a multiple-scales analysis recovers the Dysthe envelope equation complete with its non-local mean-flow term. The equation also a…",
+    "authors": "Päivo Simson",
+    "published": "2026-11-25",
+    "keywords_matched": [
+      "ABL"
     ]
   },
   {
@@ -6082,93 +6167,6 @@
     "authors": "Ke Wu, Hengxiang Jin, Mingjian Yin, Hongxian Li et al.",
     "published": "2026-09-01",
     "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Experimental investigation of wave elevation and velocity evolution for a solitary wave passing a submerged spherical-cap topography",
-    "doi": "10.1063/5.0339977",
-    "url": "https://doi.org/10.1063/5.0339977",
-    "abstract": "This study investigates the free-surface elevation and underlying velocity fields of a tsunami-like solitary wave propagating over a submerged spherical-cap topography, aiming to explore the physical connection between wave amplification and three-dimensional flow reorganization. An array of wave gauges is deployed to capture the spatiotemporal evolution of the free-surface elevation over a wide range of incident wave heights and submergence depths. A three-dimensional breaking criterion is established, indicating that the classical two-dimensional breaking condition cannot be directly applied because lateral energy redistribution alters the local wave-energy accumulation. The topography further induces pronounced lee-side wave focusing through the combined effects of shoaling, refraction,…",
-    "authors": "Zeyu Mu, Siyan Li, Qian Wang, Hanyu Sun et al.",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Thermal flows with moving boundaries via adaptive Cartesian grid discrete unified gas kinetic scheme",
-    "doi": "10.1063/5.0346074",
-    "url": "https://doi.org/10.1063/5.0346074",
-    "abstract": "In recent years, the discrete unified gas kinetic scheme (DUGKS) has attracted considerable attention and demonstrated remarkable potential in the simulation of a wide range of challenging multi-scale flow problems. Nevertheless, the majority of existing studies remain confined to uniform rectangular grids. Although certain recent works have explored static non-uniform grid configurations, their capacity to efficiently handle unsteady problems is still limited. To overcome this limitation, the present work proposes an adaptive Cartesian grid (ACG) strategy within the DUGKS framework. A refinement criterion based on local vortex intensity is employed. The mesh is refined in regions where the local vortex indicator exceeds a prescribed upper threshold, and coarsened in regions where it falls…",
-    "authors": "Tingting Tang, Shi Tao, Zhiyong Li, Hao Wu et al.",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "ABL",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Investigation of convection velocities of three velocity components and scalars in the atmospheric boundary layer",
-    "doi": "10.1063/5.0339230",
-    "url": "https://doi.org/10.1063/5.0339230",
-    "abstract": "In this study, a dataset of synchronously measured wind speed, temperature, and relative humidity acquired by an unmanned aerial vehicle array at multiple streamwise locations is employed to investigate the convection velocities of three velocity components, temperature, and relative humidity in the atmospheric boundary layer at heights up to 150 m. Results show that the global convection velocities of the streamwise (Ucu), spanwise (Ucv), and vertical (Ucw) wind speed components, as well as temperature (Uct) and relative humidity (Uch), are statistically slightly larger than the local mean velocity (U). Statistical analysis of the ratios between each convection velocity and the U reveals that the convection velocities of three velocity components and scalars are roughly 10% higher than U.…",
-    "authors": "Guowen Han, Zhilin Huang, Fangfang Yue, Xiaobin Zhang",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "atmospheric boundary layer"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Wake phase interference for passive self-damping of pressure fluctuations in a negative curvature valve",
-    "doi": "10.1063/5.0343688",
-    "url": "https://doi.org/10.1063/5.0343688",
-    "abstract": "Passive control of pressure fluctuations in internal flows is of fundamental interest in stability-sensitive hydraulic and transport systems. This study develops a phase-based concept for understanding passive filtering effects arising from wake-forcing interaction. Specifically, the analysis demonstrates that downstream pressure modulation is governed by amplitude-phase coupling within the wake, rather than by vortex intensity alone. On this basis, a theoretical criterion is derived to distinguish regimes of attenuation and amplification, thereby identifying vortex strength, phase separation, and modal coherence as the key controlling parameters. To validate the proposed criterion, a spherical check valve and several concave modifications are examined as a representative configuration. Th…",
-    "authors": "Feiyao Huang, Yaran Chang, Xiangdong Liu, Guanqiu Hao",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "wake",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Pancake-shaped turbulence with strong near-wall compression in separation-induced transition",
-    "doi": "10.1063/5.0344691",
-    "url": "https://doi.org/10.1063/5.0344691",
-    "abstract": "This study identifies pancake-shaped turbulence in the near-wall region within a laminar separation bubble over the National Advisory Committee for Aeronautics (NACA) 0012 airfoil at low Reynolds numbers, which occurs only in moderate-to-high subsonic regimes and a limited low-Reynolds-number range. This turbulence is dominated by wall-normal limiting compression within the viscous sublayer and part of the buffer layer. It exhibits a limiting symmetric, pancake-shaped structure with strong compressive characteristics, distinct from the conventional separation-induced transition and the near-wall quasi-two-component turbulence. As the separated flow approaches the wall, the wall-normal Reynolds stress is compressed, and the spanwise and streamwise Reynolds stresses reach nearly equal magnit…",
-    "authors": "Wei Wei, Xuesong Li, Xiaodong Ren, Chunwei Gu",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Global linear stability analysis framework for supercritical fluid flows",
-    "doi": "10.1017/jfm.2026.11934",
-    "url": "https://doi.org/10.1017/jfm.2026.11934",
-    "abstract": "Supercritical fluid flows exhibit complex dynamics and stability characteristics because of drastic thermophysical property variations across the pseudo-boiling line. Conventional stability analysis methods, primarily developed for ideal gases at low pressures, cannot be directly applied to supercritical flows. The present study establishes a unified framework of global linear stability analysis (GLSA) suitable for supercritical fluid flows for the first time. The framework incorporates real-fluid effects in terms of a cubic equation of state and detailed treatment of thermodynamic and transport properties, and integrates both energy and species transport equations into the linearised governing equations. For demonstration, the developed GLSA framework is implemented to examine the stabili…",
-    "authors": "Siyu Ding, Longfei Wang, Zikang Weng, Qingzhou Lu et al.",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Universal energy spectrum in decaying quasi-two-dimensional turbulence",
-    "doi": "10.1017/jfm.2026.11971",
-    "url": "https://doi.org/10.1017/jfm.2026.11971",
-    "abstract": "We study experimentally the time evolution of energy and its spectrum in decaying quasi-two-dimensional (quasi-2-D) turbulence with different damping rates gamma γ $\\gamma$ . The thin-layer fluid flow is forced electromagnetically and decays freely after cessation of the forcing. We found that energy does not exhibit an exponential decay associated with linear damping, but an algebraic decay which can be described by a quadratic drag model. This represents the first experimental evidence of the quadratic drag in (quasi-) 2-D turbulence. The energy spectrum upper E left parenthesis k right parenthesis E ( k ) $E(k)$ undergoes two decay stages. In the initial stage, the shape of upper E left parenthesis k right parenthesis E ( k ) $E(k)$ changes with time and is notably dependent on gamma γ …",
-    "authors": "Hang-Yu Zhu, Tian-Yi Pei, Jin-Han Xie, Ke-Qing Xia",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "turbulence",
       "ABL"
     ]
   }
