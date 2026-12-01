@@ -1,5 +1,90 @@
 [
   {
+    "journal": "Physics of Fluids",
+    "title": "Mean-flow redistribution by cabin-mounted vortex generators in a tractor–trailer gap",
+    "doi": "10.1063/5.0354956",
+    "url": "https://doi.org/10.1063/5.0354956",
+    "abstract": "Improving the aerodynamic efficiency of heavy-duty vehicles remains important for reducing fuel consumption and operating emissions. This study investigates boundary-layer-scaled vane-type vortex generators (VGs) mounted on the cabin deflector of a simplified tractor–trailer configuration. Steady Reynolds-averaged Navier–Stokes simulations with the shear-stress transport model were performed in a symmetry half-domain, restricting the analysis to configuration-specific modeled mean-flow responses. The baseline was compared with published tractor–trailer data before three arrays of increasing element height were evaluated. The analysis focuses on VG-induced streamwise vorticity, downstream persistence, near-wall flow response, and associated changes in the modeled mean gap flow and surface-p…",
+    "authors": "Ursina Gnädinger, Roman Fuchs, Francesco Capuano",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Film-forming characteristics of polyacrylonitrile polymer solution in a wiped film evaporator",
+    "doi": "10.1063/5.0350456",
+    "url": "https://doi.org/10.1063/5.0350456",
+    "abstract": "Efficient removal of residual monomers and bubbles is critical for improving the quality of carbon fibers. With its high heat-transfer efficiency, short residence time, and strong adaptability, the wiped film evaporator (WFE) shows great potential for processing polyacrylonitrile (PAN) polymer solutions. Focusing on film formation, the core process of this application, a three-dimensional numerical model was established based on the rheological constitutive equation of PAN solution, the single reference frame method, and the volume of fluid method to investigate film-forming characteristics and transport behavior under various structural and process conditions. The results show that the PAN solution exhibits the coexistence of a continuous wall-adhering liquid film and three-dimensional cu…",
+    "authors": "Mengna Han, Yitian Peng",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Transport equation for unweighted subfilter turbulent kinetic energy in premixed flames",
+    "doi": "10.1063/5.0358668",
+    "url": "https://doi.org/10.1063/5.0358668",
+    "abstract": "To explore the influence of thermal expansion on turbulence in flames, a new transport equation for directly filtered (without density-weighting) subfilter-scale turbulent kinetic energy is derived. In addition to this mathematically exact and generally valid result, the magnitudes of all terms in this transport equation are evaluated by analyzing direct numerical simulation (DNS) data obtained earlier from three statistically stationary and planar, single-step-chemistry, weakly turbulent premixed flames propagating in a box. The major difference between the three flames consists of the density ratio, which is equal to 7.53, 5.0, or 2.5. The obtained results show that although the newly derived transport equation for directly filtered subfilter-scale turbulent kinetic energy involves seven…",
+    "authors": "Vladimir A. Sabelnikov, Shinnosuke Nishiki, Andrei N. Lipatnikov",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Effect of turbulent large-scale structures on wall shear stress under the influence of polymer additives",
+    "doi": "10.1017/jfm.2026.12241",
+    "url": "https://doi.org/10.1017/jfm.2026.12241",
+    "abstract": "Flexible polymers have attracted extensive attention as efficient additives for reducing turbulent energy dissipation and frictional drag in wall-bounded flows. Existing studies have shown that the evolution of turbulent structures and their transition processes vary significantly with the drag reduction rate, and understanding these mechanisms is crucial for developing efficient drag reduction strategies. In this work, we simultaneously measured the streamwise–spanwise ( x x $x$ – z z $z$ ) plane velocity field in the logarithmic layer at y divided by h equals 0.2 y / h = 0.2 $y/h=0.2$ ( y y $y$ is distance from the wall and h h $h$ is channel half-height) using particle image velocimetry (PIV) and the wall shear stress at different spanwise positions via electrochemical sensors with self…",
+    "authors": "Yu Wang, Yoshiyuki Tsuji",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "drag reduction"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Resonant lunar tides of Earth’s core and basal magma ocean",
+    "doi": "10.1017/jfm.2026.12319",
+    "url": "https://doi.org/10.1017/jfm.2026.12319",
+    "abstract": "Earth’s magnetic field is generated by fluid motion in the liquid-metal core and has been active for billions of years. However, prior to the onset of inner-core growth, the sources of mechanical power that drove the geodynamo remain uncertain. During this period, the core may have been overlain by a basal magma ocean (BMO), creating two immiscible fluid layers separated by a density interface, beneath the solid mantle. We develop a theory for lunar tides in this core–BMO system, in which the tidal potential acts on the density contrast between the two layers. The resulting dynamics differs fundamentally from previous models driven by imposed deformation of the core’s bounding envelope. In the inviscid limit, the response transitions from an equilibrium tide to an interfacial gravity wave …",
+    "authors": "Murray B.C. Kiernan, Hamish C.F.C. Hay, David W. Rees Jones, James F.J. Bryson et al.",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "tidal"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "From chaos to order: ultra-high-flux nano water pump via alternating electric field resonance",
+    "doi": "10.1017/jfm.2026.12244",
+    "url": "https://doi.org/10.1017/jfm.2026.12244",
+    "abstract": "Active and directional water transport through nanoscale channels remains challenging because conventional nanofluidic pumping strategies often rely on interfacial electrokinetic effects that are susceptible to ionic and polarisation limitations. Here, we design an alternating electric field (AEF) driven carbon nanotube (CNT) nanopump, and investigate its transport mechanism using molecular dynamics simulations. Unlike conventional electro-osmotic nanopumps, the electrically neutral CNT surface does not induce an electrical double layer, enabling an active pumping mechanism based on confined-water dynamics. Under sub-nanometre confinement, AEF excitation activates resonance-like collective motions of confined water molecules, increasing their kinetic energy, while asymmetric wettability CN…",
+    "authors": "Bowei Zhang, Jie Zhang, Tongjia Zhang, Hongtu Wu et al.",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "A prior- and scale-constrained modelling framework for separated flows using ensemble variational data assimilation and symbolic regression",
+    "doi": "10.1017/jfm.2026.12318",
+    "url": "https://doi.org/10.1017/jfm.2026.12318",
+    "abstract": "Flow separation remains a central challenge in fluid mechanics, governed by complex non-equilibrium flow physics that are difficult to capture with conventional Reynolds-averaged Navier–Stokes closures. Data-driven turbulence modelling offers a promising route for improving predictive capability; many current approaches suffer from limited robustness, generalisability and scalability. In field-inversion and machine-learning frameworks, a key challenge is that a correction field that accurately reproduces available observations through field inversion is not necessarily suitable for subsequent model construction. To address this issue, we propose a prior- and scale-constrained ensemble symbolic regression modelling framework that accounts for the requirements of symbolic regression modellin…",
+    "authors": "Tianhong Tu, Hyung Jin Sung, Chuangxin He, Peng Wang et al.",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "turbulence",
+      "ABL"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "Experimental observation of bifractality for area-integrated passive scalar fluctuations in turbulent pipe flow",
     "doi": "10.1017/jfm.2026.12360",
@@ -20,6 +105,31 @@
     "authors": "Mohamed Amine Berkaoui, Mohamed Saadi, François Colleoni, Ngo Nghi Truyen Huynh et al.",
     "published": "2026-11-30",
     "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Detuning the acoustic coupling mechanisms of turbulent flow within ducted cavities",
+    "doi": "10.1017/jfm.2026.12337",
+    "url": "https://doi.org/10.1017/jfm.2026.12337",
+    "abstract": "This study investigates self-sustained flow–acoustic resonance in a duct–cavity system, with particular emphasis on the coupling between longitudinal duct modes and depthwise cavity modes that produce strong tonal responses. The problem is examined using a stepped-diameter duct configuration designed to enable controlled excitation and geometric detuning, considering cases both with and without a diameter transition, and for cavity aspect ratios upper D Subscript c Baseline divided by upper L Subscript c Baseline equals 1 D c / L c = 1 $D_c/L_c = 1$ and 6, where upper D Subscript c D c $D_c$ is the cavity depth and upper L Subscript c L c $L_c$ the cavity length. To analyse the coupled dynamics, a combined framework integrating acoustic measurements, frequency-domain linearised Navier–Stok…",
+    "authors": "Sichang Jia, Hyung Jin Sung, Peng Wang, Di Peng et al.",
+    "published": "2026-11-30",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Geoscientific Model Development",
+    "title": "A high-resolution, submesoscale-resolving ocean model of  South East Queensland (ROMS v4.2)",
+    "doi": "10.5194/gmd-19-11457-2026",
+    "url": "https://doi.org/10.5194/gmd-19-11457-2026",
+    "abstract": "The ocean exhibits a continuum of motions spanning basin-scale circulation, mesoscale eddies, the submesoscale, and micro-scale turbulence. The submesoscale encompasses motions with spatial scales of 𝒪(0.1–10) km and timescales of hours–days, and is characterised by fronts, filaments and small coherent vortices. These processes restratify the upper ocean while simultaneously enhancing vertical tracer exchange through intense vertical velocities concentrated at density gradients. In the East Australian Current (EAC), the western boundary current of the South Pacific Gyre, the jet accelerates along the South East Queensland continental margin, while interacting with the adjacent continental shelf, creating conditions favourable for submesoscale activity. Yet, these processes remain unresolve…",
+    "authors": "David E. Gwyther, Megan Jeffers, Helen Bostock",
+    "published": "2026-11-30",
+    "keywords_matched": [
+      "turbulence",
       "ABL"
     ]
   },
@@ -6049,122 +6159,6 @@
     "url": "https://doi.org/10.1063/5.0348341",
     "abstract": "Variable-density flow and solute transport in porous media are fundamentally governed by groundwater–seawater thermal gradients and permeability heterogeneity. However, the coupled influence of temperature-induced variations in viscosity and density, together with stratification, on solute transport remains poorly understood. This study integrates laboratory experiments with numerical simulations to investigate solute transport dynamics under non-isothermal conditions in a stratified coastal aquifer containing a subsurface dam. Spatiotemporal variation, migration pathways, spreading characteristics, and solute mass fluxes are systematically evaluated under varying aquifer–ocean temperature contrasts and layered permeability configurations. Results reveal that cooling freshwater causes the …",
     "authors": "Jina Yin, Yunshu Wu, Jiangjiang Zhang",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Mechanisms of stripe-like heat transfer and shock-induced thermal loads on transonic turbine blade tips with varying clearances",
-    "doi": "10.1063/5.0342488",
-    "url": "https://doi.org/10.1063/5.0342488",
-    "abstract": "This study investigates the influence of turbine blade tip clearance on thermal characteristics and flow structures through combined experimental and numerical methods. Three different tip clearance sizes (t = 0.50%, 0.83%, and 1.33% of the blade height) are analyzed in detail to reveal the underlying physical mechanisms of over-tip leakage (OTL) flow. The results demonstrate that enlarging the tip gap considerably increases the leakage mass flux, leading to a corresponding rise in the area-averaged heat transfer coefficient (HTC) on the tip by 8.2%. A distinctive stripe-like HTC pattern is observed in the midchord region of the tip, which is fundamentally attributed to the mixing of high-energy main leakage flow and low-energy near-wall fluid. As the clearance size increases, the scale of…",
-    "authors": "Shaopeng Lu, Yu Liu, Hongmei Jiang, Huanyu Gu et al.",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "ABL",
-      "heat transfer"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Nonequilibrium dissipation scaling in fan-array-generated uniform and uniform-shear turbulence",
-    "doi": "10.1063/5.0341383",
-    "url": "https://doi.org/10.1063/5.0341383",
-    "abstract": "We investigate dissipation scaling in fan-array-generated turbulence under controlled mean-flow conditions. Experiments are performed using a wind generator driven by an 8×8 array of 64 counter-rotating fans with row-wise pulse width modulation control, which enables repeatable realization of two canonical configurations: nominally uniform mean flow and nominally uniform shear flow. Hot-wire anemometry is used to obtain turbulence statistics, including the Taylor-scale Reynolds number Reλ and the nondimensional dissipation rate Cε. To go beyond global long-time-averaged measures, we apply a short-time local analysis to the velocity records and evaluate Cε within local subensembles. When the streamwise root mean square velocity fluctuation is used as the velocity scale, the global and local…",
-    "authors": "Takumi Shibata, Toa Mochizuki, Koji Nagata, Tomoaki Watanabe",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "turbulence",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Numerical investigation on the early-stage high-speed water entry of trans-media vehicle with spike",
-    "doi": "10.1063/5.0346327",
-    "url": "https://doi.org/10.1063/5.0346327",
-    "abstract": "Compared with low-speed water entry, high-speed water entry involves stronger impact loads and more complex multiphase flow phenomena. Accurate prediction of flowfield evolution and impact load is therefore essential for the development of trans-media vehicles. In this study, a solver enhancement based on overInterPhaseChangeDyMFoam is proposed by combining the volume of fluid method with the Schnerr–Sauer cavitation model and incorporating air effects into a two-phase cavitation framework. This solver enables simulations of cavitation during high-speed water entry and is validated against published experimental and theoretical results. The validated solver is then used to investigate the early-stage water-entry process of a spiked trans-media vehicle, with emphasis on flowfield developmen…",
-    "authors": "Shaliang Li, Zhexing Hou, Wei Huang, Shibin Li",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Ligament pinch-off mechanism of stable satellite droplets stream generation in continuous jet breakup",
-    "doi": "10.1063/5.0346537",
-    "url": "https://doi.org/10.1063/5.0346537",
-    "abstract": "Regarding satellite droplets as utilizable droplets can address the engineering challenges resulting from the growing need for small droplets in industrial manufacturing. In this paper, we investigate the generation process from ligament to stable satellite droplet, as a prerequisite for utilizing satellite droplets. Following our previous experimental work, we found that stable satellite droplets are generated from downstream pinch-off instead of being conventionally recognized as symmetric pinch-off. A two-dimensional axisymmetric model with periodic flow is applied to describe the liquid dynamics, and the changes in volume and momentum throughout the process are considered. The entire jet breakup process can be divided into three stages: growing, flattening, and necking/pinch-off. Pertu…",
-    "authors": "Honghui Yang, Liang Hu, Yingnan Shen, Rui Su et al.",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Effect of circumferential grooving on the performance and flow mechanism of an axial flow fan with a large tip-clearance ratio",
-    "doi": "10.1063/5.0342829",
-    "url": "https://doi.org/10.1063/5.0342829",
-    "abstract": "This study investigates an industrial axial flow fan with a large tip-clearance ratio of 1%. We use numerical simulations and experimental validation to examine how the number, axial location, and distribution of circumferential casing grooves affect aerodynamic performance under near-stall conditions. The results indicate that a single circumferential groove enlarges the low-velocity separation region within the tip clearance, intensifies turbulence, and aggravates flow blockage, thereby deteriorating fan performance. In contrast, a properly arranged multigroove configuration effectively suppresses tip leakage. The configuration involving a continuous circumferential groove structure significantly reduces blockage of the passage, which is associated with reverse-flow regions. Under near-s…",
-    "authors": "Jialin Zhao, Dechen Wei, Ning Zhang, Dexue Niu et al.",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Systematic evaluation of stencil configuration, forcing scheme, and resolution effects in the stratified Taylor–Green vortex: A lattice Boltzmann study",
-    "doi": "10.1063/5.0343667",
-    "url": "https://doi.org/10.1063/5.0343667",
-    "abstract": "The rigorous simulation of stratified turbulence remains challenging due to pronounced flow anisotropy, suppressed vertical transport, and high sensitivity to numerical dissipation. This study systematically evaluates the predictive capability of the lattice Boltzmann method (LBM) for a three-dimensional stratified Taylor–Green vortex. Within a double-distribution-function framework under the Boussinesq approximation, we examine the influence of stencil configurations, forcing formulations, and spatial resolutions up to 2563, with validation against spectral direct numerical simulation benchmarks. The results demonstrate that the D3Q27×19 configuration achieves an optimal balance between numerical accuracy and computational efficiency, accurately reproducing the temporal evolution of kinet…",
-    "authors": "Hongxuan Zhang",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "lattice boltzmann method",
-      "lattice boltzmann",
-      "LBM",
-      "turbulence",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Sweep-angle-regulated aerodynamic interference mechanisms in dragonfly tandem wings",
-    "doi": "10.1063/5.0347501",
-    "url": "https://doi.org/10.1063/5.0347501",
-    "abstract": "Dragonflies achieve remarkable flight performance through their unique tandem-wing configuration; however, the aerodynamic interference mechanisms regulated by wing morphological parameters remain insufficiently understood. In this study, numerical simulations based on prescribed flapping kinematics were conducted to investigate the effects of sweep angle on the aerodynamic interactions between the forewing and hindwing of dragonfly-inspired tandem wings. Variations in aerodynamic forces, vortex structures, and aerodynamic efficiency were analyzed. The results indicate that the sweep angle is a key parameter governing the coupling between the forewing wake and the hindwing leading-edge vortex (LEV). When the sweep angle remains small (δ ≤ 10°), strong aerodynamic interactions exist between…",
-    "authors": "Xiaojun Yang, Haozhe Wang, Yang Luo, Wenqing Yang et al.",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "wake",
-      "ABL",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Capillary waves on a liquid metal surface: Classical dispersion and effective surface tension under an oxide skin",
-    "doi": "10.1063/5.0345461",
-    "url": "https://doi.org/10.1063/5.0345461",
-    "abstract": "This study investigates capillary waves excited by droplet impact on a deep pool of Ga–In–Sn liquid metal, which spontaneously forms a nanometric oxide skin. High-speed specular reflection imaging is employed to capture the concentric wave rings, from which the wavelength and phase speed are extracted. The results demonstrate that the waves obey the classical dispersion relation ω2 = σk3/ρ despite the presence of the oxide layer. The effective surface tension retrieved from the dispersion law averages 0.313 N/m, which is close to the reported value for gallium oxide (∼0.35 N/m) but substantially lower than that of the pristine metal (0.614 N/m). This indicates that the oxide skin renormalizes the surface tension without altering the functional form of the dispersion. These findings establi…",
-    "authors": "Da Liu, Yubo Han, Jianhao Wang, Zhenfei Guo et al.",
-    "published": "2026-09-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Pressure loss in confluence flow with small branch angles and variable mainline geometry",
-    "doi": "10.1063/5.0340214",
-    "url": "https://doi.org/10.1063/5.0340214",
-    "abstract": "This work identifies a special confluence flow emerging at the confluence sections between the mainline and the on-ramp of bifurcated tunnels, which is characterized by small branch angles and variable mainline cross sections and hence is distinct from conventional confluence flow in T-shaped pipes in terms of its flow pattern and pressure loss mechanism. A numerical model was constructed and validated against experiments and then utilized to investigate the pressure loss characteristics. Results showed that because of the small branch angle of bifurcated tunnels (usually no more than 30°), flow separation at the junction of conventional T-shaped pipes no longer occurs. Instead, airflow from the branch with a larger velocity (either the mainline or the on-ramp) enters the confluence sectio…",
-    "authors": "Ke Wu, Hengxiang Jin, Mingjian Yin, Hongxian Li et al.",
     "published": "2026-09-01",
     "keywords_matched": [
       "ABL"
