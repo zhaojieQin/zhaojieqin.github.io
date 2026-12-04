@@ -254,12 +254,12 @@ layout: default
 <div class="pt-wrap">
 
   <div class="pt-masthead">
-    <h1>Paper Tracker</h1>
+    <h1>My Reading Library</h1>
     <div class="pt-meta">
       {% if site.data.papers_meta %}
         Updated {{ site.data.papers_meta.last_updated }}<br>
       {% endif %}
-      {{ site.data.papers | size }} papers archived
+      {{ site.data.papers | size }} papers in my library
     </div>
   </div>
 
@@ -275,7 +275,7 @@ layout: default
   <div class="pt-filters">
     <input type="text" id="pt-search" placeholder="Search title or abstract…">
     <select id="pt-journal"><option value="">All journals</option></select>
-    <select id="pt-keyword"><option value="">All keywords</option></select>
+    <select id="pt-keyword"><option value="">All topics</option></select>
     <span class="pt-count" id="pt-count"></span>
   </div>
 
