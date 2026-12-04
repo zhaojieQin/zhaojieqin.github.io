@@ -1,5 +1,5 @@
 ---
 layout: papers
-title: Reading Library
+title: Paper Tracker
 permalink: /papers/
 ---
