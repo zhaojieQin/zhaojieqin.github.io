@@ -1,6 +1,57 @@
 [
   {
     "journal": "Journal of Fluid Mechanics",
+    "title": "Self-similarity of coherent structures in sand-laden atmospheric surface layers",
+    "doi": "10.1017/jfm.2026.12352",
+    "url": "https://doi.org/10.1017/jfm.2026.12352",
+    "abstract": "Coherent structures in wall turbulence are known to exhibit self-similarity across scales, with similar aspect ratios in the streamwise, spanwise and wall-normal directions. Field observations of the atmospheric surface layer at very high Reynolds numbers have also examined the self-similarity of coherent structures in both sand-free and sand-laden flows. However, previous studies implicitly assume that the aspect ratio remains constant across scales under the particle effect, and have not examined the specific effect of sand-dust concentration on the linear coherence spectrum. This directly affects the determination of whether self-similarity is present in sand-laden flows. Moreover, although the particle effect on the mean inclination angle of the flow field has been widely studied, few …",
+    "authors": "Yuxing Guo, Guanghao Li, Guohua Wang, Xiaojing Zheng",
+    "published": "2026-12-03",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Does imperfect heat transfer at the boundaries make bidispersive vertical convection unstable?",
+    "doi": "10.1017/jfm.2026.12326",
+    "url": "https://doi.org/10.1017/jfm.2026.12326",
+    "abstract": "The stability of natural convection in a fluid-saturated bidisperse vertical porous layer bounded by impermeable, plane-parallel walls subject to Robin thermal boundary conditions is investigated. The time-dependent velocity terms are retained in the macro- and micropore Darcy momentum equations to account for local fluid inertia. The thermal interaction with the external environment is characterised by the Biot number, allowing a continuous transition between perfectly conducting and perfectly insulating boundaries. The basic state is obtained in closed form and its stability to infinitesimal perturbations is analysed using a normal mode analysis, yielding an eigenvalue problem. In the limit of perfectly conducting boundaries and infinite Prandtl–Darcy number, the stability of the basic s…",
+    "authors": "B.M. Shankar, I.S. Shivakumara",
+    "published": "2026-12-03",
+    "keywords_matched": [
+      "ABL",
+      "heat transfer"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Physics-informed data-driven inference of an interpretable equivariant large eddy simulation model of two-dimensional incompressible fluid turbulence",
+    "doi": "10.1017/jfm.2026.12342",
+    "url": "https://doi.org/10.1017/jfm.2026.12342",
+    "abstract": "Restrictive phenomenological assumptions limit the accuracy and generality of subgrid-scale models of fluid turbulence, especially in flows where coherent structures and bidirectional energy transfer play an important dynamical role. This paper introduces a symbolic, physically informed data-driven subgrid-scale closure for two-dimensional incompressible turbulence. The closure is inferred from filtered direct numerical simulation data using symmetry-constrained sparse regression, together with dimensional-consistency constraints on the inferred coefficients. While the model is inferred using large eddy simulation (LES)-style spatial coarse graining, its structure is found to be more similar to Reynolds-averaged Navier–Stokes models, as it employs an additional field to describe the dynami…",
+    "authors": "Matteo Ugliotti, Brandon Choi, Mateo Reynoso, Daniel R. Gurevich et al.",
+    "published": "2026-12-03",
+    "keywords_matched": [
+      "turbulence",
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Diurnal Cycle of June Precipitation Over the Kuroshio in the East China Sea: Roles of Low‐Level Winds and SST",
+    "doi": "10.1029/2026jd047547",
+    "url": "https://doi.org/10.1029/2026jd047547",
+    "abstract": "Abstract The diurnal cycle of June precipitation over the Kuroshio region in the East China Sea is investigated using satellite data, reanalysis, and WRF simulations, focusing on the roles of low‐level winds and sea surface temperature (SST). Through objective classification of atmospheric circulations, two dominant patterns are identified. Type 1 (T1) features a zonal shear line, with the composite hourly precipitation maximum over the Kuroshio SST front occurring in the early morning (∼7 local solar time (LST)). Type 2 (T2) features a meridional trough, with the composite hourly maximum over the Kuroshio SST warm tongue occurring in the late morning (∼11 LST). The diurnal cycle of precipitation is closely associated with low‐level moisture convergence and the clockwise turning of the age…",
+    "authors": "Huizhen Yu, Zhiwei He",
+    "published": "2026-12-03",
+    "keywords_matched": [
+      "WRF",
+      "diurnal cycle"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
     "title": "Upstream swimming and dynamic modes of ellipsoidal squirmers in Poiseuille flow",
     "doi": "10.1017/jfm.2026.12310",
     "url": "https://doi.org/10.1017/jfm.2026.12310",
@@ -47,6 +98,19 @@
     "published": "2026-12-02",
     "keywords_matched": [
       "heat transfer"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Exact formulas for arbitrary-order velocity-gradient moments in isotropic turbulence",
+    "doi": "10.1017/jfm.2026.12269",
+    "url": "https://doi.org/10.1017/jfm.2026.12269",
+    "abstract": "Statistical moments of velocity gradients provide fundamental information on the small-scale properties of turbulence. In this work, we propose a systematic method to derive exact expressions for statistical moments of arbitrary order for both longitudinal and transverse velocity gradients in isotropic turbulence. The approach is applicable to both compressible and incompressible flows and expresses the moments in terms of invariants of the velocity gradient tensor. The derivation combines isotropic tensor theory and orientational averaging with an algorithmic implementation, enabling the computation of high-order moments in a unified framework. For incompressible flow, we show that longitudinal velocity-gradient moments of orders higher than four depend not only on trace left parenthesis …",
+    "authors": "Tong Wu, Chensheng Luo, Le Fang, Michael Wilczek",
+    "published": "2026-12-02",
+    "keywords_matched": [
+      "turbulence",
+      "ABL"
     ]
   },
   {
@@ -491,6 +555,168 @@
     ]
   },
   {
+    "journal": "Physics of Fluids",
+    "title": "Measurement of the freezing state of flowing water films using ultra-thin ultrasonic transducers",
+    "doi": "10.1063/5.0349878",
+    "url": "https://doi.org/10.1063/5.0349878",
+    "abstract": "Ultrasonic detection techniques have been widely applied to monitor aircraft icing conditions. However, under glaze ice conditions, a thin water film that has not completely frozen can easily form on the ice surface, and it will lead to misjudgments in the assessment of ice accumulation. To measure the freezing state of the water film during flowing on the ice surface, a novel ultra-thin ultrasonic transducer (UTUT) based on a 1-3 piezocomposite material was developed. The acoustic properties of this transducer are compatible with aluminum, offering superior pulse-echo signals that enable precise measurement of both ice thickness and water film thickness. The freezing processes of both static and flowing water films were investigated. Experimental results show that, during incomplete freez…",
+    "authors": "Yan Wang, Yuan Wang, Yang Zhang, Chengxiang Zhu et al.",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "An immersed boundary coupled fractional-step lattice Boltzmann method for thermal flows with Dirichlet and Neumann boundary conditions",
+    "doi": "10.1063/5.0361020",
+    "url": "https://doi.org/10.1063/5.0361020",
+    "abstract": "An immersed boundary coupled fractional-step lattice Boltzmann method (IB-FSLBM) is formulated for thermal flows with Dirichlet and Neumann boundary conditions on curved immersed surfaces. The flow and temperature fields are solved using a D2Q9 thermal FSLBM, and two treatments established on the boundary-condition-enforced immersed boundary method (BCE-IBM) are incorporated for the two classes of thermal boundary conditions considered in this work. For the Dirichlet cases, an implicit BCE-IBM based on coupled Lagrangian velocity and temperature corrections is adopted. For the Neumann cases, an explicit BCE-IBM with inner and outer auxiliary layers is employed, with the adiabatic condition taken to be the zero-flux limit. The method is assessed through six benchmark problems covering natur…",
+    "authors": "Zhaofeng Dong, Xiang Li, Xin Su, Zhi-Qiang Dong et al.",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "lattice boltzmann method",
+      "lattice boltzmann",
+      "LBM",
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Study of the initial no-flow period in external natural convection of Bingham fluids: A scaling approach",
+    "doi": "10.1063/5.0345748",
+    "url": "https://doi.org/10.1063/5.0345748",
+    "abstract": "Transient natural convection in viscoplastic fluids like Bingham plastics is characterized by an initial no-flow period during which the stress in the fluid is less than the yield stress. Estimating the duration and characteristics of this initial no-flow period is of particular importance in those practical applications where delayed or accelerated initiation of flow is desirable. In the present work, a scaling analysis is applied to provide an estimate of different parameters during this initial period for natural convection of Bingham fluids adjacent to inclined plates. In the case of buoyancy-driven convective flow along inclined surfaces, stresses in the fluid are developed as a combined effect of two competing factors, viz., the component of buoyancy acting parallel to the plate and …",
+    "authors": "Sarangrab Roy Chowdhury, Kaustav Pradhan",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Topology-preserving neural surrogate interpolation of viscous compressible airfoil flow fields with near-wall velocity-profile fidelity",
+    "doi": "10.1063/5.0355162",
+    "url": "https://doi.org/10.1063/5.0355162",
+    "abstract": "A topology-preserving neural-surrogate benchmark is presented for interpolation of steady two-dimensional compressible airfoil flows. The Open-computational fluid dynamics (CFD)-associated CFD archive contains 20 955 operating points on a 66×386 body-fitted C-grid, partitioned into 17 811 training, 2095 validation, and 1049 test cases. Physical nodes are associated one-to-one with a regular logical tensor, retaining the dense wall-normal ordering and wake-cut topology without Cartesian resampling. Seventeen surrogate configurations are compared under a common six-channel input–output contract. Eleven configurations combine a shared frozen convolutional predictor with a trainable correction and were continued to epoch 100. The geometry-informed neural operator (GINO) Lite achieves the lowes…",
+    "authors": "Shengguan Xu, Jianda Sheng, Jiangjie Liu, Hongquan Chen et al.",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "wake",
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Digital-mapping-based pixelated liquid crystal multifunctional metastructure: Linear-to-circular polarization converter and sensor",
+    "doi": "10.1063/5.0364528",
+    "url": "https://doi.org/10.1063/5.0364528",
+    "abstract": "In this paper, by combining the principle of digital coding, a multifunctional reflective linear-to-circular polarization converter (LTCPC) and a sensor based on a nematic liquid crystal (NLC) are proposed. Unlike conventional polarization conversion metastructure designs, a pixelated digital-mapping strategy is adopted, where an optimization algorithm searches for the optimum after an initial solution is given. The initial relative bandwidth is only 17.24%; after digital-mapping optimization, it is raised to 77.64% within merely 300 iterations, 4.503 times the initial value (17.24%). Benefiting from the tunability of NLC, the given device acts as an ultra-broadband tunable LTCPC in the initial state and as a biochemical sensor with a sensitivity of 838 GHz/refractive index unit in the ful…",
+    "authors": "Yi-Peng Li, Ye Yu, Feng Xue, Hai-Feng Zhang",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Computational assessment of the atomization performance of Jet A-1 and sustainable aviation fuel sprays issued by a simplex atomizer under different operating conditions",
+    "doi": "10.1063/5.0354595",
+    "url": "https://doi.org/10.1063/5.0354595",
+    "abstract": "A short-term alternative to decarbonize the aviation sector is the replacement of Conventional Aviation Fuels by Sustainable Aviation Fuels (SAFs). SAFs are considered as drop-in fuels, which means they can be injected directly into the engine without requiring any modifications to the system. However, physicochemical properties and composition introduce variations in atomization performance, combustion process, and emissions. This work presents a detailed computational study of the atomization performance of an n-heptane spray issued by a commercial simplex pressure-swirl atomizer at ambient temperature (298 K) and high temperature (350 K with preheated air), and, in parallel, a study of the atomization performance of Jet A-1 and a Hydroprocessed Esters and Fatty Acids Synthetic Paraffini…",
+    "authors": "A. Muñoz-Agulló, J. M. Pastor, F. J. Salvador, M. Carreres",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Uncertainty quantification for high-Reynolds-number cylinder-wake flow using a Monte Carlo dropout physics-constrained reconstruction model",
+    "doi": "10.1063/5.0333132",
+    "url": "https://doi.org/10.1063/5.0333132",
+    "abstract": "High-Reynolds-number flow around a circular cylinder is a canonical unsteady separated-flow problem for evaluating physics-constrained reconstruction and uncertainty quantification. This study evaluates a Monte Carlo (MC) dropout physics-constrained reconstruction model implemented as a physics-informed neural network (PINN), hereafter termed the MC-dropout PINN, for a two-dimensional cylinder wake at Re = 3900. Reference velocity and pressure fields are obtained from a public k–ω shear-stress-transport computational fluid dynamics dataset, while the training loss uses two-dimensional incompressible Navier–Stokes momentum residuals only as soft physical regularization rather than as a closed Reynolds-averaged Navier–Stokes system. The network predicts streamfunction and pressure, with velo…",
+    "authors": "Linlin Zhu, Xiaobing Zhang",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "wake"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Aerodynamic interference effects on wind-induced vibrations in twin-deck bridge sections",
+    "doi": "10.1063/5.0353848",
+    "url": "https://doi.org/10.1063/5.0353848",
+    "abstract": "Aerodynamic interference effects (AIEs) on twin-deck bridge rectangular sections could aggravate dynamic response on the downstream section, probably leading to stability degeneration and serious structural failure. Conventional measurements using rigid models fail to precisely catch the unsteady aerodynamic forces, which is a large obstacle for AIE analysis. Considering feedback from vibratory sections to the surrounding air, this paper aims to investigate the AIEs details and inherent fluid–structure interaction (FSI) mechanism on twin-deck bridge sections with a combination of experiments and numerical simulations. Specifically, an improved synchronized data acquisition system is used to simultaneously measure aerodynamic forces and structural displacement in wind tunnel tests. Consider…",
+    "authors": "Zengshun Chen, Yu Wu, Zihao Song, Yemeng Xu et al.",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "From dispersed bubbles to a gas column in a vane-induced swirling flow: Interface-resolved simulations",
+    "doi": "10.1063/5.0359256",
+    "url": "https://doi.org/10.1063/5.0359256",
+    "abstract": "The development of a connected gas column from dispersed bubbles in a confined swirling flow is examined using three-dimensional, interface-resolved simulations. A weakly compressible two-phase-flow formulation and a conservative phase-field method are applied to a pipe containing stationary swirl vanes and gas-suction passages. The computed development from dispersed bubbles to an axial gas column is qualitatively consistent with the change in gas morphology observed experimentally. Downstream of the vanes, the radial profiles exhibit a forced-vortex-like inner region and a free-vortex-like outer region, together with a pronounced pressure decrease toward the pipe axis. This pressure difference increases with inlet velocity and remains nearly constant when the outlet pressure is varied at…",
+    "authors": "Shintaro Matsushita, Yusuke Horiuchi, Tetsuya Suekane",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Two-dimensional response dynamics of tracer particles in combustion flows under normal and microgravity conditions",
+    "doi": "10.1063/5.0358812",
+    "url": "https://doi.org/10.1063/5.0358812",
+    "abstract": "Reliable particle image velocimetry (PIV) in combustion flows requires that tracers faithfully follow rapid flow variations. This study develops a two-dimensional particle response model using the Buckingham π theorem to evaluate particle tracking fidelity and guide tracer selection for normal gravity and microgravity applications. The drag-only temporal response of the model is evaluated against independent published measurements. Particle response is examined in a premixed methane flame generated by the ground-based counterpart of the Combustion Science Rack on China Space Station. Microgravity predictions omit explicit gravitational and buoyancy forces while retaining the prescribed ground-based carrier field. The results generally show particle lag during fluid acceleration and particl…",
+    "authors": "Yu Fang, Xiaowu Zhang, Pingping Zhao, Hailong Wu et al.",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Interaction of flow rotationalities and asymmetric boundary slip in the selective transition from stable to unstable modes",
+    "doi": "10.1063/5.0356073",
+    "url": "https://doi.org/10.1063/5.0356073",
+    "abstract": "Wall slip is known to generally reduce wall shear stresses and stabilize channel flows. This is particularly important in microfluidics applications involving hydrophobic surfaces, where slip can reduce drag and delay the onset of turbulence. However, recent studies have shown that under rotational conditions, wall slip may have a destabilizing effect, leading to the development of unstable flow modes. This effect arises from the interaction between asymmetric wall slip and Coriolis forces, which modifies the base-flow shear and the resulting flow dynamics. Additionally, variations in wall slip can create mismatches in local velocity gradients, even when the flow geometry is uniform and symmetric, which can also lead to potential instability. As a result, the combined effects of asymmetric…",
+    "authors": "Saunak Sengupta, Alexandros Syrakos, Georgios C. Georgiou",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "turbulence",
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Physics of Fluids",
+    "title": "Quantitative spatial mapping of lift force and acoustic energy sources in the wake of a cylinder in cross-flow during lock-in",
+    "doi": "10.1063/5.0350642",
+    "url": "https://doi.org/10.1063/5.0350642",
+    "abstract": "This paper introduces a computational approach to predict and analyze flow-induced acoustic resonance in the wake of a rigid cylinder in a rectangular duct, without requiring problem-specific or resonance-tailored empirical tuning. The interaction between the flow field and acoustic standing waves is modeled by a two-dimensional compressible unsteady Reynolds-averaged Navier–Stokes simulation. Helmholtz decomposition is applied to decouple the acoustic and vortical velocity components that constitute the input fields for acoustic power transfer analysis using Howe's energy corollary. The model predicts the lock-in phenomenon, providing quantitative estimates of the acoustic mode frequency, resonant acoustic pressure, lift-force behavior, and acoustic energy production field during resonanc…",
+    "authors": "Mostafa R. Rashed, Atef Mohany, Mahmoud Raslan, Mahmoud Shaaban",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "wake"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Permeability-induced reorganisation of wake interactions in an array of four porous cylinders",
+    "doi": "10.1017/jfm.2026.12329",
+    "url": "https://doi.org/10.1017/jfm.2026.12329",
+    "abstract": "We investigate permeability-induced wake reorganisation in arrays of four porous cylinders using a one-domain ghost-point immersed-boundary formulation of the Darcy–Brinkman model at a Reynolds number italic Re equals 100 Re = 100 $ \\textit{Re}=100$ . In-line and staggered configurations are examined over a range of pitch ratios upper H divided by upper D H / D $H/D$ and Darcy numbers italic Da Da $ \\textit{Da}$ , where upper H H $H$ denotes the centre-to-centre cylinder spacing and upper D D $D$ denotes the cylinder diameter. Wake topology and the downstream connectivity of active branches define four primary modes: single body (SB), strong interference (SI), weak interference (WI) and steady (S), while gap-flow behaviour, vortex-formation location and phase and frequency organisation dis…",
+    "authors": "Zepeng Chen, Yingzheng Liu, Hyung Jin Sung",
+    "published": "2026-12-01",
+    "keywords_matched": [
+      "wake",
+      "vortex"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "Experimental observation of bifractality for area-integrated passive scalar fluctuations in turbulent pipe flow",
     "doi": "10.1017/jfm.2026.12360",
@@ -537,6 +763,54 @@
     "keywords_matched": [
       "turbulence",
       "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Reaction-modulated viscous fingering dynamics in radial porous media flow",
+    "doi": "10.1017/jfm.2026.12357",
+    "url": "https://doi.org/10.1017/jfm.2026.12357",
+    "abstract": "Reactive viscous fingering in radial two-dimensional (2-D) porous medium, analogised by a Hele-Shaw cell, is investigated for viscosity changes induced by an infinitely fast reaction. A combination of linear stability analysis and nonlinear simulations is used to examine the effects of viscosity contrast modified by reaction and Péclet number ( italic Pe Pe ${\\textit{Pe}}$ ) over a broad parameter range. Based on the reaction-modified viscosity profile, three regimes are investigated: (i) unstable displacement with reactively decreasing viscosity; (ii) unstable displacement with reactively increasing viscosity; and (iii) reaction-induced instability in an otherwise stable displacement. When the product is less viscous under unstable displacement, it is transported within fingers, promoting…",
+    "authors": "Priya Verma, Yuichiro Nagatsu, Manoranjan Mishra, Ching-Yao Chen",
+    "published": "2026-11-30",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Subsystem-based assessment of thermoacoustic instability via the Rayleigh criterion using flame transfer function and specific acoustic impedance",
+    "doi": "10.1017/jfm.2026.12346",
+    "url": "https://doi.org/10.1017/jfm.2026.12346",
+    "abstract": "Thermoacoustic instability arises from the coupling between unsteady heat release and acoustic pressure fluctuations. In this study, the Rayleigh criterion is revisited starting from a disturbance-energy formulation that includes velocity, pressure and entropy fluctuations, and is reformulated in the frequency domain in terms of two experimentally measurable quantities: the specific acoustic impedance and the flame transfer function. Combined with eigenmode determination based on experimentally identified acoustic boundary conditions, the formulation yields a dimensionless Rayleigh function that quantitatively determines the growth or decay rate of individual eigenmodes. The predictions are validated by direct measurements of combustion oscillations, including both their onset and suppress…",
+    "authors": "Yosuke Takabatake, Hiroki Kusudo, Eita Shoji, Tetsushi Biwa",
+    "published": "2026-11-30",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Dynamics and structures of electrokinetic gels of ideally polarisable particles in an electric field",
+    "doi": "10.1017/jfm.2026.12366",
+    "url": "https://doi.org/10.1017/jfm.2026.12366",
+    "abstract": "The dynamics and structures of attractive suspensions of ideally polarisable particles in an electric field are studied using large-scale numerical simulations. Such suspensions are subject to van der Waals attractions and two nonlinear electrokinetic phenomena, namely induced-charge electrophoresis (ICEP) and dielectrophoresis (DEP), whose combined effect is termed dipolophoresis (DIP). For ideally polarisable particles, ICEP dominates over DEP, leading to transient particle pairing. A phase diagram for gelation is constructed over volume fractions up to phi equals 30 percent sign ϕ = 30 % $\\phi = 30\\,\\%$ as a function of Mason number italic Mn Mn ${\\textit{Mn}}$ , which measures the relative strength of DIP-driven forces over attractive forces. A gel–liquid boundary is determined using t…",
+    "authors": "Seyed Mohammad Hosseini, Jae Sung Park",
+    "published": "2026-11-30",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Submerged immiscible oil jet: Breakup dynamics and droplet size modelling",
+    "doi": "10.1017/jfm.2026.12348",
+    "url": "https://doi.org/10.1017/jfm.2026.12348",
+    "abstract": "Immiscible liquid–liquid jets occur in numerous industrial and environmental settings, including subsea oil spill response and liquid–liquid extraction, yet the coupled evolution of turbulence, interfacial instability and droplet size distribution across transitional to turbulent regimes remains poorly understood. We present a combined experimental and theoretical investigation of a silicone oil jet injected into refractive-index-matched sugar water, employing simultaneous particle image velocimetry and planar laser-induced fluorescence (PLIF). Our results indicate that, beyond the breakup region, mean velocity and Reynolds stress profiles exhibit self-similarity. Proper orthogonal decomposition of the volume fraction reveals a systematic shift in the dominant instability mechanism with in…",
+    "authors": "Lokendra Mohan Sharma, Aditya Aiyer, Harish N. Dixit, Lakshmana Dora Chandrala",
+    "published": "2026-11-30",
+    "keywords_matched": [
+      "turbulence"
     ]
   },
   {
@@ -5897,281 +6171,6 @@
     "published": "2026-09-09",
     "keywords_matched": [
       "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "A Numerical Study on the Motion of Snow Aggregates Freely Falling in Air",
-    "doi": "10.1029/2026jd046374",
-    "url": "https://doi.org/10.1029/2026jd046374",
-    "abstract": "Abstract This paper reports the results of the first quantitative study on the flow fields of freely falling snow aggregates. The motions are investigated by performing numerical simulations of four snow aggregate models consisting of 2, 3, 4, and 5 conformally shaped dendrites of different sizes. The dendrites are attached primarily in a horizontal configuration, with some at small angles, to resemble commonly observed snowflakes. These models are assumed to represent an early stage of aggregate formation, with the largest dimension of the aggregates approximately 2.15–2.3 mm, corresponding to Reynolds numbers in the range Re = 44–54. The flow fields around the falling aggregates are determined by numerically solving the unsteady Navier–Stokes equations using a solver capable of six‐degre…",
-    "authors": "Pao K. Wang, Kai‐Yuan Cheng, Chung‐Rui Lee, Yen‐Liang Chou",
-    "published": "2026-09-09",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "Wind and turbulence evaluation of the ICON model (icon-2026.04) using Doppler lidar observations",
-    "doi": "10.5194/gmd-19-8385-2026",
-    "url": "https://doi.org/10.5194/gmd-19-8385-2026",
-    "abstract": "Turbulence parameterization in numerical weather prediction (NWP) models remains a challenge, particularly as resolution continues to increase. Existing turbulence evaluation methods often rely on high-resolution benchmark simulations which commonly depend on idealized assumptions and boundary conditions. An alternative evaluation method is presented here, based on Doppler lidar (DL) retrievals of wind and turbulent properties in the lower atmospheric boundary layer providing a more realistic representation of atmospheric turbulence. Modern DL retrieval methods enable the derivation of spatio-temporal and physically consistent profiles for wind and turbulence variables, including the turbulent kinetic energy (TKE), eddy dissipation rate (EDR) and turbulent length scale, which are key param…",
-    "authors": "Maike Ahlgrimm, Eileen Päschke",
-    "published": "2026-09-09",
-    "keywords_matched": [
-      "turbulence",
-      "atmospheric boundary layer",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "Leveraging JEDI for atmospheric composition: a unified framework for evaluating observations and model forecasts",
-    "doi": "10.5194/gmd-19-8367-2026",
-    "url": "https://doi.org/10.5194/gmd-19-8367-2026",
-    "abstract": "Accurate evaluation of both observations and forecasts is essential for advancing atmospheric composition research and improving operational prediction. Traditionally, this has relied on separate workflows with product-specific preprocessing, often limiting reproducibility and creating inconsistencies between models and observational datasets or across different products. Modern data assimilation systems provide precise observation operators for mapping model variables into observation space, yet these capabilities remain underutilized outside assimilation. Here, we demonstrate how the Joint Effort for Data assimilation Integration (JEDI) framework addresses this gap by offering a unified, modular, and model-agnostic system that integrates data assimilation with systematic evaluation. JEDI…",
-    "authors": "Shih-Wei Wei, Jérôme Barré, Soyoung Ha, Maryam Abdi-Oskouei et al.",
-    "published": "2026-09-09",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Wind turbine noise generation and propagation through large-eddy simulation and acoustic analogy: the case of the complete wind turbine",
-    "doi": "10.1017/jfm.2026.12018",
-    "url": "https://doi.org/10.1017/jfm.2026.12018",
-    "abstract": "We perform the acoustic characterization of a model-scale wind turbine, including the tower and a fully reflective ground surface. The study constitutes the natural extension of the research presented in Rismondo et al. ( J. Fluid Mech. , 2025, vol. 1024, p. A33), where the isolated rotor (IR) was analysed. We use large-eddy simulation and acoustic analogy. The analysis of pressure over the solid surfaces shows that the rotor produces broadband trailing-edge fluctuations modulated at the blade passing frequency (BPF) by the blade–tower interaction, while the tower exhibits predominantly tonal behaviour at the BPF and its harmonics, as well as low-frequency tower vortex shedding. The tower increases wake asymmetry and turbulent mixing, producing a less coherent wake compared with the IR cas…",
-    "authors": "Giacomo Rismondo, Giovanni Petris, Vincenzo Armenio",
-    "published": "2026-09-08",
-    "keywords_matched": [
-      "wind turbine",
-      "wake",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "A semi-Lagrangian advection scheme in Elmer (v26.1): benchmarking against discontinuous Galerkin and application to ice-damage transport",
-    "doi": "10.5194/gmd-19-8269-2026",
-    "url": "https://doi.org/10.5194/gmd-19-8269-2026",
-    "abstract": "Transport processes are of great importance in geophysical applications, including atmospheric, oceanic, and ice flow dynamics. An Eulerian view is commonly adopted in models representing fluid dynamics. In such a framework, transport processes are accounted for by prescribing advection terms within the partial differential equations (PDEs) of the model. Yet, advection terms are prone to cause instabilities in the numerical solution of these equations, notably when using the finite element method with a standard Galerkin approach. Various methods have been developed to overcome these instabilities, but often at the price of spurious artificial diffusion. To avoid such unwanted numerical smoothing, a commonly used technique is the discontinuous Galerkin method, which allows for discontinuou…",
-    "authors": "Cyrille Mosbeux, Peter Råback, Adrien Gilbert, Julien Brondex et al.",
-    "published": "2026-09-08",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Axisymmetric gravity currents in porous media under the Darcy–Forchheimer regime",
-    "doi": "10.1017/jfm.2026.11978",
-    "url": "https://doi.org/10.1017/jfm.2026.11978",
-    "abstract": "We investigate the spreading of axisymmetric Newtonian gravity currents (GCs) propagating within an infinite, saturated porous medium bounded below by a horizontal impermeable surface. The flow is driven by buoyancy, and the intruding fluid advances due to its higher density relative to the lighter, stationary saturating fluid. Different injection scenarios are considered, depending on the exponent gamma γ $\\gamma$ : gamma equals 0 γ = 0 $\\gamma =0$ and gamma equals 1 γ = 1 $\\gamma =1$ correspond to instantaneous and constant injection, respectively, while gamma less than 1 γ &lt; 1 $\\gamma \\lt 1$ and gamma greater than 1 γ &gt; 1 $\\gamma \\gt 1$ describe waning and waxing inflow conditions, respectively. The temporal evolution of the current volume therefore follows upper V tilde upper T S…",
-    "authors": "Bruno Rossi, Sepideh Majdabadi Farahani, Seyedreza Hasheminejad, Alessandro Lenci et al.",
-    "published": "2026-09-08",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Resolving parameter uncertainties in non-spherical bubble dynamics: a measurement simulation comparison study",
-    "doi": "10.1017/jfm.2026.12003",
-    "url": "https://doi.org/10.1017/jfm.2026.12003",
-    "abstract": "A widely cited experimental dataset (Cleve et al. , J. Fluid Mech. , 2019, vol. 875, pp. 597–621) on non-spherical acoustic cavitation dynamics provides a valuable benchmark for model validation, yet its use is hindered by large uncertainties in the two key parameters: the equilibrium bubble radius and the acoustic pressure amplitude. This study introduces a robust parameter-identification framework to resolve these discrepancies and enable meaningful comparison with models. Using an in-house graphics processing unit-accelerated solver for solving the second-order perturbation model developed by Shaw ( Phys. Fluids , 2006, vol. 18, issue 7, p. 072104), the dataset is systematically re-examined. A Fourier coefficient-based error metric is developed to quantify the pronounced mismatch betwee…",
-    "authors": "Péter Kalmár, Kálmán Klapcsik, Stephen J. Shaw, Claude Inserra et al.",
-    "published": "2026-09-08",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Addressing\n                    <i>a posteriori</i>\n                    performance degradation in neural network subgrid stress models",
-    "doi": "10.1017/jfm.2026.11995",
-    "url": "https://doi.org/10.1017/jfm.2026.11995",
-    "abstract": "Neural network subgrid stress models often have a priori performance that is far better than the a posteriori performance, leading to neural network models that look very promising a priori completely failing in a posteriori large eddy simulations (LESs). This performance gap can be decreased by combining two different methods, training data augmentation and reducing input complexity to the neural network. Augmenting the training data with two different filter shapes before training the neural networks has no performance degradation a priori as compared with a neural network trained with one filter. A posteriori , neural networks trained with two different filters are more robust across two LES codes with different high-order numerical schemes. In addition, by ablating away the higher-orde…",
-    "authors": "Andy Wu, Sanjiva Lele",
-    "published": "2026-09-08",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "Large‐Eddy Simulation of the Spray‐Laden Hurricane Boundary Layer: II. Spray Impacts on Air‐Sea Fluxes",
-    "doi": "10.1029/2025jd045827",
-    "url": "https://doi.org/10.1029/2025jd045827",
-    "abstract": "Abstract The effects of spray on air‐sea fluxes in high‐wind environments have been studied for decades, and several models have been developed and implemented. Owing to the difficulties in making direct measurements in these conditions, however, many process‐level details of spray‐turbulence interaction remain unknown, and certain assumptions must often be made regarding droplet lifetimes and their interaction with background conditions. This work represents Part II of a study where the spray‐laden hurricane boundary layer is resolved using large‐eddy simulation. Here we focus on the effects of spray on air‐sea fluxes of heat, moisture, and momentum, and investigate the potential modifications to the bulk flux coefficients , , and . The simulations show an increase in the drag coefficient…",
-    "authors": "David H. Richter, George Bryan, John Dennis, Jian Sun et al.",
-    "published": "2026-09-08",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Energetics of a turbulent impinging jet with passive scalar transport",
-    "doi": "10.1017/jfm.2026.11989",
-    "url": "https://doi.org/10.1017/jfm.2026.11989",
-    "abstract": "The heat transfer problem of a turbulent cold jet impinging orthogonally on a warm, constant-temperature, plate is investigated using direct numerical simulation. The jet is generated with a fully developed turbulent pipe flow at italic Re equals upper U Subscript b Baseline upper D divided by nu equals 5300 Re = U b D / ν = 5300 ${\\textit{Re}}=U_b D / \\nu=5300$ ( upper U Subscript b U b $U_b$ is the mean bulk velocity, upper D D $D$ is the pipe diameter, and nu ν $\\nu$ is the kinematic viscosity of the fluid) and impinges on a solid surface located at a distance of two pipe diameters from the nozzle exit section. A confinement plate, at thermal equilibrium with the issuing jet, is located at the same height as the nozzle. The fluid is assumed to have a unit Prandtl number and the temperat…",
-    "authors": "Francesco Secchi, Davide Gatti, Bettina Frohnapfel",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "heat transfer"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "Development and testing of ensemble-variational data assimilation capabilities for radar data within JEDI coupled with FV3-LAM model",
-    "doi": "10.5194/gmd-19-8213-2026",
-    "url": "https://doi.org/10.5194/gmd-19-8213-2026",
-    "abstract": "This study presents the first implementation and evaluation of radar reflectivity data assimilation capabilities within the ensemble three-dimensional variational (En3DVar) data assimilation (DA) system of the Joint Effort for Data assimilation Integration (JEDI) framework. Building on our earlier works that assimilated reflectivity in JEDI LETKF and in GSI En3DVar, this study focuses on the JEDI En3DVar algorithm when coupled with the FV3-LAM model using the Thompson microphysics scheme. The radar reflectivity observation operator is refined by modifying the snow and graupel reflectivity formulations to improve consistency with Thompson microphysics. The new operator notably improves reflectivity analyses at the upper levels and reduces root-mean-square innovations for both reflectivity a…",
-    "authors": "Jun Park, Chengsi Liu, Ming Xue",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Nonlinear buckling of a floating fluid film",
-    "doi": "10.1017/jfm.2026.11956",
-    "url": "https://doi.org/10.1017/jfm.2026.11956",
-    "abstract": "Using a long-wave analysis, buckling under compression is explored for a thin film of viscous fluid floating above a deep, less viscous bath. Buckling competes against buoyancy and bending stress in this problem, leading to a preferred wavelength in linear theory. Nonlinearity arrests the growth of such unstable modes, slowing amplification from the initially exponential growth to a long-term algebraic growth. When multiple buckling modes are present, the nonlinearity of the thin-film model leads to an exact closure in which only those wavelengths remain excited. Moreover, the suppression of the longest waves by buoyancy triggers a direct cascade in which mode coupling gradually transfers excess length from the gravest modes to higher wavenumber. Buckling patterns then inexorably decrease …",
-    "authors": "Joshua P. Durrant, Neil J. Balmforth, Doireann O’Kiely, Christian Schoof",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Asymptotics of liquid flows in the hydraulic jumps and solitary waves",
-    "doi": "10.1017/jfm.2026.11987",
-    "url": "https://doi.org/10.1017/jfm.2026.11987",
-    "abstract": "We investigate asymptotics of two-dimensional steady solutions simulating liquid flows in the steady hydraulic jumps and solitary waves. These asymptotics are obtained from two-dimensional integral conservation laws of mass, momentum and energy using the local hydrostatic approximation, which generalises the classical long-wave approximation. The application of the initial (zero-order) asymptotics leads to conservation laws of the Saint–Venant equations. In the case of a steady hydraulic jump, a family of stable discontinuous piecewise constant solutions is obtained. When constructing the first-order asymptotics for the liquid depth, we obtain the momentum conservation law for the Green–Naghdi model, from which follows an explicit formula for these asymptotics. Using this formula, we deriv…",
-    "authors": "Olyana Kovyrkina, Vladimir Ostapenko",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Orbital instability for moderately developed Couette turbulence",
-    "doi": "10.1017/jfm.2026.11972",
-    "url": "https://doi.org/10.1017/jfm.2026.11972",
-    "abstract": "We perform a long-time Lyapunov analysis of plane Couette turbulence up to friction Reynolds number h Superscript plus Baseline equals 269 h + = 269 $h^+=269$ . The energy of the leading Lyapunov vector is predominantly concentrated in the buffer layer, with characteristic streamwise and spanwise wavelengths lamda 1 Superscript plus Baseline asymptotically equals 100 λ 1 + ≃ 100 $\\lambda _1^+\\simeq 100$ and lamda 3 Superscript plus Baseline asymptotically equals 50 λ 3 + ≃ 50 $\\lambda _3^+\\simeq 50$ , respectively. These wavelengths are smaller than the corresponding streamwise and spanwise periods of a minimal flow unit. Through Schmidt–Lyapunov analysis, we find that the first and second Lyapunov exponents are close in value, and that the energy spectra of the first Lyapunov vector and t…",
-    "authors": "Eiichi Sasaki, Genta Kawahara",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Vortex dynamics during pinch-off of micro-droplets",
-    "doi": "10.1017/jfm.2026.12001",
-    "url": "https://doi.org/10.1017/jfm.2026.12001",
-    "abstract": "Micro-droplets are extensively used in chemical, biological and medical research, primarily for conducting various tests on samples, including living organisms, using a microfluidic framework. Recent studies have shown that the physiology of bacteria can be significantly altered when subjected to shear and/or extensional stresses. With this motivation, we perform experiments to understand the vortex dynamics involved during the pinch-off process in a cross-flow droplet generator, using particle image velocimetry to visualise the vortical structures and to quantitatively measure the associated stresses developed inside droplets. The process of pinching off inherently leads to bi-directional acceleration of fluid in the rapidly thinning capillary bridge, resulting in a vortex in the separate…",
-    "authors": "Siddhant Jain, Saini Jatin Rao, Shubhadeep Mandal, Cameron Tropea et al.",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Prediction of extreme uncertainty-production events in three-dimensional Navier–Stokes turbulence",
-    "doi": "10.1017/jfm.2026.11998",
-    "url": "https://doi.org/10.1017/jfm.2026.11998",
-    "abstract": "We investigate the exponential growth of uncertainty energy in three-dimensional (3-D) Navier–Stokes turbulence, emphasising the intermittent and highly localised amplification/production of uncertainty, a critical factor in understanding the predictability of turbulent systems. From the Navier–Stokes equations, one can identify some key fields contributing to the growth/decay of uncertainty-production term upper P Subscript upper Delta P Δ $P_{\\varDelta }$ : strain rate, vorticity and vortex deformation. The dynamics of these fields is examined in the upper Q minus upper R Q − R $Q{-}R$ plane, where upper Q Q $Q$ and upper R R $R$ are the second and third invariants of the velocity gradient tensor, to understand their role in the evolution of uncertainty-production term upper P Subscript …",
-    "authors": "Jin Ge, Joran Rolland, John Christos Vassilicos",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "turbulence",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Particle trapping in vortex crystals",
-    "doi": "10.1017/jfm.2026.11991",
-    "url": "https://doi.org/10.1017/jfm.2026.11991",
-    "abstract": "We study the motion of inertial particles in two-dimensional inviscid and viscous vortex crystals, where vortices are placed at the tips of a regular polygon, and determine the conditions under which long-term trapping of particles can occur. In crystals with a central vortex, we find that trapping points in addition to those found in a previous analysis may exist, finding furthermore that particle trajectories may approach a limit cycle that can be described by means of asymptotic methods. We show that these newly discovered fixed points persist temporarily in the presence of viscosity, and study the different transitions following viscous vortex mergers. We find that for moderate Reynolds numbers, the annular merger of the vortex crystals forms an annular vortex layer that can keep parti…",
-    "authors": "Jean-Régis Angilella, S. Ravichandran",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Wall-temperature effects in a turbulent hypersonic boundary layer in chemical non-equilibrium",
-    "doi": "10.1017/jfm.2026.11973",
-    "url": "https://doi.org/10.1017/jfm.2026.11973",
-    "abstract": "Hypersonic vehicles operate in extreme environments where intense aerodynamic heating, wall heat transfer and thermochemical non-equilibrium are tightly coupled. In this regime, wall temperature plays a pivotal role in mediating the interaction between turbulence, thermal transport and chemical activity, progressively undermining similarity properties derived for adiabatic or low-enthalpy flows. In this work, direct numerical simulations of a spatially evolving, zero-pressure-gradient hypersonic turbulent boundary layer under chemical non-equilibrium are performed to assess wall-temperature effects. The configuration corresponds to a Mach 10 flow characterised by a stagnation enthalpy sufficiently high to activate thermochemical processes. Three isothermal, non-catalytic wall conditions ar…",
-    "authors": "Marco Fratini, Matteo Bernardini",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "turbulence",
-      "heat transfer"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Enhanced ionic diffusion by intrinsic liquid–gas slippage",
-    "doi": "10.1017/jfm.2026.11975",
-    "url": "https://doi.org/10.1017/jfm.2026.11975",
-    "abstract": "Transport phenomena at liquid–gas interfaces remain not fully understood, particularly due to creating reproducible surfaces to quantify intrinsic slip and enhanced mass transport. Here we measure ionic diffusion currents across a bubble liquid film bounded by solid–liquid–gas interfaces under controlled salt gradients and surfactant concentrations. Ionic surfactant adsorption significantly increases the diffusion current, which peaks at 10 Superscript negative 1 10 − 1 $10^{-1}$ mM and decreases at higher concentrations. We attribute this non-monotonic behaviour to two competing effects: increased surface charge density and reduced slip length induced by surfactant adsorption. We develop an analytical theory for diffusion currents with slip boundaries, enabling extraction of the effective…",
-    "authors": "Meng Yan, Yanbo Xie",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Lattice Boltzmann based large eddy simulation of sweeping jet–crossflow interaction under varying skew angles",
-    "doi": "10.1017/jfm.2026.11992",
-    "url": "https://doi.org/10.1017/jfm.2026.11992",
-    "abstract": "This study numerically investigates the interaction characteristics of a sweeping jet (SWJ) with a crossflow using the lattice Boltzmann method (LBM) coupled with large eddy simulation. The SWJ is generated by imposing an unsteady phenomenological boundary model and the flow field is resolved using a recursive regularised LBM combined with the Smagorinsky subgrid-scale model. The predicted unsteady and time-averaged flow fields show good qualitative and quantitative agreement with experimental data. The spatio-temporal characteristics of the SWJ–crossflow interaction are systematically analysed under various skew angles. The skew angle governs the interaction mode and associated vortex dynamics, where beta equals 90 Superscript ring β = 90 ∘ $\\beta =90^\\circ$ yields the largest spanwise pe…",
-    "authors": "Jie Fan, Weihua Li, Shiyuan Mei, Yongliang Feng",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "lattice boltzmann method",
-      "lattice boltzmann",
-      "LBM",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "Synergetic Dynamical and Thermal Effects of Complex Terrain in Convection Initiation of a Heavy Rainfall Event in Ya'an, Southwest China",
-    "doi": "10.1029/2025jd046249",
-    "url": "https://doi.org/10.1029/2025jd046249",
-    "abstract": "Abstract Ya'an is located in the transition zone between the eastern Tibetan Plateau and the Sichuan Basin (SB), featuring a distinct trumpet‐shaped terrain. This complex topography provides unique thermodynamic and dynamic conditions for convective initiation (CI), with highly intricate mechanisms. Based on radar observations, National Centers for Environmental Prediction (NCEP) Global Forecast System (GFS) analysis and forecast data, and high‐resolution simulations using the Weather Research and Forecasting (WRF) model, this study investigates the terrain‐related triggering mechanisms of a heavy rainfall event that occurred on the southwestern slope of Ya'an on 19 July 2024. Results indicate that convection was initiated over the southwestern slope between 19:00 and 20:00 BJT, with the i…",
-    "authors": "Yuehan Zhang, Xin Xu, Xiuping Yao, Peng Wei",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "WRF",
-      "weather research and forecasting"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "Probabilistic Baseline Diurnal Cycle at Indonesian Surface Stations",
-    "doi": "10.1029/2026jd047121",
-    "url": "https://doi.org/10.1029/2026jd047121",
-    "abstract": "Abstract Previous studies highlight strong influences of large‐scale synoptic, intraseasonal, and seasonal perturbations on the diurnal cycle of the Indo‐Pacific Maritime Continent (MC). Isolating local diurnal forcing of insolation from other effects can be difficult. To address this difficulty, we introduce two new concepts: the probabilistic diurnal cycle and the coastal baseline diurnal cycle. The probabilistic approach is applicable to non‐Gaussian variables, such as rainfall and wind speed. Using seven years of observations from 31 surface stations across Indonesia, we establish the baseline diurnal cycle by identifying patterns of high probabilities across daily hours. In this baseline diurnal cycle, surface temperature rises from an early‐morning minimum to a midday peak. Weak land…",
-    "authors": "Khafid Rizki Pratama, Furqon Alfahmi, Muhammad Husein Nurrahmat, Nelly Florida Riama et al.",
-    "published": "2026-09-07",
-    "keywords_matched": [
-      "diurnal cycle",
-      "ABL"
     ]
   }
 ]
