@@ -1,5 +1,29 @@
 [
   {
+    "journal": "Geoscientific Model Development",
+    "title": "Global MPAS-A Simulations with a Constant Pressure Upper Boundary",
+    "doi": "10.5194/gmd-19-11549-2026",
+    "url": "https://doi.org/10.5194/gmd-19-11549-2026",
+    "abstract": "The height based vertical coordinate in the Model for Prediction Across Scales - Atmosphere (MPAS-A) was recently modified to optionally allow the upper boundary of the model domain to follow a constant pressure surface, which enables the vertical expansion and contraction of the atmosphere in response to diabatic heating and cooling for deep atmosphere applications extending into the mesosphere and thermosphere. The current study extends the testing of this generalized upper boundary formulation to assess its viability in global environments and for its use in real data applications. For a domain extending well into the thermosphere, an idealized 2-D diurnal heating test case is adapted to a 3-D global configuration and used to simulate a nearly steady periodic diurnal response that is qu…",
+    "authors": "Joseph Klemp, William Skamarock, Soudeh Kamali, Han-Li Liu et al.",
+    "published": "2026-12-07",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Geoscientific Model Development",
+    "title": "ODEM v1.1: a standalone dust emission model with interchangeable emission schemes and reanalysis forcings",
+    "doi": "10.5194/gmd-19-11585-2026",
+    "url": "https://doi.org/10.5194/gmd-19-11585-2026",
+    "abstract": "Dust emission estimates from global models differ widely, and both the emission scheme and the meteorological forcing contribute to the spread. The two contributions are difficult to separate when schemes and forcings are not varied independently. This paper presents ODEM v1.1, a standalone Python model that runs three families of dust emission schemes on a common surface state and a common forcing layer. The schemes are the Kok et al. (2014) scheme (K14), an albedo-based drag partition scheme after Chappell and Webb (2016) (AEM), and the Dust Entrainment and Deposition scheme as configured in GEOS-Chem with two source maps (DEAD-G, DEAD-Z). All configurations are run for 2006 at their published constants without tuning, under ERA5 and MERRA-2. Additional runs with ERA5 regridded to the ME…",
+    "authors": "Metin Baykara",
+    "published": "2026-12-07",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
     "journal": "Journal of Geophysical Research: Atmospheres",
     "title": "The Not So Dreary State of Storm Resolving Models",
     "doi": "10.1029/2026jd047058",
@@ -6149,30 +6173,6 @@
     "published": "2026-09-14",
     "keywords_matched": [
       "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "On the consistent similarity of equilibrium supersonic pressure-gradient turbulent boundary layers over smooth and rough walls",
-    "doi": "10.1017/jfm.2026.12007",
-    "url": "https://doi.org/10.1017/jfm.2026.12007",
-    "abstract": "The consistent outer-layer similarity of equilibrium supersonic pressure-gradient turbulent boundary layers (PGTBLs) over smooth and rough walls, which has not been systematically explored for rough-wall configurations, is investigated using a unified similarity theory and direct numerical simulations (DNS). A unified similarity framework applicable to both wall conditions is developed, within which a compressible pressure-gradient parameter, upper Lamda Subscript c Λ c $\\varLambda _c$ , is identified as the governing similarity parameter. The theory predicts that smooth- and rough-wall PGTBLs are self-similar when upper Lamda Subscript c Λ c $\\varLambda _c$ constant in the streamwise direction, and that consistent similarity between the two flows is achieved when they share the same upper…",
-    "authors": "Yuhan Wang, Yuehua Fan, Zepeng Yang, Xinliang Guo et al.",
-    "published": "2026-09-14",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Causal analysis of inner and outer motions in near-wall turbulence",
-    "doi": "10.1017/jfm.2026.12025",
-    "url": "https://doi.org/10.1017/jfm.2026.12025",
-    "abstract": "In this work we study the causality of near-wall inner and outer turbulent motions. The inner motions are defined as the self-sustained near-wall cycle and the outer motions as those living in the logarithmic layer exhibiting footprints on the near-wall region. Causal inference with three typical methods is performed, i.e. transfer entropy, information flow and the synergistic–unique–redundant decomposition of causality. The causal inference methods are first applied to several canonical problems to illustrate their abilities, including a linear problem, a nonlinear problem and a low-dimensional model of near-wall turbulence. It is demonstrated that all three methods can produce consistent causal findings. Furthermore, we study the causalities between the inner and outer turbulent motions …",
-    "authors": "Jingxuan Zhang, Zhengping Zhu, Limin Wang, Wei Gao et al.",
-    "published": "2026-09-14",
-    "keywords_matched": [
-      "turbulence"
     ]
   }
 ]
