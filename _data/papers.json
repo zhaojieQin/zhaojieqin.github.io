@@ -1,6 +1,18 @@
 [
   {
     "journal": "Geoscientific Model Development",
+    "title": "BiXiao: an AI-driven atmospheric environmental forecasting model with non-continuous grids",
+    "doi": "10.5194/gmd-19-11629-2026",
+    "url": "https://doi.org/10.5194/gmd-19-11629-2026",
+    "abstract": "High-precision and efficient atmospheric environmental forecasting is essential for protecting public health and supporting environmental management. However, traditional physics-based numerical models, while mechanistically interpretable, often struggle to balance computational cost and forecast accuracy. Although artificial intelligence (AI) has advanced rapidly in meteorological forecasting, most existing AI models are not optimized for atmospheric environmental prediction and rely primarily on gridded inputs, limiting their ability to incorporate monitoring-network observations. In this study, we develop and evaluate BiXiao as a regional AI-based atmospheric environmental forecasting model for the Beijing–Tianjin–Hebei region. BiXiao features a heterogeneous architecture that couples c…",
+    "authors": "Shengxuan Ji, Yawei Qu, Cheng Yuan, Tijian Wang et al.",
+    "published": "2026-12-08",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Geoscientific Model Development",
     "title": "Global MPAS-A Simulations with a Constant Pressure Upper Boundary",
     "doi": "10.5194/gmd-19-11549-2026",
     "url": "https://doi.org/10.5194/gmd-19-11549-2026",
@@ -21,6 +33,31 @@
     "published": "2026-12-07",
     "keywords_matched": [
       "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Spatial Variations and Underlying Drivers of New Particle Formation Over the Tibetan Plateau",
+    "doi": "10.1029/2026jd047562",
+    "url": "https://doi.org/10.1029/2026jd047562",
+    "abstract": "Abstract New particle formation (NPF) is an important source of cloud condensation nuclei (CCN), especially over pristine regions such as the Tibetan Plateau (TP). However, NPF over the TP remains poorly understood, hindering accurate assessment of aerosol–cloud–climate interactions. Here, we combined multi‐site in situ observations with WRF‐Chem simulations to investigate NPF over the TP during May–June. Both observations and simulations indicate that intensive NPF occurs mainly along the margins of the TP. Model results further suggest that dominant nucleation pathways differ substantially across regions. H 2 SO 4 –NH 3 –organics–H 2 O nucleation prevails over the southwestern TP due to sufficient NH 3 transported from South Asia, whereas organic‐involved pathways are more important over…",
+    "authors": "Shiyi Lai, Ximeng Qi, Xin Huang, Sijia Lou et al.",
+    "published": "2026-12-07",
+    "keywords_matched": [
+      "WRF"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Do We Need to Consider the Subgrid‐Scale Heterogeneity of Liquid‐Ice Mixing in Modeling Mixed‐Phase Stratiform Clouds in Regional Weather Prediction Models?",
+    "doi": "10.1029/2026jd046382",
+    "url": "https://doi.org/10.1029/2026jd046382",
+    "abstract": "Abstract Ice crystals in mixed‐phase stratiform clouds primarily grow via diffusional deposition by the Wegener‐Bergeron‐Findeisen (WBF) process. However, conventional models often assume homogeneous coexistence of liquid water and ice, which may exaggerate the efficiency of this process, leading to an underestimation of supercooled liquid water. While climate models have begun to account for this bias, the necessity of representing subgrid‐scale heterogeneity in regional weather prediction models remains uncertain. This study introduced a modified WBF parameterization into the Weather Research and Forecasting (WRF) Model, incorporating observation‐constrained relationships between subgrid heterogeneity in liquid‐ice mixing and liquid mass fraction to represent the fraction of ice crystals…",
+    "authors": "Yuting Deng, Yan Yin, Jing Yang, Chunsong Lu et al.",
+    "published": "2026-12-07",
+    "keywords_matched": [
+      "WRF",
+      "weather research and forecasting"
     ]
   },
   {
@@ -6137,42 +6174,6 @@
     "published": "2026-09-16",
     "keywords_matched": [
       "turbulence"
-    ]
-  },
-  {
-    "journal": "Advances in Atmospheric Sciences",
-    "title": "Poleward Redistribution of Tropical Cyclone Hazards over East Asia",
-    "doi": "10.1007/s00376-026-5906-y",
-    "url": "https://doi.org/10.1007/s00376-026-5906-y",
-    "abstract": "Abstract Tropical cyclones (TCs) in the western North Pacific have undergone notable changes over recent decades alongside ocean warming and large-scale atmospheric circulation variability. Using TC best-track data from 1980 to 2025, we identify a pronounced poleward redistribution of TC occurrence across East Asia. This redistribution is characterized by decreasing landfall likelihood at lower latitudes and increasing likelihood at higher latitudes, despite a decline in basin-wide TC genesis frequency. Consistent with this pattern, TC activity exhibits a poleward shift, with reduced occurrence south of 30°N and enhanced activity at higher latitudes, accompanied by more landward- and poleward-oriented tracks. The ratio of landfalling TCs decreases south of 20°N but increases north of 30°N,…",
-    "authors": "Jia Sun, Kang Sun, Shoude Guan, Qi Shu et al.",
-    "published": "2026-09-16",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "Midlevel Warm‐Core Development Associated With the Rapid Intensification of a Convectively Asymmetric Tropical Cyclone Under Strong Vertical Wind Shear",
-    "doi": "10.1029/2026jd046332",
-    "url": "https://doi.org/10.1029/2026jd046332",
-    "abstract": "Abstract Under strong environmental vertical wind shear (VWS), tropical cyclones (TCs) typically exhibit pronounced vertical tilt and precipitation asymmetry that are generally considered unfavorable for rapid intensification (RI). Nonetheless, some of these TCs still experience RI, presenting challenges for intensity forecasts. To better understand such events, this study investigates the characteristics and mechanisms of warm‐core evolution during the RI of the asymmetric Typhoon Krosa (2019). Unlike the double warm cores typically found in more symmetric RI TCs, both observations and a high‐resolution simulation show that the majority of Krosa's RI process features the development of a single midlevel warm core, which dominates the surface pressure drop. A potential temperature budget r…",
-    "authors": "Zewen Huang, Donglei Shi",
-    "published": "2026-09-15",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Disturbance growth analysis of pressure gradient transition flow with three-dimensional rough surfaces",
-    "doi": "10.1017/jfm.2026.12000",
-    "url": "https://doi.org/10.1017/jfm.2026.12000",
-    "abstract": "This study employs direct numerical simulations to examine the laminar-to-turbulent transition over a flat plate subjected to a favourable–adverse pressure gradient, incorporating isotropic/anisotropic and negatively skewed rough surfaces. The rough surfaces are positioned upstream of the separation point. By leveraging global stability analysis, inlet/local transient growth analysis and resolvent analysis, the combined effects of rough surface and adverse pressure gradients on disturbance growth mechanisms during transition are elucidated. The findings indicate that isotropic rough surfaces are most likely to trigger global instability, while streamwise modulation demonstrates the strongest inertia in this regard. Convective-type modes dominate near the outlet. As the system approaches th…",
-    "authors": "Weihao Ling, Stefania Cherubini, Zhiheng Wang, Wenlin Huang et al.",
-    "published": "2026-09-14",
-    "keywords_matched": [
-      "ABL"
     ]
   }
 ]
