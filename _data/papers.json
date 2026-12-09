@@ -1,5 +1,65 @@
 [
   {
+    "journal": "Energy & Environmental Science",
+    "title": "Molecular-to-polymer solvent gating controls two-step crystallization in flexible perovskite solar cells",
+    "doi": "10.1039/d6ee06140k",
+    "url": "https://doi.org/10.1039/d6ee06140k",
+    "abstract": "A molecular-to-polymer solvent gate governs a dynamic retain-then-release process of DMSO, optimizing two-step crystallization kinetics that enables suppressed buried voids and residual stress for high-performance flexible perovskite solar cells.",
+    "authors": "Ziling Zhang, Hanmo Mo, Jianfei Yang, Jiazheng Su et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Energy & Environmental Science",
+    "title": "Halogen-bond-locked self-assembled hole-selective multilayers for perovskite/TOPCon tandem solar cells",
+    "doi": "10.1039/d6ee06411f",
+    "url": "https://doi.org/10.1039/d6ee06411f",
+    "abstract": "Self-assembled hole-selective contacts are indispensable for high-performance perovskite/silicon tandem solar cells, yet their practical multilayer assemblies remain structurally vulnerable under operational stress, leading to interfacial collapse, inefficient charge transport, and...",
+    "authors": "Xin Li, Haofan Ma, Zhiqin Ying, Qingchun Fu et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Energy & Environmental Science",
+    "title": "Self-powered nitrogen plasma chemical transistor for efficient air nitrogen fixation and carbon–nitrogen coupling",
+    "doi": "10.1039/d6ee06628c",
+    "url": "https://doi.org/10.1039/d6ee06628c",
+    "abstract": "This work establishes a plasma field-effect mechanism for nitrogen synthesis. Via three-terminal gating, it enables active control of plasma energy and electron pathways, achieving self-powered, distributed synthesis of fine nitrogenous chemicals from air at ambient conditions.",
+    "authors": "Xinke Yu, Yueming Zhang, Longyi Li, Lindong Liu et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "On estimating superharmonic bound waves for unidirectional water waves",
+    "doi": "10.1017/jfm.2026.12406",
+    "url": "https://doi.org/10.1017/jfm.2026.12406",
+    "abstract": "This paper develops an approximate approach for the direct reconstruction of superharmonic bound waves associated with a given free wave. At present, exact approaches exist for second- and third-order irregular multidirectional waves, however, for higher orders only results for monochromatic waves exist. In addition, the computational demands of the exact formulations, particularly at third order, makes this calculation impractical for many applications involving realistic broadband wave groups. We introduce a variable wavenumber approximation for the superharmonic, which yields a convolutionally separable structure suitable for evaluation using the fast Fourier transform. This formulation allows superharmonic interactions of up to the fifth order to be computed efficiently using convoluti…",
+    "authors": "Xinyu Liu, Tianning Tang, Paul H. Taylor, Wouter Mostert et al.",
+    "published": "2026-12-09",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Scalar dissipation anomaly and scalar-gradient scaling in turbulence: A joint velocity–scalar multifractal description",
+    "doi": "10.1017/jfm.2026.12397",
+    "url": "https://doi.org/10.1017/jfm.2026.12397",
+    "abstract": "We revisit the problem of the scalar dissipation anomaly and the scaling of scalar gradients in passive scalar turbulence using theory and data from well-resolved direct numerical simulations (DNS) on grid sizes of up to 8192 cubed 8192 3 $8192^3$ , spanning Taylor-scale Reynolds numbers italic Re Subscript lamda Baseline equals 140 Re λ = 140 $\\textit{Re}_\\lambda =140$ – 1000 1000 $1000$ and Schmidt numbers italic Sc equals 1 Sc = 1 $\\textit{Sc} = 1$ – 512 512 $512$ . The theory is based on a joint multifractal description of longitudinal velocity increments and scalar increments, constrained by Yaglom’s law and extended to gradients via a fluctuating Batchelor cutoff scale. The DNS data show that the normalised mean scalar dissipation approaches a single asymptotic value as both italic R…",
+    "authors": "Dhawal Buaria",
+    "published": "2026-12-09",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
     "journal": "Geoscientific Model Development",
     "title": "BiXiao: an AI-driven atmospheric environmental forecasting model with non-continuous grids",
     "doi": "10.5194/gmd-19-11629-2026",
@@ -6113,67 +6173,6 @@
     "published": "2026-09-17",
     "keywords_matched": [
       "ABL"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "An online spectral nudging-based correction system: improving physical model forecasts by incorporating large-scale  circulations derived from machine learning models",
-    "doi": "10.5194/gmd-19-8673-2026",
-    "url": "https://doi.org/10.5194/gmd-19-8673-2026",
-    "abstract": "The development of traditional numerical weather prediction (NWP) relies on continuous advances in observation technology, data assimilation methods, numerical and parameterization algorithms, and the steady growth of computational resources, resulting in lengthy development cycles and relatively slow improvements in forecast skill. In recent years, machine learning (ML)-based weather forecasting models have advanced rapidly, and in some aspects, outperform traditional physical models, particularly in forecasting large-scale circulation. However, these ML-based models suffer from notable deficiencies, such as over-smoothing in forecasts and inadequate capability for predicting extreme weather events. In this study, an online correction system based on the spectral nudging (SN) method is de…",
-    "authors": "Yong Su, Jincheng Wang, Xueshun Shen, Couhua Liu et al.",
-    "published": "2026-09-17",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Broadband absorption of ocean wave energy using a graded array of heaving buoys in three dimensions",
-    "doi": "10.1017/jfm.2026.12015",
-    "url": "https://doi.org/10.1017/jfm.2026.12015",
-    "abstract": "The generation of renewable power from ocean waves at a commercial scale requires arrays of wave energy converters (WECs) to be designed for efficient power capture over broad frequency bands and a wide range of incident wave directions. Here, array designs are developed in a three-dimensional model based on linear potential-flow theory, by arranging heaving-buoy-type WECs into rows, and spatially grading the resonant properties of successive rows via linear spring–damper power take-off (PTO) mechanisms. The grading leverages theories for rainbow reflection and rainbow absorption, and involves analyses of Bloch waves and pole–zero pairs in complex frequency space to inform the array layout and choice of PTO parameters. The spacing within an array alters the resonant properties of the rows …",
-    "authors": "Amy-Rose Westcott, Luke G. Bennetts, Nataliia Y. Sergiienko, Benjamin S. Cazzolato et al.",
-    "published": "2026-09-16",
-    "keywords_matched": [
-      "ABL",
-      "wave energy"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Interaction of internal waves impinging upon stratified turbulence",
-    "doi": "10.1017/jfm.2026.11993",
-    "url": "https://doi.org/10.1017/jfm.2026.11993",
-    "abstract": "In the ocean, internal wave beams are generated by the barotropic tide passing over steep topography. Observations suggest that these wave beams are dissipated as they propagate into the upper ocean. This differs from idealised numerical simulations of wave propagation, in which the wave beams often reflect off the surface. Inspired by this discrepancy, we hypothesise that wave beams in the ocean can be absorbed by stratified turbulence, inhibiting their reflection. In this idealised study we perform three-dimensional direct numerical simulations, where stratified turbulence is generated in the top half of the domain and forcing is applied near the bottom, creating upward-propagating waves with fixed frequency that travel toward the turbulent layer. We apply dynamic mode decomposition to e…",
-    "authors": "Arefe Ghazi Nezami, Alexis K. Kaminski, Daniel Lecoanet, Bruce R. Sutherland",
-    "published": "2026-09-16",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Alignment response time for non-spherical particles in turbulence",
-    "doi": "10.1017/jfm.2026.12031",
-    "url": "https://doi.org/10.1017/jfm.2026.12031",
-    "abstract": "Evolution of spheroidal particle orientation in turbulence is a fundamental problem in particle-laden flows. In this study, we introduce a response time for the spheroidal particle orientation in turbulence, representing a time scale for the particle with different initial orientations aligned to a certain direction along a Lagrangian trajectory. This time scale characterises how fast the spheroids align in turbulence, and is analysed by direct numerical simulations of inertialess spheroids in homogeneous isotropic turbulence with Taylor Reynolds numbers ranging from 30 to 418. Our results reveal a power-law relationship between this response time scaled by Kolmogorov time scale and the shape parameter of spheroids.",
-    "authors": "Zhiwen Cui, Lihao Zhao",
-    "published": "2026-09-16",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Advances in Atmospheric Sciences",
-    "title": "Turbulence Intermittency Characteristics and Energy Balance over Three Distinct Land Surfaces",
-    "doi": "10.1007/s00376-026-5828-8",
-    "url": "https://doi.org/10.1007/s00376-026-5828-8",
-    "abstract": "",
-    "authors": "Heying Chang, Yan Ren, Hongsheng Zhang, Wei Wei et al.",
-    "published": "2026-09-16",
-    "keywords_matched": [
-      "turbulence"
     ]
   }
 ]
