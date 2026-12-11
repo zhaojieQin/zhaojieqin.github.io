@@ -300,12 +300,121 @@
     ]
   },
   {
+    "journal": "Energy & Environmental Science",
+    "title": "Oxygen-tunnel vertical channels enable programmed dense zinc deposition for stable aqueous batteries",
+    "doi": "10.1039/d6ee07330a",
+    "url": "https://doi.org/10.1039/d6ee07330a",
+    "abstract": "Oxygen-tunnel vertical channels on Zn anodes direct Zn 2+ transport and desolvation, enabling dense (002)-textured Zn deposition. This suppresses dendrites and hydrogen evolution, delivering ultra-stable aqueous zinc batteries.",
+    "authors": "Qianzheng Jin, Shenbo Guo, Chen Huang, Haoyu Lian et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Impacts of Mineral Dust Aging on Aerosol Optical Properties and Direct Radiative Effects Over Eastern China",
+    "doi": "10.1029/2026jd048415",
+    "url": "https://doi.org/10.1029/2026jd048415",
+    "abstract": "Abstract An online coupled regional chemistry‐climate model, RIEMS‐Chem was applied to investigate the impact of heterogeneous reactions on dust surfaces (dust aging) on aerosol compositions, optical properties, and direct radiative effects during a dust storm period on 28–31 March 2015 over eastern China. Model validation demonstrates a good model ability in reproducing meteorological variables, aerosol components and optical properties. Dust aging led to apparent increases in the scattering and absorption coefficients of dust aerosols, in contrast to the pronounced decreases in those of anthropogenic aerosols. Dust aging also induced remarkable changes in aerosol direct radiative effect (DRE) over eastern China during the dust backflow stage. At the surface, dust aging increased the magn…",
+    "authors": "Jing Wang, Zhiwei Han, Lin Liang, Xiaole Pan et al.",
+    "published": "2026-12-11",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Observed Kain‐Fritsch Trigger Function Values for Convective and Non‐Convective Cases in the Southern Great Plains Region",
+    "doi": "10.1029/2026jd047465",
+    "url": "https://doi.org/10.1029/2026jd047465",
+    "abstract": "Abstract Convective parameterization schemes (CPSs) are used in coarse numerical weather prediction (NWP) models to represent the collective, subgrid‐scale effects of convective clouds. A key component is the trigger function (TF), which determines the possibility of deep moist convection within an NWP grid cell. Combining both Weather Research and Forecasting (WRF) simulations, and observations from the Atmospheric Radiation Measurement Southern Great Plains facility, these are used as inputs into a standalone one‐dimensional Kain‐Fritsch CPS model to evaluate the TF. Using observed cloud base height, cloud base vertical velocity (CBVV), and combining both increased the TF activation rate from a baseline of 2%–11% to 70%–73%, 43%–45% and 80%–83%, respectively. However, this increase in th…",
+    "authors": "David T. Haliczer, John R. Mecikalski",
+    "published": "2026-12-11",
+    "keywords_matched": [
+      "WRF",
+      "weather research and forecasting"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Stratospheric Balloon Observations of Infrasound From the 2021–2022 Hunga Eruptive Sequence and Its 19 December 2021 Eruption",
+    "doi": "10.1029/2026jd047704",
+    "url": "https://doi.org/10.1029/2026jd047704",
+    "abstract": "Abstract Balloon‐borne infrasound monitoring has undergone a revival over the past decade, enabling high‐sensitivity acoustic recordings of geophysical events. The cataclysmic 15 January 2022 Hunga Tonga eruption demonstrated the exceptional infrasound detection capabilities of stratospheric balloons, but the advantages for monitoring more common eruptions remain unassessed. This study evaluates the potential of balloon‐borne measurements for volcanic monitoring by analyzing the entire December 2021–January 2022 Hunga Tonga eruptive sequence using observations from five Strateole‐2 superpressure balloons and the International Monitoring System (IMS) ground‐based infrasound network. Balloon records reveal the full chronology of the sequence, showing excellent agreement with satellite and se…",
+    "authors": "Paul Hardy, Aurélien Podglajen, Alexis Le Pichon, Constantino Listowski et al.",
+    "published": "2026-12-11",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Sectoral Contributions to Atmospheric Mercury Deposition Over India: Sensitivity to Chemical Mechanisms",
+    "doi": "10.1029/2025jd046252",
+    "url": "https://doi.org/10.1029/2025jd046252",
+    "abstract": "Abstract India, the second‐largest global emitter of atmospheric mercury (Hg) and a signatory to the Minamata Convention, lacks a comprehensive assessment of anthropogenic Hg sources and their regional impacts. Atmospheric oxidation pathways remain a major source of uncertainty in simulating Hg deposition, yet their influence on source attribution is poorly quantified. Using the GEOS‐Chem model with two established chemical mechanisms, a multi‐oxidant and a bromine (Br) mechanism, we quantify the sensitivity of Hg concentrations, deposition, and sectoral contributions over India. Relative to the Br mechanism, the multi‐oxidant mechanism produces slightly lower gaseous elemental mercury (GEM) and higher reactive mercury (RM) concentrations, with lower wet deposition over the Western Ghats a…",
+    "authors": "Chakradhar Reddy Malasani, Ankit Patel, Basudev Swain, Yaswanth Pulipati et al.",
+    "published": "2026-12-11",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
     "journal": "Advances in Atmospheric Sciences",
     "title": "A 1-km Daily Surface Soil Heat Flux Dataset over the Tibetan Plateau (2000–24) Using a DenseMLP-Based Transfer Learning Framework",
     "doi": "10.1007/s00376-026-6306-z",
     "url": "https://doi.org/10.1007/s00376-026-6306-z",
     "abstract": "Abstract Surface soil heat flux ( G 0 ) is critical to surface energy partitioning and permafrost changes, but high-resolution spatiotemporal datasets over the Tibetan Plateau (TP) are still lacking. This study presents a 1-km spatially resolved daily G 0 dataset covering 2000–24, generated using a DenseMLP-based transfer learning framework integrating multi-source remote sensing, reanalysis, and in-situ measurement data. Evaluation via the leave-one-site-out cross-validation strategy yields an overall r 2 of 0.63, a Bias of 0.0 W m −2 , an MAE of 5.0 W m −2 , and an RMSE of 6.6 W m −2 , confirming reliable point-scale accuracy. The dataset exhibits strong spatial heterogeneity on the TP, with high values (&gt;3.5 W m −2 ) in the arid northern and western regions and low values (&lt;1.0 W …",
     "authors": "Yan Li, Lingjie Liu, Lin Zhao, Chunlin Huang et al.",
+    "published": "2026-12-10",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Diapycnal tracer transport driven by the frontogenesis of a dense filament",
+    "doi": "10.1017/jfm.2026.12392",
+    "url": "https://doi.org/10.1017/jfm.2026.12392",
+    "abstract": "Submesoscale processes, occurring at intermediate scales between mesoscale eddies and boundary-layer turbulence, play a crucial role in driving vertical transport from the ocean surface into the interior. The dynamics of submesoscale currents typically involves complex interactions with boundary-layer turbulence. However, the mechanisms by which these multiscale processes combine to transport tracers, such as pollutants and nutrients, are not yet fully understood. This study uses large-eddy simulation to investigate passive tracer transport associated with a submesoscale dense filament. Intense turbulence develops during frontogenesis, leading to strong diapycnal tracer transport into the ocean interior. While part of this transport arises from the direct turbulent flux, represented by the…",
+    "authors": "Tong Bo, James C. McWilliams, Marcelo Chamecki",
+    "published": "2026-12-10",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Drag reduction through wall oscillations in temporal turbulent boundary layers",
+    "doi": "10.1017/jfm.2026.12370",
+    "url": "https://doi.org/10.1017/jfm.2026.12370",
+    "abstract": "We perform direct numerical simulations to investigate incompressible temporal turbulent boundary layers (TBLs) actively controlled through spanwise wall oscillations. Unlike spatial approaches, the adopted temporal configuration is homogeneous in the streamwise direction, while preserving the inherent development of the boundary layer over time. This set-up bridges the gap between external and fully developed internal flows: it captures the intrinsic variation of inner-scaled oscillation parameters driven by the TBL growth, while simplifying statistical equations and the numerical set-up. We validate this methodology against spatial TBL data. An analysis of the actuation onset reveals that the initial transients remain strictly confined to their respective spatial and temporal dependencie…",
+    "authors": "Filippo Moroni, Gabriele Boga, Andrea Cimarelli, Enrico Stalio",
+    "published": "2026-12-10",
+    "keywords_matched": [
+      "drag reduction"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Modeling of a Degassing Volcanic Plume Using Two Different Aerosol and Chemical Mechanisms: Insights From Comparisons With Satellite Retrievals and In Situ Observations",
+    "doi": "10.1029/2026jd048117",
+    "url": "https://doi.org/10.1029/2026jd048117",
+    "abstract": "Abstract Volcanic degassing is a major natural source of atmospheric SO 2 and an important contributor to sulfate aerosols. WRF‐Chem with a nested two‐domain configuration driven by daily SO 2 emission fluxes and injection heights derived from ground‐based spectrometer is used to model the degassing plume from Taal Volcano in the Philippines. Model performance is evaluated using in situ aircraft measurements from the NASA‐ASIA‐AQ field campaign and satellite observations using two chemical–aerosol configurations: the modal RACM‐MADE‐VBS and the sectional SAPRC‐MOSAIC schemes. WRF‐Chem reproduces the spatial patterns and magnitude of satellite‐retrieved SO 2 and AOD and captures the timing of in‐plume enhancements in SO 2 and sulfate along the aircraft track, although some positional offset…",
+    "authors": "Manas R. Mohanty, Pablo E. Saide, Julianna A. Christopoulos, Manish Shrivastava et al.",
+    "published": "2026-12-10",
+    "keywords_matched": [
+      "WRF"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Issue Information",
+    "doi": "10.1029/jgrd.71242",
+    "url": "https://doi.org/10.1029/jgrd.71242",
+    "abstract": "No abstract is available for this article.",
+    "authors": "",
     "published": "2026-12-10",
     "keywords_matched": [
       "ABL"
@@ -6052,115 +6161,6 @@
     "abstract": "The nonlinear hydroelastic response of a floating ice sheet to a moving load is investigated in two dimensions through a systematic reduction, spanning from the fully nonlinear Euler equations to a low-dimensional dynamical system. By incorporating linear damping to model dissipation, we demonstrate that the steady-state response exhibits an S-shaped bifurcation structure, giving rise to bistability and hysteretic transitions. By projecting the forced–dissipative Whitham equation onto a two-dimensional manifold, we establish a formal analogy between this hydroelastic wave problem and the forced–damped Duffing oscillator – the prototypical model for such folding bifurcations. This reduction reveals that the spatial lag between the load and the peak ice deflection manifests as a temporal pha…",
     "authors": "Ganghua Hu, Wangyang Zhao, Zhan Wang",
     "published": "2026-09-25",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "TEMPO Exposes Systematic Deficiencies in Simulating Daylight Formaldehyde Variability During the 2024 Growing Season: A Classification‐Based Evaluation of WRF‐CMAQ",
-    "doi": "10.1029/2026jd047766",
-    "url": "https://doi.org/10.1029/2026jd047766",
-    "abstract": "Abstract Formaldehyde (HCHO) serves as a useful tracer of tropospheric photochemistry, linking volatile organic compound emissions to atmospheric oxidation capacity and ozone production. The Tropospheric Emissions: Monitoring of Pollution (TEMPO) geostationary satellite provides unprecedented hourly daylight observations of HCHO across North America. Taking a geographically agnostic approach, we classify 1.2 million TEMPO hourly profiles from the May to September 2024 growing season into six daylight evolution patterns: (i) northeastern forests with steady accumulation, (ii) southeastern isoprene/anthropogenic hotspots with dome‐shaped patterns, (iii) southwestern arid regions with morning peaks and afternoon decline, (iv) coastal environments with decreasing patterns, (v) background with …",
-    "authors": "Amir H. Souri, Sarah A. Strode, Junhua Liu, Gonzalo Gonzalez Abad et al.",
-    "published": "2026-09-24",
-    "keywords_matched": [
-      "WRF"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "Size‐Resolved Particle Effective Density in the Free Troposphere at Mt. Hua, China: Influence of Chemical Aging and Sources",
-    "doi": "10.1029/2026jd046678",
-    "url": "https://doi.org/10.1029/2026jd046678",
-    "abstract": "Abstract Effective density ( ρ eff ) is a key physical property of atmospheric particles, yet it has rarely been investigated in free tropospheric environments. It is largely determined by chemical compositions and particle morphology, providing valuable insights into atmospheric evolution and air‐mass aging. Here, size‐resolved ρ eff was measured at Mount Hua (2060 m a.s.l.) in the Fenwei Plain, China, during autumn 2021, using a coupled differential mobility analyzer‐centrifugal particle mass analyzer‐condensation particle counter (DMA‐CPMA‐CPC) system. We found that the ρ eff increased from 1.40 g cm −3 at 50 nm to 1.54 g cm −3 at 350 nm, generally higher than those observed for similar size ranges at ground‐level sites (∼1.2–1.4 g cm −3 ), indicating a reduced contribution from low‐den…",
-    "authors": "Yaqing Zhou, Jiaen Cai, Nan Ma, Qiyuan Wang et al.",
-    "published": "2026-09-24",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "A hybrid method for winter road surface temperature prediction using improved LSTMs and stacking-based ensemble learning",
-    "doi": "10.5194/gmd-19-9035-2026",
-    "url": "https://doi.org/10.5194/gmd-19-9035-2026",
-    "abstract": "Accurate prediction of road surface temperature (RST) is essential for proactive winter road maintenance and traffic safety management. However, existing approaches – ranging from physics-based models to data-driven methods – either require detailed pavement thermal parameters that are rarely available at operational road meteorological stations, or lack the capacity to simultaneously exploit local meteorological analogues and long-range temporal dependencies in an interpretable ensemble framework. This study proposes the Improved LSTMs Ensemble with Stacking (ILES) framework, which integrates two base learners with partially complementary predictive characteristics within a stacking ensemble employing out-of-fold cross-validation. The first base learner, KNN-LSTM, augments sequential mode…",
-    "authors": "Wanting Li, Linyi Zhou, Xianghua Wu, Yuanhong Guan et al.",
-    "published": "2026-09-24",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Growth of small localised perturbations in surface quasi-geostrophic turbulence",
-    "doi": "10.1017/jfm.2026.12088",
-    "url": "https://doi.org/10.1017/jfm.2026.12088",
-    "abstract": "The butterfly effect, namely the amplification of an initially localised infinitesimal perturbation, is a fundamental hallmark of chaotic systems. While this phenomenon is well understood in low-dimensional chaotic systems, its implications become more complex in spatially extended systems characterised by multiple temporal and spatial scales, such as geophysical flows. In this letter, we investigate the butterfly effect by examining the evolution of infinitesimal localised perturbations in a minimal model of mesoscale geophysical turbulence. We find that localised perturbations exhibit a highly variable dynamics, including an initial transient regime during which perturbation energy decreases while the error spectrum shifts from the injection scale toward the system’s most unstable config…",
-    "authors": "Victor de Jesus Valadão, Massimo Cencini, Filippo De Lillo, Stefano Musacchio et al.",
-    "published": "2026-09-23",
-    "keywords_matched": [
-      "turbulence",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "Simulations of SOA Formation Using CMAQ‐UNIPAR During the 2019 FIREX‐AQ Campaign",
-    "doi": "10.1029/2026jd046746",
-    "url": "https://doi.org/10.1029/2026jd046746",
-    "abstract": "Abstract Wildfire smoke contains a large amount of phenolic hydrocarbons (HCs) that react with atmospheric oxidants, producing secondary organic aerosol (SOA). In this study, the UNIfied Partitioning Aerosol‐phase Reaction (UNIPAR) model was integrated into the Community Multiscale Air Quality Modeling System (CMAQ) to predict SOA over the West Coast of the United States during the Fire Influence on Regional to Global Environments Experiment‐Air Quality (FIREX‐AQ) campaign. UNIPAR predicts SOA formation via multiphase reactions of explicitly predicted products from the oxidation of precursor HCs. In CMAQ‐UNIPAR, various phenolic HCs were surrogated with phenol, cresol, and catechol, and their parameters were established for three oxidation pathways (OH radicals, O 3 , and NO 3 radicals). P…",
-    "authors": "Ganghan Kim, Myoseon Jang, Jinsoo Park",
-    "published": "2026-09-23",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "Mechanisms of ENSO‐Modulated Precipitation Seasonality in Southeastern China and Implications for Stalagmite δ\n                    <sup>18</sup>\n                    O Records",
-    "doi": "10.1029/2026jd047681",
-    "url": "https://doi.org/10.1029/2026jd047681",
-    "abstract": "Abstract Southeastern China (SEC) lies within the core region of the East Asian monsoon and exhibits pronounced hydroclimatic variability associated with the El Niño–Southern Oscillation (ENSO). Instrumental and modeling studies indicate that ENSO influences regional precipitation primarily through changes in seasonality rather than annual mean precipitation. However, it remains unclear whether SEC stalagmite δ 18 O records reliably capture this signal to extend reconstructions of ENSO‐related variability beyond the instrumental period. Here we combine instrumental observations and simulated data from the Isotope‐incorporated Global Spectral Model (IsoGSM) to characterize the modern hydroclimatic response to ENSO and evaluate a high‐resolution stalagmite δ 18 O record (YQ15‐1, 1987–2015 CE…",
-    "authors": "Yueer Li, Haiwei Zhang, Ashish Sinha, Hanying Li et al.",
-    "published": "2026-09-23",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "The North American CORDEX-CMIP6 WRF evaluation run: comparing historical simulations from 25 km to convection-permitting scales",
-    "doi": "10.5194/gmd-19-8995-2026",
-    "url": "https://doi.org/10.5194/gmd-19-8995-2026",
-    "abstract": "Earth system models (ESMs) provide essential insight into large-scale climate variability and change but often lack the spatial resolution required to represent fine-scale processes critical for regional impacts and adaptation planning. To help address this gap, we present an updated high-resolution regional climate simulation for North America (NA) as part of the Coordinated Regional Downscaling Experiment (CORDEX). We evaluate a new reanalysis forced NA-CORDEX simulation at 12 km resolution against observational datasets, an earlier NA-CORDEX CMIP5 simulation (25 km), and the convection-permitting CONUS-404 simulation (4 km). Through these comparisons, we assess how horizontal resolution and regional model configuration influence historical differences from reanalysis and the representat…",
-    "authors": "Jacob Stuivenvolt-Allen, Trude Eidhammer, Rachel McCrary, Melissa Bukovsky et al.",
-    "published": "2026-09-23",
-    "keywords_matched": [
-      "WRF"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "Moist Available Potential Energy, Multiscale Energetics and the Multiscale Dynamics Governing an Extremely Devastating Rainstorm",
-    "doi": "10.1029/2026jd046750",
-    "url": "https://doi.org/10.1029/2026jd046750",
-    "abstract": "Abstract An unprecedented record‐breaking extreme hourly rainfall event (201.9 mm/hr) occurred on 20 July 2021, at the Zhengzhou Station, China. In previous studies, a meso‐‐scale convective storm is found to be the direct process causing the rainfall; also found is the impact of processes on other scales (synoptic‐ and meso‐scales), in enhancing moisture supplement, wind convergence, vertical wind shear, etc. How these processes, which lie on distinct scales, may interact, and/or, how the interaction may play a role, remain elusive. Motivated by the seminal theoretical work of Lilly (1986, https://doi.org/10.1175/1520‐0469(1986)043&lt;0113:tseapo&gt;2.0.co;2 ), we hence explore this aspect of the storm dynamics, using the functional analysis tool, multiscale window transform (MWT), and th…",
-    "authors": "Jiwang Ma, Yineng Rong, X. San Liang, Renhe Zhang et al.",
-    "published": "2026-09-22",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "DIRECT 1.0: a diffusion-based generative model for dense sea surface temperature reconstructions from sparse satellite observations",
-    "doi": "10.5194/gmd-19-8915-2026",
-    "url": "https://doi.org/10.5194/gmd-19-8915-2026",
-    "abstract": "Satellite sea surface temperature (SST) observations are frequently obscured by cloud cover, creating large gaps that must be reconstructed for many oceanographic and climate applications. Because multiple high-resolution SST fields may be consistent with the same sparse observations, this reconstruction problem is inherently ambiguous. Nevertheless, most existing approaches remain deterministic, producing a single estimate that is often overly smooth, may contain unrealistic artifacts, and provides limited or unreliable uncertainty estimates. To address these limitations, we introduce DIRECT, a conditional generative framework for dense SST reconstruction that models the full distribution of plausible solutions rather than a single deterministic estimate. DIRECT is based on a rectified fl…",
-    "authors": "Grega Rovšček, Matjaž Ličer, Alexander Barth, Matej Kristan",
-    "published": "2026-09-22",
     "keywords_matched": [
       "ABL"
     ]
