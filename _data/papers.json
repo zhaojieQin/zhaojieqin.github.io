@@ -313,6 +313,42 @@
   },
   {
     "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Turbulent Transport Dissimilarity Modulates the Relationship Between CO\n                    <sub>2</sub>\n                    Flux and Surface Energy Balance Closure",
+    "doi": "10.1029/2026jd047670",
+    "url": "https://doi.org/10.1029/2026jd047670",
+    "abstract": "Abstract Although large eddies are widely recognized as an important contributor to the surface energy balance (SEB) non‐closure problem, whether they comparably affect the flux remains unclear. Understanding the processes governing heat and transport, and the resulting relationship between and SEB closure, is important for interpreting eddy covariance (EC) measurements and constraining carbon‐flux estimates. Using EC data from a subtropical grassland site, we investigated the relationship between and SEB closure ratio (SEBCR). We found an approximately linear relationship between and SEBCR under nighttime stable conditions, but a distinct non‐monotonic relationship under daytime unstable conditions. This contrast is associated with stability‐dependent variations in turbulent transport sim…",
+    "authors": "Changxing Lan, Jielan Xie, Ye Wang, Jian Hang et al.",
+    "published": "2026-12-12",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Street‐ to Space‐Based Observations for Quantifying Air Pollution in New York City: Insights From Portable Instruments, Satellites, and Numerical Models",
+    "doi": "10.1029/2026jd047768",
+    "url": "https://doi.org/10.1029/2026jd047768",
+    "abstract": "Abstract New York City (NYC), the most populous US city, faces significant air pollution challenges and related health impacts. This study uses data from the Portable Atmospheric Composition Kit (PACK) backpack deployed in Summer 2023 across the NYC area to quantify air pollution levels at street‐scale typically experienced by a resident of NYC. Across multiple walks and rides (bike, bus and subway) over a 4‐week period (22 July–16 August 2023), PM 2.5 medians varied between 5 and 35 μg m −3 , while ozone medians varied between 10 and 65 ppbv. Underground subway platforms had the highest measured PM 2.5 levels (up to 80 μg m −3 at high temporal resolution). Two surface networks (Air Quality System of the US Environmental Protection Agency (EPA) and citizen science PurpleAir), three air qua…",
+    "authors": "Audrey Gaudel, Prathap Ramamurthy, Kadir Sari, Harold Gamarro et al.",
+    "published": "2026-12-12",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Investigating the Contribution of Stratiform and Convective Rainfall to Urban Flooding Through Radar Observations",
+    "doi": "10.1029/2026jd047258",
+    "url": "https://doi.org/10.1029/2026jd047258",
+    "abstract": "Abstract Intense, short‐duration convective rainfall (COV) has received considerable attention as a primary driver of urban flooding in recent years. By contrast, stratiform rainfall (STR) is widespread and spatially uniform with low intensity, and its role in flood generation has often been considered secondary rather than systematically quantified. This study demonstrates that STR, through its synergistic interactions with COV, is an important driver of urban flood extremes. Using radar‐based Quantitative Precipitation Estimation (QPE) and rainfall type flag data, we conducted hydrological experiments in the Qing River catchment, an urban basin in Beijing, China. The results indicate that, in addition to COV, STR increased flood peaks by 3%–74% and runoff volumes by 7%–74%, and these con…",
+    "authors": "Jinyu Xu, Xuejian Cao, Youcun Qi, Donghuan Li et al.",
+    "published": "2026-12-12",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
     "title": "Impacts of Mineral Dust Aging on Aerosol Optical Properties and Direct Radiative Effects Over Eastern China",
     "doi": "10.1029/2026jd048415",
     "url": "https://doi.org/10.1029/2026jd048415",
@@ -6124,45 +6160,6 @@
     "published": "2026-09-25",
     "keywords_matched": [
       "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Drag reduction and subcritical turbulence in controlled pipe flows",
-    "doi": "10.1017/jfm.2026.12073",
-    "url": "https://doi.org/10.1017/jfm.2026.12073",
-    "abstract": "Pipe flow controlled by streamwise-travelling waves of azimuthal wall velocity is studied using direct numerical simulations at a bulk Reynolds number italic Re Subscript b Baseline equals 4900 Re b = 4900 $\\textit{Re}_b=4900$ . A comprehensive analysis of drag reduction shows that the flow response differs fundamentally from that of channel flow. Under suitable forcing, pipe flow relaminarises, whereas channel flow does not. Depending on the control parameters, the flow exhibits the spatially localised turbulent state characteristic of transitional pipe flow, with turbulent puffs persisting at bulk Reynolds numbers up to three times higher than in the uncontrolled case. The bulk Reynolds number alone does not determine the onset of localisation. Moreover, drag reduction, which alters the …",
-    "authors": "Emanuele Gallorini, Daniele Massaro, Philipp Schlatter, Maurizio Quadrio",
-    "published": "2026-09-25",
-    "keywords_matched": [
-      "turbulence",
-      "ABL",
-      "drag reduction"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "An iterative method to link surface roughness and turbulent mean-flow response using resolvent analysis",
-    "doi": "10.1017/jfm.2026.12017",
-    "url": "https://doi.org/10.1017/jfm.2026.12017",
-    "abstract": "A physics-based model is developed to predict the spatially varying sensitivity of turbulence to roughness geometry and the corresponding flow modifications. Resolvent analysis with a drag-normalized, Reynolds-decomposed volume penalization is formulated to efficiently link the mean flow profile to predictions of the drag force, wake field fluctuations, and dispersive stresses for broadband (sandgrain) surface roughness. An eddy viscosity approach models the modification of the stochastic stress arising due to the attenuation of convecting fluctuations within the roughness sublayer. Crucially, these components link the mean-flow profile to the force profiles and stresses which determine its shape, so that the model can be iteratively solved for a given bulk flow over a surface roughness, s…",
-    "authors": "Miles Chan, Oliver Khan, Ugo Piomelli, Beverley McKeon",
-    "published": "2026-09-25",
-    "keywords_matched": [
-      "wake",
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Nonlinear hydroelastic response of an ice sheet to a moving load: Bifurcation and stability",
-    "doi": "10.1017/jfm.2026.12100",
-    "url": "https://doi.org/10.1017/jfm.2026.12100",
-    "abstract": "The nonlinear hydroelastic response of a floating ice sheet to a moving load is investigated in two dimensions through a systematic reduction, spanning from the fully nonlinear Euler equations to a low-dimensional dynamical system. By incorporating linear damping to model dissipation, we demonstrate that the steady-state response exhibits an S-shaped bifurcation structure, giving rise to bistability and hysteretic transitions. By projecting the forced–dissipative Whitham equation onto a two-dimensional manifold, we establish a formal analogy between this hydroelastic wave problem and the forced–damped Duffing oscillator – the prototypical model for such folding bifurcations. This reduction reveals that the spatial lag between the load and the peak ice deflection manifests as a temporal pha…",
-    "authors": "Ganghua Hu, Wangyang Zhao, Zhan Wang",
-    "published": "2026-09-25",
-    "keywords_matched": [
-      "ABL"
     ]
   }
 ]
