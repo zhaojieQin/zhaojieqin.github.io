@@ -349,6 +349,19 @@
   },
   {
     "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Distinct Dynamical Regimes Govern Summer Compound Wind–Solar Droughts Over China",
+    "doi": "10.1029/2026jd046930",
+    "url": "https://doi.org/10.1029/2026jd046930",
+    "abstract": "Abstract Compound low‐solar‐radiation and low‐wind events, hereafter referred to as wind–solar droughts, pose a growing threat to renewable energy reliability, yet their dynamical drivers remain poorly understood. Here we develop a multi‐variable density‐based clustering framework to objectively identify spatiotemporally coherent wind–solar drought events across China during boreal summer. Rather than relying on threshold‐based event definitions, our method preserves event continuity while capturing the joint variability of wind and solar radiation anomalies. We identify three physically distinct dynamical regimes governing summer wind–solar drought events. Over the northern Tibetan Plateau, anomalous southerlies interacting with strong climatological meridional temperature gradients gener…",
+    "authors": "Chuting Jiang, Ya Wang, Gang Huang, Fei Liu et al.",
+    "published": "2026-12-12",
+    "keywords_matched": [
+      "ABL",
+      "renewable energy"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
     "title": "Impacts of Mineral Dust Aging on Aerosol Optical Properties and Direct Radiative Effects Over Eastern China",
     "doi": "10.1029/2026jd048415",
     "url": "https://doi.org/10.1029/2026jd048415",
@@ -6148,18 +6161,6 @@
     "published": "2026-09-25",
     "keywords_matched": [
       "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Semi-analytical eddy-viscosity and backscattering closures for 2-D geophysical turbulence",
-    "doi": "10.1017/jfm.2026.12056",
-    "url": "https://doi.org/10.1017/jfm.2026.12056",
-    "abstract": "Physics-based eddy-viscosity and backscattering closures are widely used for large-eddy simulation (LES) of geophysical turbulence, but their key parameters are often chosen empirically. Here, we develop a semi-analytical framework for estimating these parameters in two-dimensional (2-D) geophysical turbulence by adapting a Lilly-type scaling argument. Specifically, we obtain closed-form estimates, up to an amplitude constant, for the coefficients of the Leith and Smagorinsky eddy-viscosity closures, a biharmonic eddy-viscosity closure and the Jansen–Held backscattering closure with a prescribed backscattering fraction. The amplitude constant appears in the turbulent kinetic energy direct-cascade spectrum and can be diagnosed from a few direct numerical simulation (DNS) or eddy-resolving s…",
-    "authors": "Yifei Guan, Pedram Hassanzadeh",
-    "published": "2026-09-25",
-    "keywords_matched": [
-      "turbulence"
     ]
   }
 ]
