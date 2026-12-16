@@ -444,6 +444,54 @@
     ]
   },
   {
+    "journal": "Energy & Environmental Science",
+    "title": "Tailoring the spin state of Fe-based perovskite cathodes for fast oxygen electrocatalysis",
+    "doi": "10.1039/d6ee06383g",
+    "url": "https://doi.org/10.1039/d6ee06383g",
+    "abstract": "Yb doping promotes the low-spin to intermediate-spin transition of Fe 3+ , accelerating oxygen reduction kinetics and enabling the development of efficient, durable protonic ceramic fuel cells.",
+    "authors": "Jingnan Zou, Wei Cao, Haoqing Lin, Yan Liu et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Energy & Environmental Science",
+    "title": "Defect-Driven Ordered Fullerene Assembly via Exohedral-Group Engineering Enables High-Performance Inverted Perovskite Solar Cells",
+    "doi": "10.1039/d6ee06417e",
+    "url": "https://doi.org/10.1039/d6ee06417e",
+    "abstract": "In inverted perovskite solar cells, disordered packing and inherently weak interfacial interactions of the representative solution-processed fullerene electron transporting layer (ETL), [6,6]-phenyl-C 61 -butyric acid methyl ester (PCBM), critically limit the device...",
+    "authors": "Yanxia Lin, Lingxuan Wang, Enlong Hou, Zhou Xing et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Research on the Particle Size Distribution of Dust Emitted From Natural Soil Surfaces by Field Wind Tunnel Experiments",
+    "doi": "10.1029/2026jd047252",
+    "url": "https://doi.org/10.1029/2026jd047252",
+    "abstract": "Abstract The particle size distribution (PSD) of emitted dust from natural surface is a critical yet poorly constrained parameter in dust emission models. The mechanisms governing its variability remain debated, largely due to a lack of systematic field‐based measurements under controlled wind conditions. In this study, we conducted portable field wind tunnel experiments combined with multi‐channel DustTrak 8543 monitors to investigate the PSD of emitted dust from five major land types in northern China—farmland (FL), degraded grassland (GL), sandy land (SL), desert steppe (DS), and Gobi (GB). The results showed that the PM 2.5 /PM 10 ratio varied significantly across land types, with the highest value observed for farmlands, followed by sandy lands, Gobi, grasslands, and desert steppes. F…",
+    "authors": "Yuan Yixiao, Wang Rende, Zou Xueyong, Ma Yanmei et al.",
+    "published": "2026-12-16",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Geoscientific Model Development",
+    "title": "A coupled atmosphere-ocean model of the Great Barrier Reef: ACCESS-EMS-GBR v1.0",
+    "doi": "10.5194/gmd-19-11969-2026",
+    "url": "https://doi.org/10.5194/gmd-19-11969-2026",
+    "abstract": "We present a new regional coupled atmosphere and ocean model of the Great Barrier Reef (GBR), Australia, called ACCESS-EMS-GBR v1.0. The model comprises a regional configuration of the Australian Community Climate and Earth System Simulator (ACCESS) atmospheric model (the United Kingdom Met Office Unified Model) set up over the north-eastern Australian region (6–31° S, 141–163° E), coupled to the Commonwealth Scientific and Industrial Research Organisation Environmental Modelling Suite (EMS) hydrodynamic and biogeochemical model of the GBR (7–28° S, 142–157° E). The ACCESS-EMS-GBR model includes detailed aerosol and cloud microphysics in the atmosphere, as well as hydrodynamics, biogeochemistry, ecology and coral reef processes in the ocean. When coupled, the models form a valuable tool fo…",
+    "authors": "Rebecca L. Jackson, Matthew T. Woodhouse, Mark Baird, Clothilde Langlais et al.",
+    "published": "2026-12-16",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "Quartic Lyapunov functions for global fluid stability",
     "doi": "10.1017/jfm.2026.12417",
@@ -6111,56 +6159,6 @@
     "published": "2026-10-01",
     "keywords_matched": [
       "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Generation of double emulsions in a gas phase in a microchannel",
-    "doi": "10.1063/5.0351751",
-    "url": "https://doi.org/10.1063/5.0351751",
-    "abstract": "Double emulsions are widely used in academic and industrial applications because their compartmentalized structures enable the encapsulation and isolation of materials. However, liquid/liquid/gas (L/L/G) double emulsions have received comparatively limited attention. Generating double emulsions in a gas phase can eliminate the need to remove a continuous liquid phase and reduce the risk of contamination, offering potential advantages for applications requiring clean and contamination-sensitive droplets. Here, we numerically investigate the generation of L/L/G double emulsions in a coaxial microchannel using the volume-of-fluid method. We systematically examine the effects of flow rates and fluid properties on the generation dynamics, with particular attention to droplet size, generation fr…",
-    "authors": "Huining Lian, Ying Wang, Dingsheng Liu",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Reduced-order contour modeling of liquid-ammonia flash-boiling sprays in transverse crossflow",
-    "doi": "10.1063/5.0352481",
-    "url": "https://doi.org/10.1063/5.0352481",
-    "abstract": "Liquid ammonia can undergo flare flash boiling after depressurization at room temperature, but injection into a transverse gas stream simultaneously expands and bends the spray. This coupled two-dimensional optical envelope is not described by conventional non-flashing liquid-jet-in-crossflow correlations or by quiescent flash-boiling spray models. Here, a reduced-order contour model is developed for projected spray boundaries extracted from high-speed diffused back-illumination images of liquid-ammonia sprays in subsonic crossflow. The model combines a finite-offset saturating term for near-nozzle flash expansion with a logarithmic-square term for far-field aerodynamic bending. Its closure is established from three complementary datasets: quiescent ammonia, non-flashing methanol in crossf…",
-    "authors": "Shiyan Li, Zhanpeng Huang, Joonsik Hwang, Hongji Zhou et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "A physics-based deep learning framework for super-resolution in fluid dynamics based on higher-order singular value decomposition",
-    "doi": "10.1063/5.0338812",
-    "url": "https://doi.org/10.1063/5.0338812",
-    "abstract": "In this work, a novel methodology combining higher-order singular value decomposition (HOSVD) with deep learning is presented for the super-resolution (SR) of computational fluid dynamics and sparse experimental datasets. This approach, referred to as HOSVD-SR (The software is available at https://modelflows.github.io/modelflowsapp/), integrates modal decomposition with machine-learning techniques to create a physics-based hybrid model that enhances spatial resolution while preserving the dominant flow structures. The proposed methodology leverages HOSVD, a higher-order extension of SVD that is well suited to high-dimensional data arranged in the tensor form. HOSVD independently extracts the mode matrices and singular values associated with each tensor dimension, including the spatial and …",
-    "authors": "G. Barragan, A. Hetherington, R. Abadía-Heredia, J. Garicano-Mena et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Large eddy simulation of particle mixing and deposition risk characteristics in metal powder fuel water ramjets: Role of integrated hollow bluff-body and groove inclination",
-    "doi": "10.1063/5.0338263",
-    "url": "https://doi.org/10.1063/5.0338263",
-    "abstract": "This study proposes the vortex-enhanced bluff groove, an integrated hollow bluff-body-groove mixing configuration, and, through large-eddy simulations, shows how its inclination angle affects the relationship between particle mixing characteristics and near-wall accumulation (an indirect deposition-risk proxy) in a metal powder/water ramjet combustor. The groove generates alternating high-velocity low-pressure and low-velocity high-pressure zones in the main flow. Driven by drag, particles accumulate in the low-pressure regions. At 0°, stable annular separation vortices maximize the wake shedding frequency; particles exhibit a single-layer annular distribution concentrated in the central region, yielding the lowest area-averaged mixing degree and near-wall accumulation tendency. As the inc…",
-    "authors": "Zhanpeng Guan, Wenxue Han, Chunbo Hu, Boyi Zhao et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "wake",
-      "ABL",
-      "vortex"
     ]
   }
 ]
