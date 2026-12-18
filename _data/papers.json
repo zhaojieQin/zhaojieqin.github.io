@@ -313,10 +313,10 @@
   },
   {
     "journal": "Energy & Environmental Science",
-    "title": "Coordination reconstruction-driven spatial rearrangement of Li+ enables long-life high-voltage PVDF-based solid-state lithium metal batteries",
+    "title": "Coordination reconstruction-driven spatial rearrangement of Li\n                    <sup>+</sup>\n                    enables long-life high-voltage PVDF-based solid-state lithium metal batteries",
     "doi": "10.1039/d6ee07597e",
     "url": "https://doi.org/10.1039/d6ee07597e",
-    "abstract": "Strong Li+-solvent coordination limits ion transport in poly(vinylidene fluoride) (PVDF)-based solid electrolytes. Existing strategies primarily tailor residual-solvent coordination to increase anion participation, while the spatial organization of near-neighbor Li+ remains...",
+    "abstract": "A coordination reconstruction strategy enriches aggregates and brings Li + sites closer for fast transport in PVDF electrolytes. Li symmetric cells cycle stably for nearly 9000 h, while Li/NCM811 cells retain 93.2% capacity after 1200 cycles at 1C.",
     "authors": "Yuchen Wang, Xinpeng Han, Keyan Li, Jiaxin Wei et al.",
     "published": "2027-01-01",
     "keywords_matched": [
@@ -480,6 +480,18 @@
     ]
   },
   {
+    "journal": "Energy & Environmental Science",
+    "title": "Bulk-to-solvated water shielding mechanism through dual interfacial regulation towards ultrastable Zn–V\n                    <sub>2</sub>\n                    O\n                    <sub>5</sub>\n                    batteries",
+    "doi": "10.1039/d6ee06629a",
+    "url": "https://doi.org/10.1039/d6ee06629a",
+    "abstract": "An efficient strategy based on a bulk-to-solvated H 2 O shielding mechanism is proposed, which realizes ultrastable biphasic aqueous/ionic liquid Zn–V 2 O 5 batteries via dual interfacial regulation.",
+    "authors": "Hai Xu, Ruanye Zhang, Rumeng Feng, Zhigang Wang et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "Inflow turbulence generation of boundary layers based on the inner–outer interaction model",
     "doi": "10.1017/jfm.2026.12375",
@@ -489,6 +501,19 @@
     "published": "2026-12-17",
     "keywords_matched": [
       "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Evaluating the Modulating Effect of Atmospheric Turbulence Anisotropy on Monin–Obukhov Similarity Theory on the Basis of Flux–Variance Scaling Relationships",
+    "doi": "10.1029/2026jd046362",
+    "url": "https://doi.org/10.1029/2026jd046362",
+    "abstract": "Abstract Monin‒Obukhov similarity theory (MOST) serves as a cornerstone for turbulent parameterization in the atmospheric surface layer. However, its applicability over complex terrain is often limited. On the basis of observational data from an eddy covariance tower at the Atmospheric Boundary Layer Eco‐Environment Shanghuang Observatory, the influences of the Reynolds stress tensor properties ( y B : the degree of turbulent anisotropy; β : the geometric inclination angle of the Reynolds stress tensor) on the flux‒variance relationships for the wind velocity component, temperature, water vapor and carbon dioxide are systematically investigated. The results indicate that turbulence anisotropy in the study area predominantly exists in a mixed state, though it varies depending on wind direct…",
+    "authors": "Yan Zhang, Xueling Cheng, Keyu Zhang, Kang Zhang et al.",
+    "published": "2026-12-17",
+    "keywords_matched": [
+      "turbulence",
+      "atmospheric boundary layer"
     ]
   },
   {
@@ -6132,33 +6157,6 @@
     "published": "2026-10-01",
     "keywords_matched": [
       "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Unsteady aerodynamics and fluid–structure interaction of the variable-camber morphing wing driven by a dielectric elastomer",
-    "doi": "10.1063/5.0356649",
-    "url": "https://doi.org/10.1063/5.0356649",
-    "abstract": "The development of low-altitude intelligent morphing aircraft has created an urgent demand for adaptive aerodynamic configurations in strongly unsteady flow environments. Dielectric Elastomers (DEs) have become promising actuators for morphing wings owing to large deformation capacity, lightweight, and fast response. However, the underlying coupling mechanisms among electric actuation, structural deformation, and unsteady flow remain unclear. In this paper, a fluid–electro–structure framework is developed to investigate fluid–structure interaction (FSI) and unsteady aerodynamics of a DE-driven variable-camber wing. The coupled electromechanical and aerodynamic responses are simulated employing the Lattice Boltzmann-Finite Element Method. The results show that FSI significantly influences w…",
-    "authors": "Jiakun Han, Chuanpeng Xie, Xitong Zhang, Renkun Han et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "lattice boltzmann",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Reduction of wake turbulence by microfiber coating",
-    "doi": "10.1063/5.0347479",
-    "url": "https://doi.org/10.1063/5.0347479",
-    "abstract": "A wake downstream of a circular cylinder is governed by the separated shear-layer development, vortex formation, and turbulent momentum transport, which together determine the unsteady characteristics of bluff-body flows. This study experimentally investigates the modification of near-wake turbulence by a microfiber-coated strip applied to the rear surface of a circular cylinder. Planar particle image velocimetry measurements were performed at a Reynolds number of 6.1 × 104, corresponding to the subcritical flow regime, to quantify the mean-flow field and turbulence statistics downstream of uncoated and microfiber-coated cylinders. The microfiber coating substantially altered the post-separation wake development. Compared with the uncoated cylinder, the coated cylinder exhibited an elongat…",
-    "authors": "Mitsugu Hasegawa, Gianluca Blois, Hirotaka Sakaue",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "wake",
-      "turbulence",
-      "vortex"
     ]
   }
 ]
