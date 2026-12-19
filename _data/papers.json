@@ -493,6 +493,54 @@
   },
   {
     "journal": "Journal of Fluid Mechanics",
+    "title": "Hydrodynamic shielding and flow kinematics of an attached particle on anisotropically grooved walls",
+    "doi": "10.1017/jfm.2026.12383",
+    "url": "https://doi.org/10.1017/jfm.2026.12383",
+    "abstract": "The hydrodynamics of a spherical particle attached to an anisotropically grooved wall is investigated using interface-resolved lattice Boltzmann simulations. The results indicate that texture orientation dictates a kinematic reorganisation of the near-wall flow, shifting from a streamwise channelling state that guides momentum along the valleys to a transverse interruption state where localised recirculation cells kinematically isolate the lower gap flow from the outer shear layer. This reorganisation induces a hydrodynamic shielding effect, systematically attenuating the particle drag, lift and pitching moment. By explicitly decoupling the background incident momentum deficit from the topography-specific localised disturbance, the analysis demonstrates that this attenuation stems from a c…",
+    "authors": "Peichen Zhu, Kun Meng, Yan Cui, Chengjun Zhang et al.",
+    "published": "2026-12-18",
+    "keywords_matched": [
+      "lattice boltzmann"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Physics-constrained data-driven catastrophe model for supersonic flow hysteresis",
+    "doi": "10.1017/jfm.2026.12374",
+    "url": "https://doi.org/10.1017/jfm.2026.12374",
+    "abstract": "In this paper, a physics-constrained data-driven catastrophe modelling framework is developed to model hysteresis phenomena in supersonic flow, specifically shock reflection hysteresis and supersonic inlet/biplane hysteresis. The theoretical boundaries of the dual-solution regions are embedded as physical constraints into the catastrophe model through the topological mapping functions of the control variables, derived from the governing equation of the bifurcation set. The numerical dataset is incorporated into the catastrophe model through the topological mapping function of the state variable, established using sparse identification of nonlinear dynamics. The resulting catastrophe models, where the shifts between the upper and lower leaves correspond to the transitions between the two st…",
+    "authors": "Yiwen He, Aiming Shi",
+    "published": "2026-12-18",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Taiwan Topography and Secondary Eyewall Formation in Typhoon Gaemi (2024): A Numerical Study",
+    "doi": "10.1029/2026jd047942",
+    "url": "https://doi.org/10.1029/2026jd047942",
+    "abstract": "Abstract Secondary eyewall formation (SEF) can alter tropical‐cyclone intensity, wind extent, and rainfall, yet the influence of mountainous islands on SEF remains poorly understood. We examine Typhoon Gaemi (2024) using simulations with the Weather Research and Forecasting Model in which Taiwan has realistic topography (CTL), flattened topography (NT) or is replaced by ocean (OC). Only CTL develops a nearly closed outer eyewall during the analysis period. Outer convective segments occur in all three experiments. In CTL, however, two landward‐side segments strengthen, approach, merge, and then connect with pre‐existing southeastern convection, completing azimuthal closure near 01:00 UTC 24 July. Relative to NT, CTL exhibits stronger landward‐side low‐level tangential wind and inflow, enhan…",
+    "authors": "Hui Wang, Yuqing Wang, Chun‐Chieh Wu",
+    "published": "2026-12-18",
+    "keywords_matched": [
+      "weather research and forecasting"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Enhanced and Accelerated Convectively Coupled Kelvin Waves in CMIP6 Coupled Climate Models",
+    "doi": "10.1029/2026jd046938",
+    "url": "https://doi.org/10.1029/2026jd046938",
+    "abstract": "Abstract Using simulations from six Coupled Model Intercomparison Project Phase 6 (CMIP6) models, this study examines historical and SSP5–8.5 scenarios to assess how the characteristics of convectively coupled Kelvin waves (CCKWs) respond to global warming. The results show that under SSP5–8.5 warming, CCKWs exhibit enhanced intensity, accelerated propagation, and more spatially active behavior. The intensification of CCKWs is primarily associated with enhanced amplitudes of the first two vertical modes of diabatic heating. Given the relatively unchanged phase relationship between diabatic heating and temperature anomalies, the amplified heating‐mode amplitudes favor greater eddy available potential energy (EAPE) generation, while the weakened temperature anomalies in the second mode may f…",
+    "authors": "Xianpu Ji, Tao Feng, Xuhua Cheng",
+    "published": "2026-12-18",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
     "title": "Inflow turbulence generation of boundary layers based on the inner–outer interaction model",
     "doi": "10.1017/jfm.2026.12375",
     "url": "https://doi.org/10.1017/jfm.2026.12375",
@@ -6104,56 +6152,6 @@
     "url": "https://doi.org/10.1063/5.0352828",
     "abstract": "Valve actuation during gas withdrawal from underground gas storage triggers coupled flow, pressure, and temperature transients that can rapidly push wellbore fluids into hydrate-stable conditions. Conventional models prescribe flow rate or decouple thermal and hydraulic fields, missing how valve dynamics reshape the thermodynamic path. We develop a transient framework that integrates a dynamic valve flow relation, a two-way coupled wellbore temperature–pressure model, and the Chen–Guo hydrate phase equilibrium model. The framework reproduces field flow rates within 10%, and temperature and pressure profiles within 2%, and matches independent hydrate equilibrium data within 0.5%. The simulations show that valve regulation introduces competing hydraulic and thermal response timescales in the…",
     "authors": "Gang Hu, Pu Yan, JinZhong Wang, Yiming Hu et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Improving wind flow simulation over complex terrain for wind resource assessment through a hybrid data-driven and physics-informed generalized k–\n                    <b>\n                      <i>ω</i>\n                    </b>\n                    framework",
-    "doi": "10.1063/5.0352133",
-    "url": "https://doi.org/10.1063/5.0352133",
-    "abstract": "Accurate prediction of wind speed and turbulence over complex terrain remains challenging because terrain-induced separation and atmospheric boundary layer turbulence are not fully represented by conventional Reynolds-averaged Navier–Stokes (RANS) closure models. This study develops Mod-GEKO-ML, a hybrid framework combining adjoint optimization and machine learning (ML) calibration of spatially varying generalized k–ω (GEKO) free coefficients with physics-informed modification of selected traditional closure constants. The GEKO-ML mapping is trained on the H42 bump, tested on H38 and H31 for in-family transfer, and applied without retraining to Askervein Hill and Bolund Island. The turbulent kinetic energy (TKE) objective best balances mean flow and turbulence improvement, while reducing t…",
-    "authors": "Guolin Ma, Linlin Tian, Yilei Song, Ning Zhao",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence",
-      "atmospheric boundary layer"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Nonlinear evolution of Rossby solitary waves under time-dependent shear: A variable-coefficient Gardner model solved by physics-informed neural networks",
-    "doi": "10.1063/5.0352775",
-    "url": "https://doi.org/10.1063/5.0352775",
-    "abstract": "Constant-coefficient models inadequately capture how time-dependent shear flows alter the propagation of Rossby solitary waves, and traditional numerical methods face inherent difficulties with such variable-coefficient systems. We derive a variable-coefficient Gardner equation from quasi-geostrophic dynamics and solve it using physics-informed neural networks (PINNs) that integrate residual-adaptive refinement with a two-stage Adam and Limited-memory Broyden–Fletcher–Goldfarb–Shanno optimizer. For the constant-coefficient test case, the PINNs reproduce the exact two-soliton solution with a maximum absolute error of 5.53×10−3, a relative L2 error of 1.02×10−3, and a mean absolute error of 6.41×10−4. In the time-dependent regime where the quadratic nonlinearity coefficient m(t) periodically…",
-    "authors": "Bao-jun Zhao, Kang Liang",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Taylor-vortex onset and coefficient responses of friction and torque in finite-length narrow-gap helium Taylor–Couette–Poiseuille flow",
-    "doi": "10.1063/5.0349998",
-    "url": "https://doi.org/10.1063/5.0349998",
-    "abstract": "Taylor–Couette–Poiseuille flow couples inner-cylinder rotation with axial throughflow, leading to a competition between centrifugal instability and axial transport in annular gaps. Motivated by cooling and loss-control passages in high-speed rotating machinery, this study investigates the Taylor-vortex onset, wall-shear redistribution, and the integral resistance coefficient response in a finite-length, high-radius-ratio narrow annulus. Reynolds-averaged Navier–Stokes simulations are performed over 20≤N≤200 and 1.698×107≤Ta≤9.916×109, where N measures the relative strength of inner-cylinder rotation to axial throughflow. An operational onset position, zonset, is introduced to identify the establishment of the first sustained Taylor-vortex cell. The results show that N primarily determines …",
-    "authors": "Yuan Zhou, Jiajun Cui, Hong Wang, Shuhong Liu et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Internal solitary wave attenuation, spectral evolution, and induced flow fields beneath rigid ice covers",
-    "doi": "10.1063/5.0352329",
-    "url": "https://doi.org/10.1063/5.0352329",
-    "abstract": "The interaction between internal solitary waves (ISWs) and ice cover is an important process governing wave deformation, energy dissipation, and mixing in polar oceans. In this study, laboratory experiments were conducted in a strongly stratified silicone oil–water two-layer system using a rigid, nondeformable ice-cover model to examine the combined effects of ice-cover position and incident-wave amplitude on ISW evolution. Five dimensionless ice-cover positions and four incident-wave amplitudes were considered. Image-based interface extraction, particle image velocimetry, and wavelet analysis were used to quantify waveform evolution, spatial amplitude attenuation, spectral redistribution, and flow-field responses. The results show that the vertical position of the ice cover strongly regul…",
-    "authors": "Yelin Gao, Li Zou, Tao Zhao, Zongbing Yu et al.",
     "published": "2026-10-01",
     "keywords_matched": [
       "ABL"
