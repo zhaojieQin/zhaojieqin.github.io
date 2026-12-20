@@ -492,6 +492,30 @@
     ]
   },
   {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Faint Downward Terrestrial Gamma‐Ray Flash Produced by Downward Negative Leader of Winter Lightning Flash",
+    "doi": "10.1029/2026jd047273",
+    "url": "https://doi.org/10.1029/2026jd047273",
+    "abstract": "Abstract We report a faint downward terrestrial gamma‐ray flash (TGF) observed during a winter thunderstorm in Japan on 18 November 2023. Using a coordinated observation network comprising radiation, radio‐frequency, and optical sensors, the TGF was detected during the development of a downward negative leader propagating at a speed of , more than before a negative return stroke. The TGF is estimated to have been produced by a total of electrons above 1 MeV. This value is 3–6 orders of magnitude lower than those of typical upward TGFs observed from space and bright downward TGFs detected from the ground (– electrons), but comparable to events observed by the Telescope Array experiment in Utah and by the Airborne Lightning Observatory for FEGS and TGFs mission. Our results demonstrate that …",
+    "authors": "Y. Wada, T. Morimoto, Y. Takayanagi, T. Wu et al.",
+    "published": "2026-12-19",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Prelaunch System‐Level Polarization Characterization of an SI‐Traceable Hyperspectral Infrared Sounder Using Blackbody Scans",
+    "doi": "10.1029/2026jd048540",
+    "url": "https://doi.org/10.1029/2026jd048540",
+    "abstract": "Abstract The Infrared Sounder (IRS), onboard a SI‐Traceable Satellite (SITSat) developed as part of the Chinese Space‐based Radiometric Benchmark (CSRB) mission, targets a total expanded brightness‐temperature uncertainty below 0.1 K with a coverage factor of two ( k = 2). However, scan‐angle‐dependent polarization coupling between the scene scanning mirror and instrument optics can introduce non‐negligible radiometric calibration deviations. This study develops a prelaunch system‐level characterization approach using multi‐angle blackbody (BB) measurements planned for thermal‐vacuum test. The instrument polarization angle is first determined from the phase of the periodic scan‐angle response, after which the coupled polarization sensitivity is fitted from the magnitude of the polarization…",
+    "authors": "Hao Gong, Lu Lee, He Chen, Yihui Dong et al.",
+    "published": "2026-12-19",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "Hydrodynamic shielding and flow kinematics of an attached particle on anisotropically grooved walls",
     "doi": "10.1017/jfm.2026.12383",
@@ -6130,31 +6154,6 @@
     "keywords_matched": [
       "ABL",
       "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "The compound mechanisms of plunging jet-induced sediment transport: The roles of turbulence-enhanced pressure (pressing), flow velocity gradient (scraping), and vortical structures",
-    "doi": "10.1063/5.0351150",
-    "url": "https://doi.org/10.1063/5.0351150",
-    "abstract": "Past research on plunging jet-induced sediment transport (PJST) acknowledged heterogeneous effects on scour evolution and semi-empirically associated the heterogeneous effects with flow velocity and turbulence based on the classical theories of sediment transport. The classical theories were mostly derived from sediment entrainment by channel flow induced bed shear action and metastable bursting cycles without jet impingement. Jet impingement, however, is inherently vital for PJST, and its phenomenological mechanisms causing the heterogeneous effects remain poorly documented. This research generates quantitative indices of dynamic pressure across the global-domain scour hole by numerically solving the Reynolds-averaged Navier–Stokes or Navier–Stokes equations with particle image velocimetr…",
-    "authors": "Jin-Hua Si, Xikun Wang, Athanasios (Thanos) Papanicolaou, Jieyun Mao et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Valve flow–coupled temperature–pressure modeling for hydrate formation conditions prediction in underground gas storage wellbores",
-    "doi": "10.1063/5.0352828",
-    "url": "https://doi.org/10.1063/5.0352828",
-    "abstract": "Valve actuation during gas withdrawal from underground gas storage triggers coupled flow, pressure, and temperature transients that can rapidly push wellbore fluids into hydrate-stable conditions. Conventional models prescribe flow rate or decouple thermal and hydraulic fields, missing how valve dynamics reshape the thermodynamic path. We develop a transient framework that integrates a dynamic valve flow relation, a two-way coupled wellbore temperature–pressure model, and the Chen–Guo hydrate phase equilibrium model. The framework reproduces field flow rates within 10%, and temperature and pressure profiles within 2%, and matches independent hydrate equilibrium data within 0.5%. The simulations show that valve regulation introduces competing hydraulic and thermal response timescales in the…",
-    "authors": "Gang Hu, Pu Yan, JinZhong Wang, Yiming Hu et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
     ]
   }
 ]
