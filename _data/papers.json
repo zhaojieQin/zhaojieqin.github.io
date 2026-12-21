@@ -492,6 +492,55 @@
     ]
   },
   {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Direct numerical simulations of turbulent flows in triply periodic minimal surface porous media",
+    "doi": "10.1017/jfm.2026.12422",
+    "url": "https://doi.org/10.1017/jfm.2026.12422",
+    "abstract": "We performed a series of direct numerical simulations to investigate the evolution of turbulence in triply periodic minimal surface porous media, focusing on Schoen–Gyroid, Schwarz–Diamond and Fischer–Koch S geometries at moderate to high porosity values phi element of left bracket 0.75 comma 0.98 right bracket φ ∈ [ 0.75 , 0.98 ] $\\varphi \\in [0.75,\\,0.98]$ . A target isotropic turbulent flow is injected, with energy-containing eddies larger than the characteristic pore size. The influence of geometric properties, including porosity and surface-to-volume ratio, is systematically examined through key mean-flow and turbulence characteristics, such as turbulence length scales, turbulent kinetic energy and the anisotropy tensor. Particular attention is devoted to the first few pore rows, wher…",
+    "authors": "Adrian Rusnak, Francois Chedevergne, Rémi Roncen",
+    "published": "2026-12-21",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "The extended gas-kinetic framework from Pullin equation: The relaxation rates, transport coefficients and model equation",
+    "doi": "10.1017/jfm.2026.12407",
+    "url": "https://doi.org/10.1017/jfm.2026.12407",
+    "abstract": "The Borgnakke–Larsen model, widely used in rarefied flow predictions, serves as the mainstream energy exchange kernel for polyatomic gases. However, it lacks integrability and does not guarantee detailed balance, limiting theoretical foundations for near-continuum relaxation mechanisms, transport coefficients and relaxation model equations. In this work we adopt the Pullin equation, which possesses an integrable collision kernel and satisfies detailed balance, to analyse near-continuum relaxation. Considering only translational and rotational degrees, we obtain explicit analytical expressions for the relaxation rates of macroscopic variables including stress, temperatures and heat fluxes through mathematical integration. From the same elementary moments, we derive the transport coefficient…",
+    "authors": "Sha Liu, Ningchao Ding, Ming Fang, Hao Jin et al.",
+    "published": "2026-12-21",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Evaluating Satellite Dust‐Detection Products in the United States and Estimating the Frequency, Size, and Duration of Satellite‐Detected Dust Plumes",
+    "doi": "10.1029/2026jd046824",
+    "url": "https://doi.org/10.1029/2026jd046824",
+    "abstract": "Abstract Dust plumes, or large areas of lofted continuous dust created by strong winds, occur frequently in the United States (US). While dust plumes are primarily identified using ground‐based observations, current ground monitor networks are unable to capture their full extent due to their limited spatial coverage. Satellite data have the potential to bridge gaps in sparsely distributed surface observations. Using the Geostationary Operational Environmental Satellite‐16, we evaluated four longwave‐based satellite algorithms against hourly coarse particulate matter (PM coarse ; particulate matter with diameters &gt;2.5 and &lt;10 μm) observations. We found that these satellite data sets do not identify the majority of daytime, cloud‐free hours with high PM coarse concentrations; the stron…",
+    "authors": "Jennifer McGinnis, Steven D. Miller, Haihui Zhu, Emily V. Fischer et al.",
+    "published": "2026-12-20",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Synergistic Effects of Aerosol and Turbulence on the Reverse Electrode Effect and Formation of Multipolar Charge Structures in Atmospheric Boundary Layer",
+    "doi": "10.1029/2026jd048189",
+    "url": "https://doi.org/10.1029/2026jd048189",
+    "abstract": "Abstract Recent observations reveal that alternating space‐charge layers can persist much longer than the convective timescale and extend vertically for hundreds of meters, despite turbulent mixing that tends to dissipate net space charge within the atmospheric boundary layer. The specific electrical or microphysical mechanisms that can effectively counter the homogenization effect of turbulence remain largely unresolved. We apply a one‐dimensional steady‐state ion‐balance model to investigate the mechanisms underlying the formation of these multipolar charge structures. The results indicate that, under enhanced near‐surface radioactivity, elevated aerosol loading and moderate turbulence can extend the negative charge layer associated with the reverse electrode effect to altitudes of sever…",
+    "authors": "Xuhui Gao, Liudmyla Kozak, Gennadi Milinevsky, Yuliia Yukhymchuk",
+    "published": "2026-12-20",
+    "keywords_matched": [
+      "turbulence",
+      "atmospheric boundary layer"
+    ]
+  },
+  {
     "journal": "Journal of Geophysical Research: Atmospheres",
     "title": "Faint Downward Terrestrial Gamma‐Ray Flash Produced by Downward Negative Leader of Winter Lightning Flash",
     "doi": "10.1029/2026jd047273",
@@ -6104,56 +6153,6 @@
     "published": "2026-10-01",
     "keywords_matched": [
       "wake"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Cyclostationary analysis of forced turbulent jets",
-    "doi": "10.1017/jfm.2026.11958",
-    "url": "https://doi.org/10.1017/jfm.2026.11958",
-    "abstract": "We investigate the effect of harmonic acoustic forcing on turbulent jets using cyclostationary analysis, a statistical framework that accounts for the phase-dependent second-order statistics excluded by a statistically stationary description. Large-eddy simulations of a Mach 0.4 jet are performed with axisymmetric acoustic forcing at Strouhal 0.3 0.3 $0.3$ and 1.5 1.5 $1.5$ , and amplitudes up to 10 percent sign 10 % $10\\,\\%$ of the jet velocity. Although forcing generates a strong tonal response and phase-dependent flow structures, its influence on the period-averaged mean flow and turbulence statistics is comparatively modest. Low-frequency forcing modifies the jet globally, whereas high-frequency forcing remains largely confined to the near-nozzle region. Only the strongest forcing prod…",
-    "authors": "Liam Heidt, Akhil Nekkanti, Oliver Thomas Schmidt, Igor Albuquerque Maia et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "How Terrain Geometry and Environmental Instability Shape Precipitation in Mountain‐Crossing Mesoscale Convective Systems",
-    "doi": "10.1029/2026jd046393",
-    "url": "https://doi.org/10.1029/2026jd046393",
-    "abstract": "Abstract This study uses idealized large‐eddy simulations to systematically examine how terrain geometry and environmental instability modulate precipitation produced by a mountain‐crossing mesoscale convective system (MCS). A suite of simulations isolates the effects of base‐state convective available potential energy (CAPE), mountain width, and crest height on rainfall distributions. The environmental instability that governs MCS intensity upstream of the mountain is the primary control on over‐mountain precipitation, with larger CAPE yielding greater rainfall. Mountain geometry provides an additional control on the spatial distribution of rainfall. Taller, narrower mountains (steeper slopes) yield larger localized windward rainfall enhancements, while taller, wider mountains induce broa…",
-    "authors": "Fan Wu, Kelly Lombardo",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Interfacial oscillations and internal flow dynamics of a freely closed ventilated supercavity",
-    "doi": "10.1063/5.0345945",
-    "url": "https://doi.org/10.1063/5.0345945",
-    "abstract": "An experimental investigation was conducted to examine the interfacial oscillations and internal flow dynamics of freely closed ventilated supercavities. Within the present parameter range, five closure modes were observed: Foam cavity, hybrid foam cavity and transparent cavity, re-entrant jet (RJ), hybrid twin vortex and re-entrant jet, and twin vortex. The cavity closure mode exhibits path dependence, and a stable RJ mode cannot be obtained at fixed ventilation rates and incoming flow velocities. The interfacial oscillations of the cavity propagate downstream with time, and their propagation velocity is primarily governed by the incoming flow. The low-frequency pressure fluctuations inside the cavity (0–50 Hz) are influenced by the incoming flow, whereas the intermediate-frequency fluctu…",
-    "authors": "Wanning Li, Cong Wang, Yingjie Wei",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Journal of Advances in Modeling Earth Systems",
-    "title": "Evaluation of the E3SM Version 3 Stratosphere Performance",
-    "doi": "10.1029/2025ms005612",
-    "url": "https://doi.org/10.1029/2025ms005612",
-    "abstract": "Abstract The interactions between the stratosphere and the troposphere have significant impacts on human activities and Earth system variability. In the third release version of the low‐resolution Energy Exascale Earth System Model (E3SMv3), the representation of the stratosphere is improved through vertical grid refinement in the lower stratosphere and the implementation of the linearized ozone scheme version 3 (Linozv3). In this study, we conduct a comprehensive evaluation of the dynamics and chemistry of E3SMv3's stratosphere using reanalysis data and satellite observations. E3SMv3 simulates an overall realistic stratosphere, capturing the basic temperature and circulation structures, including the Brewer–Dobson circulation (BDC) and the polar vortex, as well as reasonable distributions…",
-    "authors": "Wandi Yu, Walter Hannah, James J. Benedict, Qi Tang et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL",
-      "vortex"
     ]
   }
 ]
