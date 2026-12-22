@@ -385,10 +385,10 @@
   },
   {
     "journal": "Energy & Environmental Science",
-    "title": "A-site multi-component perovskite electrodes enabling reversible energy conversion and selective CO2 electrocatalytic hydrogenation to methane",
+    "title": "A-site multi-component perovskite electrodes enabling reversible energy conversion and selective CO\n                    <sub>2</sub>\n                    electrocatalytic hydrogenation to methane",
     "doi": "10.1039/d6ee06971a",
     "url": "https://doi.org/10.1039/d6ee06971a",
-    "abstract": "Reversible protonic ceramic electrochemical cells (R-PCECs) represent a transformative technology platform for modern grid-scale energy management, uniquely bridging intermittent power storage with high-value carbon-neutral fuel synthesis via flexible CO2 electrocatalysis....",
+    "abstract": "An A-site multi-component perovskite electrode of Pr 0.2 La 0.2 Nd 0.2 Sm 0.2 Ca 0.2 CoO 3− δ is designed, featuring active surface catalytic kinetics and enhanced structural stability toward CO 2 electrocatalytic hydrogenation to methane.",
     "authors": "Fan He, Xirui Zhang, Hewei Liu, Kotaro Sasaki et al.",
     "published": "2027-01-01",
     "keywords_matched": [
@@ -492,6 +492,55 @@
     ]
   },
   {
+    "journal": "Energy & Environmental Science",
+    "title": "Ni–Mg interfacial engineering enables highly efficient and stable low-temperature CO\n                    <sub>2</sub>\n                    methanation",
+    "doi": "10.1039/d6ee05640g",
+    "url": "https://doi.org/10.1039/d6ee05640g",
+    "abstract": "Silica-confined Ni–Mg-containing species favour formate-mediated CO 2 hydrogenation, enabling efficient low-temperature methane production.",
+    "authors": "Penghui Yan, Hong Peng, Yun Han, Guangyu Zhao et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "On the wake and flapping dynamics of different aspect-ratio flags",
+    "doi": "10.1017/jfm.2026.12427",
+    "url": "https://doi.org/10.1017/jfm.2026.12427",
+    "abstract": "The flapping of flags is a classical problem involving fast, large amplitude deformations of a thin flexible plate and unsteady flow phenomena. We perform systematic time- and space-resolved measurements of the deformation and drag acting on rectangular flapping flags of height upper H H $H$ and length upper L L $L$ , for various aspect ratios and mass ratios. Flag deformations travel from the root to the tip while growing in amplitude. We present a robust method to determine the travelling wave properties, and reveal that the dimensionless wavelength lamda divided by upper L λ / L $\\lambda /L$ is constant for a given flutter mode, and that the wave speed equals the free-stream velocity for aspect ratios above unity but decreases with decreasing mass and aspect ratio. We provide a mechanis…",
+    "authors": "Gaétan Raynaud, Karen Mulleners",
+    "published": "2026-12-22",
+    "keywords_matched": [
+      "wake"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Vortex gust interactions with a freely heaving rigid aerofoil",
+    "doi": "10.1017/jfm.2026.12429",
+    "url": "https://doi.org/10.1017/jfm.2026.12429",
+    "abstract": "This study numerically investigates the interaction between an isolated vortex gust and a freely heaving aerofoil, introducing a theoretical framework for interpreting the coupled lift and heave response. The freely heaving aerofoil is modelled with a single degree-of-freedom in heave and is impacted by an isolated vortex gust generated upstream. Computational results demonstrate that the aerofoil reaches a maximum heave displacement after vortex impingement and subsequently rebounds with a comparable magnitude. The lift is modelled by augmenting the lift from a corresponding stationary aerofoil interaction with motion-induced contributions associated with the induced angle of attack and added mass. Comparison with simulations confirms that the dynamics of the aerofoil before impingement i…",
+    "authors": "Bingfei Yan, Jennifer A. Franck",
+    "published": "2026-12-22",
+    "keywords_matched": [
+      "ABL",
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Translational and rotational motion of finite-size discs floating in two-dimensional turbulence",
+    "doi": "10.1017/jfm.2026.12445",
+    "url": "https://doi.org/10.1017/jfm.2026.12445",
+    "abstract": "Finite-size particles in turbulence continue to elude our predictive understanding of their behaviour. Motivated by the practical case of objects small and large floating in natural bodies of water, we experimentally study the motion of spheres and discs suspended in liquid layers forced into steady-state two-dimensional turbulence. Varying the disc diameters from the viscous length scale up to the forcing length scale, we evaluate their translational and rotational velocities and accelerations, highlighting similarities and differences with respect to particles immersed in and floating above three-dimensional turbulence. We specifically test the applicability of the temporal and spatial filtering frameworks. To evaluate the latter, we compare the measurements against virtual particles tha…",
+    "authors": "Henri Roland Sanness Salmon, Simon Lüthi, Filippo Coletti",
+    "published": "2026-12-22",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "Direct numerical simulations of turbulent flows in triply periodic minimal surface porous media",
     "doi": "10.1017/jfm.2026.12422",
@@ -510,6 +559,43 @@
     "url": "https://doi.org/10.1017/jfm.2026.12407",
     "abstract": "The Borgnakke–Larsen model, widely used in rarefied flow predictions, serves as the mainstream energy exchange kernel for polyatomic gases. However, it lacks integrability and does not guarantee detailed balance, limiting theoretical foundations for near-continuum relaxation mechanisms, transport coefficients and relaxation model equations. In this work we adopt the Pullin equation, which possesses an integrable collision kernel and satisfies detailed balance, to analyse near-continuum relaxation. Considering only translational and rotational degrees, we obtain explicit analytical expressions for the relaxation rates of macroscopic variables including stress, temperatures and heat fluxes through mathematical integration. From the same elementary moments, we derive the transport coefficient…",
     "authors": "Sha Liu, Ningchao Ding, Ming Fang, Hao Jin et al.",
+    "published": "2026-12-21",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Extended vortex-wake model for Benjamin’s gravity current front condition",
+    "doi": "10.1017/jfm.2026.12398",
+    "url": "https://doi.org/10.1017/jfm.2026.12398",
+    "abstract": "We revisit the derivation of the front-jump (Froude-number) correlation italic Fr left parenthesis a right parenthesis equals upper U divided by left parenthesis g prime h right parenthesis Superscript 1 divided by 2 Fr ( a ) = U / ( g ′ h ) 1 / 2 $\\textit{Fr}(a) = U/(g'h)^{1/2}$ , for the buoyancy–inertia gravity current, where upper U comma h comma a U , h , a $U,h,a$ and g prime g ′ $g'$ are the speed of propagation, height of current, height ratio of current to ambient fluid and reduced gravity. We use balances for a control volume attached to the nose; the classical previous investigations assumed that, in this frame of reference, the dense fluid (current) is a motionless slug while the transition to the moving ambient is performed in ( a ) a vortex sheet at the interface, or ( b ) a …",
+    "authors": "M. Ungarish",
+    "published": "2026-12-21",
+    "keywords_matched": [
+      "wake",
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Geoscientific Model Development",
+    "title": "SLUCM+BEM (v2.0): implementing a prognostic indoor temperature scheme for application to global cities",
+    "doi": "10.5194/gmd-19-12061-2026",
+    "url": "https://doi.org/10.5194/gmd-19-12061-2026",
+    "abstract": "We developed and released the single-layer urban canopy model (SLUCM) coupled with a building energy model (BEM) v2.0, a single-layer urban canopy and building energy model capable of accurately simulating urban climates and electricity consumption (EC) across broad areas with substantially lower computational cost than conventional models. The previous version (v1.0) was a simplified model that set boundary conditions for wall and roof temperatures equal to the heating and air conditioning (HAC) setpoint. This prevented the calculation of indoor temperatures ( T in ) under free-running/no-HAC conditions, limiting its applicability to wider regions and scenarios. This simplification was also identified as a key factor in the overestimation of EC in office districts of Tokyo. To address the…",
+    "authors": "Yuya Takane, Yukihiro Kikegawa, Zhiwen Luo, Hiroyuki Kusaka et al.",
+    "published": "2026-12-21",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Advances in Atmospheric Sciences",
+    "title": "From Research to Operations: Sustaining Ocean Climate Monitoring",
+    "doi": "10.1007/s00376-026-6677-1",
+    "url": "https://doi.org/10.1007/s00376-026-6677-1",
+    "abstract": "Abstract A rapidly changing climate requires timely and tailored monitoring and processing services to provide critical information for all purposes. While much of this is in place for the atmosphere, it is generally lacking for the ocean. Most ocean climate indicators come from research projects, which limits the community’s ability to provide continuous, traceable, and timely information for climate-risk assessment, projections, and decision-making. Operationalizing ocean climate monitoring is demanding and requires a systematic transition from research-oriented data product production to sustained operational services. Observational activities, data management, and data processing flows should be routinely and rapidly updated, transparently maintained, quality-controlled, and reliably a…",
+    "authors": "Lijing Cheng, Dakui Wang, Kevin E. Trenberth, John Abraham et al.",
     "published": "2026-12-21",
     "keywords_matched": [
       "ABL"
@@ -6068,91 +6154,6 @@
     "published": "2026-10-01",
     "keywords_matched": [
       "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Self-excited electrowetting of a falling droplet without direct electrode contact",
-    "doi": "10.1063/5.0350301",
-    "url": "https://doi.org/10.1063/5.0350301",
-    "abstract": "The direct electrical contact is strictly required in traditional electrowetting, which severely restricts its application in free-falling droplet scenes. Here, a self-excited electrowetting phenomenon without electrode contact is reported, thereby departing from the conventional electrowetting configuration. A falling droplet is deformed in an electric field, triggering corona discharge. An equivalent circuit is thus established, resulting in wetting enhancement. A framework based on discharge theory and residence time is established to predict this effect, which is determined as 0.64 ≤ E* ≤ 1.14 and We ≤ 30.88, and is verified by the experiments. These findings offer insights into the spreading control of dynamic deposition processes, such as electrostatic spraying and inkjet printing.",
-    "authors": "Xiaoye Ren, Wan-Yuan Shi, Lang Liu, Lin Feng et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "<i>A priori</i>\n                    analysis of a presumed subfilter probability density function model for soot modeling in large eddy simulation",
-    "doi": "10.1063/5.0347860",
-    "url": "https://doi.org/10.1063/5.0347860",
-    "abstract": "This study proposes and evaluates a presumed subfilter probability density function (PDF) model for soot–turbulence–chemistry interactions in large eddy simulations (LES). Subfilter-scale variability of soot moments is modeled using an exponential distribution, whose peak near zero allows the main features of soot intermittency to be represented without introducing an explicit intermittency factor. Goodness-of-fit metrics show that the exponential form outperforms alternative distributions in most cases and closely matches soot statistics extracted from direct numerical simulation (DNS) data. The model is assessed through a series of a priori tests using filtered DNS data of turbulent flames, focusing on the reconstruction of filtered source terms, including coagulation and oxidation. For …",
-    "authors": "Tongtong Yan, Antonio Attili, Dezhi Zhou, Xingcai Lu",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Stages of turbulence generation and decay in a T-shaped mixer",
-    "doi": "10.1017/jfm.2026.12098",
-    "url": "https://doi.org/10.1017/jfm.2026.12098",
-    "abstract": "The T-shaped mixer is widely used in fundamental studies of chemical engineering. Its transitional regime is well understood, whereas the turbulent dynamics has received scarce attention so far. Here, we perform direct numerical simulations of the turbulent regime for Reynolds numbers up to italic Re equals 2000 Re = 2000 $\\textit{Re}=2000$ at Schmidt number italic Sc equals 1 Sc = 1 $\\textit{Sc}=1$ . Our analysis reveals two distinct stages along the mixing channel prior to relaxation toward duct flow. Near the junction, a jet-like flow forms and exhibits the approximately self-similar behaviour of transitional planar jets. Subsequently, a decay region characterised by power-law decay of turbulent kinetic energy, dissipation and scalar variance emerges. For the velocity field, the observe…",
-    "authors": "Mohammad Mehdi Zamani Asl, Marc Avila",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Turbulence–chemistry interactions in high-enthalpy hypersonic turbulent boundary layer",
-    "doi": "10.1017/jfm.2026.12081",
-    "url": "https://doi.org/10.1017/jfm.2026.12081",
-    "abstract": "Direct numerical simulations of spatially developing high-enthalpy hypersonic turbulent boundary layers are performed under non-catalytic wall-cooling conditions. Two distinct levels of chemical reactivity are considered, together with a chemically frozen case for reference. The main objective is to elucidate the underlying mechanisms of high-enthalpy turbulence–chemistry interactions and to develop reliable closure models for high-enthalpy hypersonic turbulent boundary layers. It is well established that high-enthalpy reactions have a negligible influence on the turbulent velocity statistics, and it is further shown here that this behaviour arises from the compensating effects. Specifically, the mean temperature is reduced by endothermic reactions, accompanied by a decrease in mixture mol…",
-    "authors": "Zhikang Huang, Hongmin Su, Qilong Guo, Xianxu Yuan et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Acoustic theory of compressible shear layers. Power-series solutions, equivalence transformations and instabilities",
-    "doi": "10.1017/jfm.2026.12096",
-    "url": "https://doi.org/10.1017/jfm.2026.12096",
-    "abstract": "We study temporal instabilities of an inviscid, compressible, hyperbolic tangent shear layer. For this, we use a newly developed algorithm to avoid spurious modes based on remapping of the physical transverse coordinate using the analytic flow profile and connecting Frobenius-series solutions in this remapped space. The transformation maps the infinitely many singularities of the Pridmore-Brown equation to four singularities. Our algorithm is combined with symmetry methods that facilitate equivalence transformations, enabling the extension of the two-dimensional (2-D) isothermal eigenvalue problem to the 3-D and non-isothermal one. We provide a comprehensive overview of unstable 2-D solutions to the temporal stability problem, revealing Mach-number regions where only the first or second mo…",
-    "authors": "Simon Görtz, Lara De Broeck, Paul Hollmann, Martin Oberlack",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Viscous coiling on a rotating surface",
-    "doi": "10.1017/jfm.2026.12091",
-    "url": "https://doi.org/10.1017/jfm.2026.12091",
-    "abstract": "We present an experimental and theoretical study of the coiling dynamics of a viscous fluid thread falling on a rotating surface. The experiments conducted for two distinct flow rates explore the rich variety of behaviours governed by three control parameters: the nozzle height above the rotating plate, the radial distance of the point of impact, and the angular velocity of the table. To contextualise the observations, we compare our results with the classical fluid-mechanical sewing machine (FMSM), where a viscous thread falls onto a translating belt moving at constant speed. However, in the rotating system, there is an additional degree of freedom, allowing a systematic investigation of the coupled influence of radial distance and the angular velocity, and manifesting itself in rotationa…",
-    "authors": "Maciej Lisicki, P.-T. Brun, Neil M. Ribe, H.K. Moffatt et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Spatio-temporal dynamics of the flow in the flap cove of a high-lift airfoil",
-    "doi": "10.1017/jfm.2026.12080",
-    "url": "https://doi.org/10.1017/jfm.2026.12080",
-    "abstract": "This study investigates the flow field in the flap cove of a two-element high-lift airfoil, focusing on mechanisms responsible for noise generation. The main-element trailing-edge wake mixes weakly with the flap-cove shear layer, producing a persistent velocity deficit along the flap suction surface. This contrasts with the slat region, where stronger mixing between the shear layer and slat wake at low angles of attack leads to higher broadband noise levels. Within the flap cove, a turbulent separation bubble (TSB) bounded by a shear layer is identified. Strong correlations between flap leading-edge (LE) pressure fluctuations and cove flow support the use of LE noise models. However, significant correlation near the shear-layer reattachment point indicates additional acoustic scattering fr…",
-    "authors": "Marinus Kenechukwu Okoronkwo, Dominic Geneau, Hadar Ben-Gida, Oksana Stalnov et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "wake"
     ]
   }
 ]
