@@ -205,10 +205,10 @@
   },
   {
     "journal": "Energy & Environmental Science",
-    "title": "Dual-Lewis-Base Covalent Organic Frameworks Synchronize Ion Transport and Interphase Chemistry for Ultra-stable Solid-State Lithium-Metal Batteries",
+    "title": "Dual-Lewis-base covalent organic frameworks synchronize ion transport and interphase chemistry for ultra-stable solid-state lithium-metal batteries",
     "doi": "10.1039/d6ee05233a",
     "url": "https://doi.org/10.1039/d6ee05233a",
-    "abstract": "Solid polymer electrolytes (SPEs) for lithium-metal batteries suffer from sluggish ion transport, uncontrolled dendrite growth, and unstable solid electrolyte interphases (SEIs). Here, a dual-Lewis-base coordination strategy is developed by incorporating...",
+    "abstract": "A dual-Lewis-base COF with triazine N and carbonyl O sites enhances Li + transport and promotes LiF-rich SEI formation in PEO-based electrolytes, enabling uniform lithium plating/stripping and suppressing dendrite growth.",
     "authors": "Hao Wu, Yunyong Li, Xinying Wang, Xinwei Li et al.",
     "published": "2027-01-01",
     "keywords_matched": [
@@ -337,10 +337,10 @@
   },
   {
     "journal": "Energy & Environmental Science",
-    "title": "Crystalline water retention enables ultra-stable cycling of Prussian blue cathodes in NaPF6 -based electrolytes",
+    "title": "Crystalline water retention enables ultra-stable cycling of Prussian blue cathodes in NaPF\n                    <sub>6</sub>\n                    -based electrolytes",
     "doi": "10.1039/d6ee05142a",
     "url": "https://doi.org/10.1039/d6ee05142a",
-    "abstract": "Crystalline-water-containing Prussian blue analogues (PBAs) are among the most promising cathodes for practical sodium-ion batteries because of their low cost and scalable manufacturing. However, their compatibility with commercially viable NaPF6...",
+    "abstract": "The dual strategy of contact blocking and release suppression achieves sustained inhibition of PF 6 - hydrolysis throughout the full cycle life of the battery.",
     "authors": "Jing Ning, Yunmao Wang, Xin He, Ting Zhang et al.",
     "published": "2027-01-01",
     "keywords_matched": [
@@ -361,10 +361,10 @@
   },
   {
     "journal": "Energy & Environmental Science",
-    "title": "Coordinating Solvation-to-Deposition Kinetics through Molecular Asymmetry and Interphase Engineering for Lithium-Metal Pouch Cells at −40°C",
+    "title": "Coordinating solvation-to-deposition kinetics through molecular asymmetry and interphase engineering for lithium-metal pouch cells at −40 °C",
     "doi": "10.1039/d6ee05706c",
     "url": "https://doi.org/10.1039/d6ee05706c",
-    "abstract": "High specific energy, high-rate capability, and reliable operation at −40°C are critical requirements for next-generation unmanned aerial vehicles. However, sluggish Li+ transport, desolvation, and interfacial kinetics under extreme cold severely...",
+    "abstract": "An asymmetric ester electrolyte enables rapid Li + supply and stable interfacial accommodation, achieving 370 Wh kg −1 in an 8.5 Ah lithium-metal pouch cell and 1C CC–CV charging/1C discharging in a 1.4 Ah pouch cell at −40 °C.",
     "authors": "Xiao Zhang, Zhe Chen, Hailong Wan, Baokang Zhang et al.",
     "published": "2027-01-01",
     "keywords_matched": [
@@ -504,6 +504,30 @@
     ]
   },
   {
+    "journal": "Energy & Environmental Science",
+    "title": "Mitigating iodine loss associated with the overlooked role of hydrogen iodide\n                    <i>via</i>\n                    spatial interfacial engineering and vapor regulation for ambient-air-fabricated perovskite solar cells",
+    "doi": "10.1039/d6ee06115j",
+    "url": "https://doi.org/10.1039/d6ee06115j",
+    "abstract": "We demonstrate hydrogen iodide (HI) loss as an overlooked iodine-leakage pathway. Spatial interfacial engineering and vapor regulation enable efficient all-air-fabricated perovskite cells and modules compatible with sequential vacuum deposition.",
+    "authors": "Shimiao Su, Zhiliang Chen, Peng An, Kexin Shi et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Elastoinertial transitions in viscoelastic flows through cylinder arrays",
+    "doi": "10.1017/jfm.2026.12403",
+    "url": "https://doi.org/10.1017/jfm.2026.12403",
+    "abstract": "For dilute solutions of polymers, chaotic flow states can occur at lower Reynolds numbers than required for inertial turbulence in Newtonian fluids, offering the potential for increased mixing efficiency. These states may be promoted by the flow geometry, and in recent years, porous media have gained attention as a promising setting in which viscoelastic instabilities may be exploited, although studies have primarily been in the creeping flow regime. Cylinder arrays serve as a prototypical porous media, giving a controlled setting in which to investigate flow dynamics. Here we explore the transition to elastoinertial turbulence (EIT) in cylinder arrays via detailed two-dimensional numerical simulations for italic Re element of left bracket 10 comma 500 right bracket Re ∈ [ 10 , 500 ] $\\tex…",
+    "authors": "Jack King, Henry Broadley, Miguel Beneitez",
+    "published": "2026-12-23",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "On the wake and flapping dynamics of different aspect-ratio flags",
     "doi": "10.1017/jfm.2026.12427",
@@ -538,6 +562,67 @@
     "published": "2026-12-22",
     "keywords_matched": [
       "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Finite-domain distributed force element decomposition for identifying the dominant flow structures of surface pressure",
+    "doi": "10.1017/jfm.2026.12415",
+    "url": "https://doi.org/10.1017/jfm.2026.12415",
+    "abstract": "Resolving how flow structures contribute to the spatial distribution of surface pressure is important for understanding the generation of hydrodynamic loading and flow-induced sound. We propose a finite-domain distributed force element method for weakly compressible flows. The proposed method establishes a source-to-pressure mapping that connects pressure generation in the inner flow region with acoustic propagation in the outer region. The mapping is derived through an inverse application of matched asymptotic expansions. The surface pressure is decomposed into contributions from vorticity boundary sources and convective volume sources. To account for the effects of flow sources outside a finite integration domain, we derive boundary-flux terms from the velocity field and its derivatives …",
+    "authors": "Zhiteng Zhou, Yi Liu, Zenghui Zhu, Hongping Wang et al.",
+    "published": "2026-12-22",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "A three-dimensional viscous energy-Casimir identity of Taylor–Couette flow with an implied nonlinear stability criterion",
+    "doi": "10.1017/jfm.2026.12409",
+    "url": "https://doi.org/10.1017/jfm.2026.12409",
+    "abstract": "A viscous energy-Casimir identity for Taylor–Couette flow is rigorously established from the nonlinear three-dimensional (3-D) Navier–Stokes equations under either axially periodic or axially no-slip boundary conditions, which extends the novel energy-Casimir identity recently derived by the author ( Proc. R. Soc. A , vol. 481, p. 20250441) to include 3-D non-axisymmetric dynamics. Based on this identity, a Reynolds-number-independent nonlinear stability criterion is derived for the cyclonic region of Rayleigh’s linear stability domain, where the existence of subcritical (nonlinear) hydrodynamic instability has been uncertain. The criterion identifies a borderline, mu equals 1 plus eta squared μ = 1 + η 2 $\\mu =1+\\eta ^2$ , where mu equals upper Omega Subscript italic outer Baseline divide…",
+    "authors": "Harry Lee",
+    "published": "2026-12-22",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "DNS study on the effect of thermal boundary conditions in turbulent rough-wall channel flows",
+    "doi": "10.1017/jfm.2026.12467",
+    "url": "https://doi.org/10.1017/jfm.2026.12467",
+    "abstract": "The effects of thermal boundary conditions on turbulent heat transfer over a rough wall are investigated using direct numerical simulations of forced convection in a channel with hemispherical roughness elements. Constant wall temperature (CWT), constant heat flux (CHF) and conjugate heat transfer (CON) are considered over friction Reynolds numbers italic Re Subscript tau Baseline asymptotically equals 180 Re τ ≃ 180 $\\textit{Re}_\\tau \\simeq 180$ and 360, roughness heights k Superscript plus Baseline asymptotically equals 60 k + ≃ 60 $k^+\\simeq 60$ and 120, and a broad range of solid-to-fluid thermal-property ratios. The Prandtl number is unity. Unlike smooth-wall flows, the global heat-transfer rate depends strongly on the thermal boundary condition. The underlying mechanism is traced to …",
+    "authors": "Yusuke Kuwata, Himani Garg",
+    "published": "2026-12-22",
+    "keywords_matched": [
+      "heat transfer"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Separate effects of free stream turbulence intensity and integral length scale on the aerodynamic behaviour of a slanted-base cylindrical aircraft model",
+    "doi": "10.1017/jfm.2026.12419",
+    "url": "https://doi.org/10.1017/jfm.2026.12419",
+    "abstract": "The wake flow of aircraft upswept afterbodies dictates key aerodynamic performance metrics, yet the separate effects of free stream turbulence intensity ( upper I Subscript t I t $I_{t}$ ) and integral length scale ( upper L Subscript t L t $L_{t}$ ) on their unsteady aerodynamic behaviour remain poorly understood, with the two parameters often commingled in previous investigations. This study presents a large eddy simulation (LES) of the flow around a slanted-base cylindrical aircraft model at a Reynolds number of 2.5 × 10 4 , using the synthetic eddy method to generate prescribed inflow turbulence and investigate the impacts of upper I Subscript t I t $I_{t}$ and upper L Subscript t L t $L_{t}$ separately. A baseline uniform inflow ( upper I Subscript t Baseline equals 0 percent sign I t…",
+    "authors": "Xiaoning Li, Guangqing Xia, Guglielmo Minelli, Guang Chen et al.",
+    "published": "2026-12-22",
+    "keywords_matched": [
+      "wake",
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Geoscientific Model Development",
+    "title": "A mountain-generated mesoscale test case from DCMIP-2025:  gap flow and vortex shedding variants",
+    "doi": "10.5194/gmd-19-12089-2026",
+    "url": "https://doi.org/10.5194/gmd-19-12089-2026",
+    "abstract": "DCMIP-2025, the fourth instance of the Dynamical Core Model Intercomparison Project (DCMIP), introduced new test cases for the evaluation of dynamical cores for atmospheric General Circulation Models. This paper overviews one of these test cases, which focuses on mesoscale dynamics generated by mountain orography, using simple initial conditions and varying surface heights to produce nonlinear flows. This work investigates two orographies: a mountain chain that instigates a gap flow, and an isolated mountain which generates vortex shedding. These tests are used to compare four state-of-the-art dynamical cores: CAM-SE (spectral element), CAM-FV3 (finite volume cubed-sphere), and CAM-MPAS (Model for Prediction Across Scales) from NCAR's Community Atmosphere Model (CAM), along with GungHo, th…",
+    "authors": "Timothy C. Andrews, Christiane Jablonowski, Owen K. Hughes, Thomas M. Bendall",
+    "published": "2026-12-22",
+    "keywords_matched": [
+      "vortex"
     ]
   },
   {
@@ -6068,91 +6153,6 @@
       "wind turbine",
       "wind turbines",
       "wake",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Unsteady hydrodynamics and energy loss during the water-exit process of a delta wing",
-    "doi": "10.1063/5.0337606",
-    "url": "https://doi.org/10.1063/5.0337606",
-    "abstract": "Delta-wing layout is a promising design in trans-medium vehicles. However, its water-exit process involves complex interactions among three-dimensional vortex evolution, free-surface deformation, and hydrodynamic loading, leading to flow and loading characteristics that differ from those commonly reported for canonical blunt bodies. In this study, high-fidelity computational fluid dynamics simulations are conducted to investigate the water-exit dynamics of a neutrally buoyant three-dimensional delta wing. The evolution of vortex structures, free-surface deformation, hydrodynamic loads, and moment characteristics is analyzed over a range of initial velocities. Unlike blunt bodies, for which flow separation may occur over an extended and geometry-dependent region, the sharp leading-edge corn…",
-    "authors": "Fei Duan, Qing Xiao, Qiang Zhu, Ning Ma",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Yielding of bentonite suspensions under oscillatory shear considering boundary slip and shear inhomogeneity",
-    "doi": "10.1063/5.0346015",
-    "url": "https://doi.org/10.1063/5.0346015",
-    "abstract": "The rheology of bentonite suspensions under oscillatory shear flow was investigated using parallel-plate shearing geometries, considering both smooth and rough boundaries. With a smooth boundary, the oscillatory response consistently exhibited a two-step yielding phenomenon, which was identified as the onset of slip at the boundary followed by yielding in the bulk. With a rough boundary, a unique yielding transition was observed, accounting for the bulk yielding alone. Furthermore, considering the effect of shearing frequency, the yield stress for smooth boundary increased more remarkably with frequency compared to the condition using rough boundaries. The concentration dependence of the oscillatory characteristic stresses could be described by a Derjaguin–Landau–Verwey–Overbeek-based semi…",
-    "authors": "Xinghui Tan, Yuan Lin, Wenjia Liu, Peng Zhou et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Thermo-hydraulic performance of a Shark-skin-inspired finned microchannel heat sink with Görtler-type secondary flow enhancement",
-    "doi": "10.1063/5.0347413",
-    "url": "https://doi.org/10.1063/5.0347413",
-    "abstract": "The ever-increasing heat flux of high-power-density integrated circuits poses critical thermal management challenges beyond capabilities of conventional rectangular-finned microchannel heat sinks (MCHSs). Here we propose a bio-inspired design that mimics the hierarchical micro- and macro-structures of shark skin, integrating its streamlined morphology and drag reducing characteristics into novel fin configurations. High-fidelity numerical simulations of turbulent flow and heat transfer are performed for full-scale MCHSs using the realizable k–ε model, which proves most suitable for capturing complex secondary flows induced by the highly curved surfaces of the bionic fins. Unlike conventional designs that trade enhanced heat transfer for a higher pressure drop, the present bionic fins succe…",
-    "authors": "Ge Gao, Guangze Li, Yuhui Wang, Liuyong Chang et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL",
-      "heat transfer"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "A neural-network-based subgrid-scale model trained on backward-facing-step flow for large-eddy simulation of unseen turbulent flows",
-    "doi": "10.1063/5.0348825",
-    "url": "https://doi.org/10.1063/5.0348825",
-    "abstract": "A neural-network (NN)-based subgrid-scale (SGS) model, trained only with data from flow over a backward-facing step (BFS), is assessed in large-eddy simulation (LES) of three untrained flows: turbulent channel flow, flow over a circular cylinder, and flow over an Ahmed body. The NN is trained to predict the SGS stress tensor from the filtered strain-rate tensor scaled by a Vreman-type eddy viscosity. To account for different orientations of boundary layers and separated regions in the test flows, the training dataset is augmented through streamwise-axis rotations. During training, the input and output variables are normalized by the free-stream velocity of the BFS flow, whereas spatially local normalization based on the true SGS stress magnitude does not provide improved predictions in the…",
-    "authors": "Jonghwan Park",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "A time-accurate implicit simplified unified gas-kinetic scheme for unsteady multi-scale diatomic gas flows from continuum to free-molecular regimes",
-    "doi": "10.1063/5.0351843",
-    "url": "https://doi.org/10.1063/5.0351843",
-    "abstract": "The unified gas-kinetic scheme (UGKS) solves multi-scale flows within a single framework, but its explicit formulation is inefficient for unsteady simulations due to severe Courant–Friedrichs–Lewy (CFL) constraints arising from disparate mesh scales. We develop a time-accurate implicit UGKS with a simplified multi-scale flux for unsteady diatomic gas flows. The method employs a Crank–Nicolson scheme with a dual-time-stepping strategy, enabling CFL numbers hundreds of times larger than those of the explicit scheme and achieving an order-of-magnitude speedup. The simplified multi-scale flux recovers the Navier–Stokes limit in the continuum regime and accurately resolves non-equilibrium effects under rarefied conditions. Systematic calibration of four key numerical parameters (CFL number, wei…",
-    "authors": "Rui Zhang, Chengwen Zhong, Sha Liu, Congshan Zhuo",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Thermally hyperstable bubbles",
-    "doi": "10.1063/5.0351182",
-    "url": "https://doi.org/10.1063/5.0351182",
-    "abstract": "Bubble instability underlies cavitation inception and violent bubble dynamics, yet the classic Blake threshold theory considers only the internal gas pressure and Laplace surface pressure. Motivated by evidence that even pure vapor bubbles can exhibit significant mechanical stiffness, we extend the Blake criterion by incorporating thermal effects. The result shows that thermal contributions substantially enhance bubble stability, restrict unstable behavior to a finite size window, and, under certain forcing conditions, produce a hyperstable state. Numerical predictions for sinusoidally forced bubbles illustrate these effects, offering a new thermally based explanation for the slow bubble dynamics in cryogenic fluids.",
-    "authors": "Kewen Peng, Wanjun Qu, Runhua Jiang, Chao Li",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Wind-load characteristics of photovoltaic arrays over dune terrain with windbreak barriers",
-    "doi": "10.1063/5.0353776",
-    "url": "https://doi.org/10.1063/5.0353776",
-    "abstract": "The construction of photovoltaic (PV) power stations on dune landforms represents an important pathway for coordinating ecological protection and energy development. However, PV arrays in dune regions are vulnerable to strong winds, making windbreak barriers an important protective measure for reducing wind loads. Previous studies have primarily investigated the wind-protection effects of windbreak barriers on PV systems over flat terrain, whereas the wind-load characteristics of PV arrays under the coupled effects of windbreak barriers and dune terrain remain underexplored. Therefore, numerical simulations were used to investigate the effects of windbreak barrier porosity, installation distance, barrier height, and PV panel tilt angle on the wind-load characteristics of PV arrays in dune …",
-    "authors": "Kai Zhang, Huaizhi Zhang, Liuliu Peng, Yuhui Deng et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
       "ABL"
     ]
   }
