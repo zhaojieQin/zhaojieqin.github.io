@@ -516,6 +516,30 @@
     ]
   },
   {
+    "journal": "Energy & Environmental Science",
+    "title": "Regulating film-formation history for scalable semitransparent and tandem perovskite photovoltaics",
+    "doi": "10.1039/d6ee07328j",
+    "url": "https://doi.org/10.1039/d6ee07328j",
+    "abstract": "Coupling precursor association with grain–boundary evolution regulates the crystallization history of ultrathin mixed-halide perovskites, enabling mechanically and ionically stable films across semi-transparent modules and tandem photovoltaics.",
+    "authors": "Pengjie Zhang, Shifeng Deng, Mingyue Wang, Runbo Zhao et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Energy & Environmental Science",
+    "title": "Understanding the decarbonization potential of sustainable aviation fuels from biomass residues in China",
+    "doi": "10.1039/d6ee03027k",
+    "url": "https://doi.org/10.1039/d6ee03027k",
+    "abstract": "Sustainable Aviation Fuel (SAF) is widely considered as the most promising option for the decarbonization of aviation, which is a ‘hard-to-abate’ sector. Prior assessments of bio-SAF potential seldom integrate full...",
+    "authors": "Wubin Yan, Hongxi Luo, Yinan Feng, Xin Lan et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "Elastoinertial transitions in viscoelastic flows through cylinder arrays",
     "doi": "10.1017/jfm.2026.12403",
@@ -525,6 +549,56 @@
     "published": "2026-12-23",
     "keywords_matched": [
       "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Streak control: An active control strategy for drag reduction of wall turbulence via combined restricted nonlinear model and reinforcement learning",
+    "doi": "10.1017/jfm.2026.12384",
+    "url": "https://doi.org/10.1017/jfm.2026.12384",
+    "abstract": "The restricted nonlinear (RNL) model combined with reinforcement learning (RL) provides a reduced-order framework to discover novel control strategies for drag reduction of wall-bounded turbulent flows. In this study, the RNL–RL approach is further developed using the streamwise wall shear stress (WSS) as input, and its effectiveness depends on the ability of RNL flow fields to capture characteristic turbulent structures associated with the peak of premultiplied surrogate dissipation spectra. The RNL–RL control strategy is revealed to directly target near-wall streaky structures, applying suction beneath low-speed streaks and blowing beneath high-speed streaks. From these observations, we propose an explicit streak-control (SC) law based solely on the streamwise WSS, which is further gener…",
+    "authors": "Bing-Zheng Han, Chun-Xiao Xu, Wei-Xi Huang",
+    "published": "2026-12-23",
+    "keywords_matched": [
+      "turbulence",
+      "drag reduction"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Scale-dependent energy distribution and coherent structure alteration in magnetoconvective wall turbulence",
+    "doi": "10.1017/jfm.2026.12458",
+    "url": "https://doi.org/10.1017/jfm.2026.12458",
+    "abstract": "The spectral turbulent kinetic energy (TKE) budget in a magnetoconvective turbulent channel flow is investigated through the direct numerical simulation method. The flow is studied at the hydrodynamic friction Reynolds number italic Re Subscript tau Re τ $\\textit{Re}_{\\tau }$ almost equals 395 ≈ 395 $\\approx 395$ and for a range of Hartmann ( upper H a H a $\\mathit{Ha}$ ) and Richardson ( upper R i R i $\\mathit{Ri}$ ) numbers up to 15 15 $15$ and 0.05 0.05 $0.05$ , respectively. The analysis is focused on the influence of magnetic and buoyancy forces on the energy transfer in scale space in the presence of inhomogeneity and anisotropy. Each term of the TKE budget equation is compared for various upper R i R i $\\mathit{Ri}$ , upper H a H a $\\mathit{Ha}$ , and the relevant characteristics of…",
+    "authors": "Francesco Fico, Hao Xia",
+    "published": "2026-12-23",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Aerodynamic breakup of microdrops: Wake dynamics and Reynolds number effects",
+    "doi": "10.1017/jfm.2026.12449",
+    "url": "https://doi.org/10.1017/jfm.2026.12449",
+    "abstract": "The aerodynamic deformation and breakup of liquid drops are investigated through three-dimensional interface-resolved simulations, focusing on the effect of reducing the drop diameter from millimetres to tens of micrometres. At a fixed Weber number, decreasing the drop diameter reduces the Reynolds number while increasing the Ohnesorge number, resulting in systematic changes in the breakup morphology. The simulations show that both the non-breakup-to-bag and bag-to-bag-stem transition Weber numbers increase as the drop diameter decreases. The stabilization is governed primarily by the reduction in Reynolds number. The underlying mechanisms responsible for these regime shifts are identified. Decreasing the Reynolds number delays the formation of the wake vortex ring and, more importantly, i…",
+    "authors": "Taofiq Hasan Mahmood, Yue Ling",
+    "published": "2026-12-23",
+    "keywords_matched": [
+      "wake",
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Summer Temperature Variability in High‐Latitude Over the Last 1,400 years and Potential Link to Sea Ice Extent",
+    "doi": "10.1029/2026jd047331",
+    "url": "https://doi.org/10.1029/2026jd047331",
+    "abstract": "Abstract High‐latitudes are highly sensitive to global climate change, however, temperature data in these regions over the past millennium remains scarce. Here we present a 1,400‐year summer temperature reconstructions derived from branched glycerol dialkyl glycerol tetraethers (brGDGTs) preserved in a small lake on the Kamchatka peninsula. The record shows an overall cooling trend accompanied by multidecadal variability over the past 1,400 years, with relatively warm conditions during the Medieval Climate Anomaly (MCA) and the current warm period (CWP) and cool conditions during the Little Ice Age (LIA). Notably, our record and synthesized temperature records indicate that temperature gradient during MCA and LIA differ markedly between summer temperature and mean annual air temperature (M…",
+    "authors": "Qi Li, Qing Sun, Andrey Darin, Fedor Darin et al.",
+    "published": "2026-12-23",
+    "keywords_matched": [
+      "ABL"
     ]
   },
   {
@@ -6071,88 +6145,6 @@
     "authors": "Zhihao Ma, Peng Li, Pengbo Xu, Lianzhou Wang et al.",
     "published": "2026-10-01",
     "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Three-dimensional numerical investigation of the droplet detachment and retainment on a symmetric three-sphere cluster: The role of contact angle hysteresis",
-    "doi": "10.1063/5.0350916",
-    "url": "https://doi.org/10.1063/5.0350916",
-    "abstract": "How the advancing angle, receding angle, and contact angle hysteresis window independently modulate the droplet detachment, retainment, and wetting dynamics on an irregular particle has received little attention. The dynamic mechanisms of droplet impact on a symmetric three-sphere cluster are systematically investigated using a validated three-dimensional phase-field lattice Boltzmann model. By regulating the advancing angle, receding angle, surface tension, impact velocity, and gas–liquid viscosity ratio, particular attention is paid to the macroscopic deformation and mass retainment behavior of the droplet during impact. Three flow patterns are identified. The advancing angle plays a dominant role in determining flow pattern transition, whereas the receding angle acts as a fine regulator…",
-    "authors": "Yumei Yong, Weidong Bi, Baocang Ma, Menghui Li et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "lattice boltzmann"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Cross-scale aerodynamics and wake coherent structures of vertical-axis wind turbines via data-driven modal decomposition",
-    "doi": "10.1063/5.0341516",
-    "url": "https://doi.org/10.1063/5.0341516",
-    "abstract": "This study investigates the aerodynamic characteristics and wake evolution of vertical-axis wind turbines (VAWTs) at laboratory and engineering scales. The improved delayed detached eddy simulation method is employed, with aerodynamic validation first performed against published experimental data for a small-scale two-blade VAWT. Subsequently, the aerodynamic performance of a small-scale three-blade configuration is evaluated. A megawatt-scale three-bladed VAWT is then conceptually designed based on the Weibull wind model and offshore wind-resource conditions. Finally, proper orthogonal decomposition (POD) and spectral POD (SPOD) are employed to characterize the wake coherent structures of the two configurations. The small-scale configuration reaches a maximum power coefficient of 0.285, w…",
-    "authors": "Yangchun Wang, Xiaohui Zhang, Meng Zhang, Chuntong Li et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "wind turbine",
-      "wind turbines",
-      "wake"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Mesoscopic modeling and analysis of flow and heat transfer around a roughness-controlled string-grid wire",
-    "doi": "10.1063/5.0343747",
-    "url": "https://doi.org/10.1063/5.0343747",
-    "abstract": "String-grid wires are typical fine-scale heat-transfer and flow-disturbance elements in wet string grids, air-handling systems, and gas–liquid heat and moisture exchange devices. Their surface structures directly affect near-wall boundary-layer development, wake-vortex evolution, and the overall heat-transfer performance. To reveal the effect of regular roughness on flow and heat transfer around a string-grid wire, a two-dimensional model with circumferentially arranged roughness elements was developed. A double-distribution-function D2Q9 lattice Boltzmann model was established to solve the flow and temperature fields, while the rough fluid–solid boundary was treated using solid-region mask identification and a halfway bounce-back scheme. The effects of relative roughness e/D on the veloci…",
-    "authors": "Minhua Huang, Hongxin Jin, Ke Yang, Can Li et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "lattice boltzmann",
-      "wake",
-      "ABL",
-      "vortex",
-      "heat transfer"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Vortex evolution and energy dissipation mechanisms under inlet distortion in a vertical inline pump based on Liutex and multiresolution dynamic mode decomposition",
-    "doi": "10.1063/5.0349366",
-    "url": "https://doi.org/10.1063/5.0349366",
-    "abstract": "Inline pumps are widely used in space-constrained fluid transport systems, where energy efficiency and operational stability directly affect system safety and economy. The elbow-shaped inlet of a vertical inline pump can induce pronounced non-uniform inflow and alter the impeller inlet conditions. This study investigates a vertical inline pump with a specific speed of ns = 132 under three representative conditions, 0.8Qd, 1.0Qd, and 1.2Qd, using unsteady simulations combined with Liutex vortex identification, multiresolution dynamic mode decomposition (mrDMD), and entropy generation analysis. At 0.8Qd, backflow separation interacts with curvature-induced secondary flow, producing pronounced asymmetric inlet vortical structures and a strong broadband unsteady response. The integrated oscill…",
-    "authors": "Xingcheng Gan, Shuzhi Bao, Ji Pei, Wenjie Wang et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Turbulence development under in-phase and anti-phase periodic inflows in a dual-fan wind tunnel with and without a turbulence grid",
-    "doi": "10.1063/5.0342736",
-    "url": "https://doi.org/10.1063/5.0342736",
-    "abstract": "Fan-array wind tunnels provide highly controllable unsteady inflows; however, the interaction between phase-controlled adjacent fan outflows and grid-generated disturbances remains unclear. This study experimentally investigates turbulence development under in-phase and anti-phase periodic inflows in a dual-fan wind tunnel, with and without a classical square grid. A sinusoidal inflow is imposed using two adjacent fans operated in-phase or anti-phase, and streamwise and transverse velocity components are measured using an X-type hot-wire probe. A triple-decomposition procedure separates the imposed periodic motion from the nonperiodic fluctuation component by removing the spectral peak at the forcing frequency. Without the grid, in-phase operation preserves the imposed periodic fluctuation…",
-    "authors": "Fumiya Sato, Shoma Sakakibara, Tatsuya Nagai, Takahiro Adachi et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Phase-resolved aerodynamic work redistribution in vertical-axis wind turbines under geometric and pitch-angle perturbations",
-    "doi": "10.1063/5.0356587",
-    "url": "https://doi.org/10.1063/5.0356587",
-    "abstract": "Vertical-axis wind turbines (VAWTs) undergo periodic variations in relative velocity, angle of attack, and blade–wake interaction, making aerodynamic loading and energy transfer phase dependent. The cycle-averaged power coefficient CP cannot resolve how favorable work, aerodynamic work loss, and dominant work-producing phases are distributed with azimuthal angle θ. Here, a phase-resolved aerodynamic work framework is developed using a wind tunnel-validated three-dimensional unsteady computational fluid dynamics model of a straight-bladed H-type VAWT. Controlled variations in blade number, rotor geometry, and pitch-angle probe phase-resolved power and the partitioning of aerodynamic work into positive, loss, and net components; surface pressure, velocity fields, and vortical structures reve…",
-    "authors": "Song Wang, Fankai Kong, Hengxu Liu, Tianyu Chen et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "wind turbine",
-      "wind turbines",
-      "wake",
       "ABL"
     ]
   }
