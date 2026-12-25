@@ -540,6 +540,18 @@
     ]
   },
   {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Issue Information",
+    "doi": "10.1029/jgrd.71348",
+    "url": "https://doi.org/10.1029/jgrd.71348",
+    "abstract": "No abstract is available for this article.",
+    "authors": "",
+    "published": "2026-12-24",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "Elastoinertial transitions in viscoelastic flows through cylinder arrays",
     "doi": "10.1017/jfm.2026.12403",
@@ -6131,18 +6143,6 @@
     "url": "https://doi.org/10.1063/5.0353133",
     "abstract": "As aero-engines evolve toward higher thrust-to-weight ratios, main shaft bearings inevitably operate under extreme conditions characterized by ultra-high rotational speeds and severe temperature gradients. Under-race lubrication leverages centrifugal force to actively deliver lubricating oil directly to critical internal zones. This provides an optimal solution for friction reduction and effective thermal management, successfully overcoming the aerodynamic windage limitations of conventional jet lubrication. The overall efficacy of this technology depends heavily on radial and axial oil scoops, where highly complex oil–air two-phase flows develop under intense shear rates and strong centrifugal forces. A prominent engineering challenge remains in balancing structural compactness with oil c…",
     "authors": "Xuanxuan Wang, Kai Wang, Chunhui Qi, Chengde Xian et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Hydrodynamic noise and noise source characteristics of an upstream hydrofoil and propeller system",
-    "doi": "10.1063/5.0351514",
-    "url": "https://doi.org/10.1063/5.0351514",
-    "abstract": "The upstream hydrofoil and propeller system (UHPS) is not only a major source of hydrodynamic noise in underwater vehicles but also a classic problem in fundamental fluid mechanics. This paper employs large eddy simulation and the Ffowcs Williams–Hawkings equation to study the influence of hydrofoil incidence angle on the hydrodynamic noise of the UHPS. The flow-field and acoustic prediction methods are validated. By identifying the noise sources in the system, the mechanisms linking the evolution of noise sources and far-field noise are revealed. As the hydrofoil incidence angle increases, the permeable surface noise of the UHPS increases significantly, mainly in the low-frequency range. The maximum increase reaches 6.40 dB, while the direction of maximum radiation shifts from 180° to 170…",
-    "authors": "Zhihao Ma, Peng Li, Pengbo Xu, Lianzhou Wang et al.",
     "published": "2026-10-01",
     "keywords_matched": [
       "ABL"
