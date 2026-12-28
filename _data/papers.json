@@ -540,6 +540,131 @@
     ]
   },
   {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Low-frequency pumping of the recirculation region driven by breakdown and regeneration of coherent vortex shedding in a normal flat-plate wake",
+    "doi": "10.1017/jfm.2026.12455",
+    "url": "https://doi.org/10.1017/jfm.2026.12455",
+    "abstract": "This study investigates the mechanism of the low-frequency pumping, an aperiodic expansion and contraction of the recirculation region, in the wake of a normal flat plate at italic Re equals 400 Re = 400 $ \\textit{Re}=400$ . The flow field obtained from direct numerical simulation is decomposed by the variational mode decomposition-based non-stationary coherent structure analysis into a low-frequency component representing the pumping and a component representing the Kármán vortex shedding. Phase-averaged analysis of the two components shows that spanwise-coherent Kármán vortices intensify while the recirculation region contracts, become three-dimensional and lose their coherence as the region expands, and regenerate in the following cycle. This variation of the vortex state precedes that …",
+    "authors": "Yuya Ohmichi",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "wake",
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Early turbulence in viscoelastic flow past a periodic cylinder array",
+    "doi": "10.1017/jfm.2026.12448",
+    "url": "https://doi.org/10.1017/jfm.2026.12448",
+    "abstract": "Early turbulence in periodic cylinder arrays is of practical interest for enhancing mixing and heat/mass transfer. In this study, we discover an early transition pathway to multiple distinct chaotic states in cylinder arrays with the addition of polymers. Using two-dimensional direct numerical simulations with sufficiently small polymer diffusion, we show that viscoelastic flow in confined periodic cylinder arrays can become unstable at a Reynolds number italic Re almost equals 10 Re ≈ 10 $ \\textit{Re}\\approx 10$ , far below the Newtonian counterpart of italic Re almost equals 150 Re ≈ 150 $ \\textit{Re} \\approx 150$ . Two major chaotic states, arrowhead chaos (AHC) and elastoinertial chaos (EIC), are identified, distinguished by ‘arrowhead’ and streak-like wall-attached polymer patterns, r…",
+    "authors": "Lu Zhu, Rich R. Kerswell",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "turbulence",
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Effect of microbubbles on the breakup of free-falling jet",
+    "doi": "10.1017/jfm.2026.12463",
+    "url": "https://doi.org/10.1017/jfm.2026.12463",
+    "abstract": "In this study, the effect of microbubbles on the instability, turbulence and breakup of free-falling liquid jets operating in the Rayleigh regime is investigated. Microbubble jets with void fraction ( α ) up to 10 % are produced via surfactant-assisted ultrasonication and examined from in-pipe development to jet breakup using high-speed imaging and particle image velocimetry. Microbubbles shorten the breakup length by up to 29 % at α ≈ 10 % within a low-Reynolds-number range ( Re ≤ 820) that minimises aerodynamic effects. Gravity-induced jet contraction accelerates local wave growth, whereas microbubbles increase the initial disturbance level ( η 0 ), reaching up to approximately twice that of the single-phase jet at α = 8.4 %, thereby promoting earlier breakup. Inside the pipe, microbubbl…",
+    "authors": "Jungjae Woo, Yewon Kim, Hyejeong Kim",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Amplitude modulation in turbulent wind over water waves",
+    "doi": "10.1017/jfm.2026.12452",
+    "url": "https://doi.org/10.1017/jfm.2026.12452",
+    "abstract": "This study investigates the amplitude modulation phenomenon in wind turbulence overlying water waves, which represents a nonlinear effect of waves on the airflow. Data from wave-phase-resolved large-eddy simulations of both monochromatic wave and broadband wave field conditions are used. Triple decomposition is applied to the instantaneous airflow field to separate the mean, wave-induced and turbulence components. It is found that the envelope of the turbulence motions exhibits coherence with the wave field and the envelope structure follows the wave dispersion relation, indicating the existence of wave-induced amplitude modulation embedded in the turbulence. Our analysis shows that amplitude modulation originates from wave–turbulence triadically consistent scales, and manifests itself in …",
+    "authors": "Ziyan Ren, Anqing Xuan, Lian Shen",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Marangoni modulation of coupled Rayleigh–Taylor and Faraday instabilities in vertically oscillated liquid films",
+    "doi": "10.1017/jfm.2026.12462",
+    "url": "https://doi.org/10.1017/jfm.2026.12462",
+    "abstract": "We investigate the Marangoni modulation of coupled Rayleigh–Taylor and Faraday instabilities (RTI and FI) in a vertically oscillated Newtonian liquid film carrying insoluble surfactants. Linear stability analysis using Floquet theory reveals that an increasing Marangoni number ( italic Ma Ma $\\textit{Ma}$ ) selectively suppresses subharmonic modes, driving the system into a harmonic-dominated regime. The interfacial response is found to be highly frequency-dependent. At low forcing frequencies, increasing italic Ma Ma $\\textit{Ma}$ causes adjacent harmonic tongues to merge into a novel surfactant mode that migrates towards long wavelengths, ultimately coalescing with the RTI branch and fragmenting the dynamically stable window. Conversely, at high frequencies, surfactants monotonically ele…",
+    "authors": "Jun Gao, Senlin Zhu, Luca Brandt, Jianjun Tao et al.",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Compressible turbulent boundary layers over two-dimensional square-rib roughness",
+    "doi": "10.1017/jfm.2026.12472",
+    "url": "https://doi.org/10.1017/jfm.2026.12472",
+    "abstract": "Direct numerical simulations are performed to investigate the combined effects of surface roughness and wall heat transfer on spatially developing compressible turbulent boundary layers at italic Ma equals 2.5 Ma = 2.5 $\\textit{Ma}=2.5$ . The roughness consists of transverse square bars with lamda Subscript x Baseline divided by k equals 8 λ x / k = 8 $\\lambda _x/k=8$ and k Superscript plus Baseline almost equals 35 k + ≈ 35 $k^+ \\approx 35$ , under adiabatic and wall-cooling ( upper T Subscript w Baseline divided by upper T Subscript r Baseline equals 0.5 T w / T r = 0.5 $T_w/T_r = 0.5$ ) conditions. The conventional zero-moment method fails to yield a consistent zero-plane displacement for the present cavity-type roughness. Instead, a fitting-based optimisation procedure is proposed to d…",
+    "authors": "You-Tian Su, Wei-Xi Huang, Chun-Xiao Xu",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "heat transfer"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Characteristics and mechanisms of aerodynamic noise from a circular cylinder attached with rigid and flexible splitter plates",
+    "doi": "10.1017/jfm.2026.12454",
+    "url": "https://doi.org/10.1017/jfm.2026.12454",
+    "abstract": "This study experimentally investigates the flow past a circular cylinder with rigid and flexible splitter plates over the Reynolds-number range 2 times 10 Superscript 4 2 × 10 4 $2 \\times 10^{4}$ to 8.1 times 10 Superscript 4 8.1 × 10 4 $8.1 \\times 10^{4}$ , using synchronised measurements of far-field noise, surface pressure fluctuations and wake flow field. The results show that the flexible splitter plate in the cylinder wake exhibits six distinct motion regimes, which influence acoustic characteristics. The rigid splitter plate significantly reduces vortex-shedding tonal noise for the plate length-to-cylinder diameter ratio upper L divided by upper D less than or slanted equals 1 L / D ⩽ 1 $L/D\\leqslant 1$ , but for upper L divided by upper D equals 2 L / D = 2 $L/D=2$ the noise reduct…",
+    "authors": "Lin Li, Guanqing Liu, Zhiyong Cheng, Lian Gan et al.",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "wake",
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "When is a sloshing vortex an analogue black hole bomb?",
+    "doi": "10.1017/jfm.2026.12447",
+    "url": "https://doi.org/10.1017/jfm.2026.12447",
+    "abstract": "Draining vortices provide a powerful platform for simulating black hole phenomena in tabletop experiments. In realistic fluid systems confined within a finite container, low-frequency waves amplified by the vortex are reflected at the walls, rendering the system unstable. This process, known in the gravitational context as the black hole bomb, manifests as a sloshing motion of the free surface. The analogy, however, becomes more nuanced when a realistic vortex core with a non-singular vorticity distribution is considered. We investigate this by analysing a non-draining Rankine vortex in the shallow water and inviscid limits. At low circulation, the sloshing corresponds to an instability of the vorticity field, whereas at high circulation, where fluid is expelled from the vortex core, the d…",
+    "authors": "Sam Patrick, Leonardo Solidoro, Maurício Richartz, Pietro Smaniotto et al.",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "ABL",
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Temporal Detectability and Reconstructability of Violent Tornado Damage Paths From Daily Satellite Imagery",
+    "doi": "10.1029/2026jd047136",
+    "url": "https://doi.org/10.1029/2026jd047136",
+    "abstract": "Abstract Violent tornadoes can produce surface disturbances that remain observable in satellite imagery after an event, but the timing and spatial characteristics of these signals remain poorly quantified. This study evaluates the temporal detectability and coarse‐scale reconstructability of vegetation‐damage paths for 126 EF4/EF5 tornadoes across the conterminous United States using daily Moderate Resolution Imaging Spectroradiometer (MODIS) imagery from 2000 to 2022. We develop an event‐guided framework that combines Normalized Difference Vegetation Index (NDVI)‐change screening, constrained candidate‐point enumeration, and curve fitting to reconstruct coarse‐scale vegetation‐damage paths. Using a Mean Time Lag (MTL) metric, we find that the highest number of events meeting the MODIS obs…",
+    "authors": "Di Liu, Chengbin Deng, Pontus Olofsson, Ronan Lucey et al.",
+    "published": "2026-12-27",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "A Formula for Estimating Entrainment and Detrainment Rates in the Cloud‐Topped Boundary Layer Based on Modified Buoyancy Sorting Approach",
+    "doi": "10.1029/2026jd047687",
+    "url": "https://doi.org/10.1029/2026jd047687",
+    "abstract": "Abstract Entrainment and detrainment rates are key parameters that characterize the exchange of air masses between cumulus plumes and their surroundings. This exchange process determines the vertical development of cumulus convection. This study presents a formula relating these rates to the following: (a) the coverage area of convective plumes, (b) the intensity of turbulence in the environment, and (c) the thermodynamic properties of both the plumes and the environment. The proposed method modifies the buoyancy sorting approach, making it applicable to both dry and moist convection. Additionally, dynamic effect has been included to reinforce the predicted entrainment and detrainment of buoyancy sorting. The formula was evaluated using large‐eddy simulations (LES) of five cases of shallow…",
+    "authors": "Zhiting Wang, Yixing Chen",
+    "published": "2026-12-27",
+    "keywords_matched": [
+      "turbulence",
+      "ABL"
+    ]
+  },
+  {
     "journal": "Journal of Geophysical Research: Atmospheres",
     "title": "Issue Information",
     "doi": "10.1029/jgrd.71348",
@@ -6016,133 +6141,6 @@
     "url": "https://doi.org/10.1063/5.0341774",
     "abstract": "This study presents an automated framework integrating Programable Gaussian Splatting Reconstruction (PGSR) with isogeometric boundary element method for simulating submerged flexible structures in shallow water. The framework generates watertight, analysis-ready surface meshes directly from multi-view imagery, achieving reconstruction accuracy with Hausdorff distance below λ/100(&amp;lt;2.47 cm at 600 Hz). A coupled formulation incorporating seabed and sea-surface reflections is established for realistic environments. Numerical validations on spherical, shark, and manta ray models show that the PGSR-reconstructed meshes maintain stable acoustic predictions across 50–600 Hz. Spectral peak density varies markedly with geometry—sparse for the sphere, isolated for the shark, and dense for the…",
     "authors": "Yanming Xu, Chengmiao Liu, Jinsheng Xuan, Wenshuai Zhang et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Data assimilation and sparse sensing reconstruction of flow field for centrifugal compressors",
-    "doi": "10.1063/5.0352781",
-    "url": "https://doi.org/10.1063/5.0352781",
-    "abstract": "Accurate prediction of flow field in centrifugal compressors using the present turbulence model remains challenging due to intense nonlinearity and strong adverse pressure gradients inherent in the flow. An ensemble-Kalman-filter-based data assimilation (DA) framework is developed to optimize the RNG (renormalization group) k–ε turbulence models for enhancing prediction accuracy. The DA-optimized RNG k–ε model eliminates anomalous static pressure peaks within high-pressure gradient regions, leading to a more physical pressure distribution. Compared with the original results, the maximum absolute percentage error of static pressure is reduced from 19.98% to 7.24%, and the mean absolute percentage error from 5.12% to 2.77%, achieving a significant improvement in prediction accuracy. Furtherm…",
-    "authors": "Jiaao Gu, Chenxing Hu, Zhichao Chai, Xiao Yuan",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Wake characteristics of a porous-coated wall-mounted cylinder using tomographic particle image velocimetry",
-    "doi": "10.1063/5.0342911",
-    "url": "https://doi.org/10.1063/5.0342911",
-    "abstract": "The wake of finite wall-mounted cylinders exhibits strong three-dimensional features due to the combined influence of the free end and the base. Tomographic particle image velocimetry is used to investigate the wake of a wall-mounted cylinder coated with a 3-mm-thick, 40 pores per inch open-cell polyurethane foam layer with a nominal porosity of approximately 97% at a Reynolds number of 1280 and an aspect ratio of 4. Rather than weakening large-scale vortex structures as commonly reported for porous coatings, under the investigated condition, the porous-coated cylinder exhibits more organized and pronounced primary Kármán-type vortex shedding than the smooth cylinder baseline. This behavior is associated with systematic changes in the mean flow and turbulence statistics, including an elong…",
-    "authors": "Xia Wan, Zengzhi Du, Xu Zhou, Huiling Duan et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "wake",
-      "turbulence",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Breakup, three-stage velocity and internal flow structures of low-Weber-number liquid-metal jets under transverse magnetic fields",
-    "doi": "10.1063/5.0346065",
-    "url": "https://doi.org/10.1063/5.0346065",
-    "abstract": "Using three-dimensional direct numerical simulations, this study investigates breakup and internal flows of liquid-metal jets in the dripping regime (We=1.695) under transverse magnetic fields (0≤Ha≤360). Increasing Ha enhances stability. Morphology turns from asymmetric at Ha=0 to uniform at Ha≥180. Breakup length remains stable at Ha=180 but grows with breakup events at Ha=288 and 360. Centerline velocity transitions from a two-stage to a three-stage pattern between 180&amp;lt;Ha&amp;lt;288: two-stage for Ha≤180, three-stage for Ha≥288. In Segment I, velocity decreases linearly with deceleration rising as Ha increases. For Ha≥288, Segment III shows linear velocity increase with expanding coverage but declining growth rate. For the two Ha≥288 cases, Segment I's deceleration zone uniformly…",
-    "authors": "Xing-Xing Yu, Ling Liu, Xiao-Ming Yang, Wen-Jie Gui",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Wake dynamics and flow mechanisms of narrow-gap flow beneath a slender rectangular cylinder under unsteady inflow",
-    "doi": "10.1063/5.0346363",
-    "url": "https://doi.org/10.1063/5.0346363",
-    "abstract": "Narrow-gap flow beneath a slender rectangular cylinder is relevant to small-opening discharge in hydraulic structures, yet the mechanisms governing wake dynamics and turbulence evolution remain unclear. A coupled volume of fluid-large eddy simulation framework is employed to investigate the flow characteristics and hydrodynamic responses under different opening ratios E and hydraulic head differences P*. The results show that E regulates narrow-gap flow through geometric confinement and downstream momentum transport. Smaller openings intensify gap-jet acceleration and extend transient shear-layer development, whereas larger openings promote wake expansion and turbulent transport. The downstream wake is divided into three regions: the narrow-gap-influenced region, approximate self-similarit…",
-    "authors": "Jinyang Liu, Liang Zhong, Xin Guan, Sichen Wang et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "wake",
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Data-driven correction of a turbulence model for separation-induced and natural boundary-layer transition",
-    "doi": "10.1063/5.0350235",
-    "url": "https://doi.org/10.1063/5.0350235",
-    "abstract": "Accurate prediction of transitional boundary layers remains a persistent challenge for conventional Reynolds-averaged Navier–Stokes turbulence models. This study presents a data-driven correction of a conventional turbulence model for two representative boundary-layer transition scenarios: separation-induced transition and natural transition in attached flow. The Spalart–Allmaras model is used as a representative baseline model to demonstrate the proposed correction framework. Field inversion is first performed to infer a spatially varying correction to the turbulence-production term, with objective functions constructed from available case-specific reference data. The Sandia 809 (S809) airfoil is considered for separation-induced transition, whereas the Natural-Laminar-Flow (First Series)…",
-    "authors": "Mir Hamed Mohafez, Seoyeon Heo, Yeji Yun, Solkeun Jee",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Flow physics of Prandtl–rheology coupling in non-Newtonian natural convection and entropy generation within a cylindrical annulus",
-    "doi": "10.1063/5.0340669",
-    "url": "https://doi.org/10.1063/5.0340669",
-    "abstract": "Buoyancy-driven flow of non-Newtonian fluids in annular geometries is relevant to a range of thermal engineering applications. However, the jointly effects of fluid rheology and the Prandtl number on heat transfer and thermodynamic irreversibility in this geometry are still not well characterized. We address this gap through two-dimensional simulations of a power-law fluid undergoing steady laminar buoyancy-driven motion inside a concentric cylindrical annulus held at Ra=104, spanning three rheological states (n=0.6,1.0,1.4) crossed with three thermal-diffusivity regimes (Pr=0.0.026,0.7,10). Circulation patterns, heat transport, and entropy generation are analyzed using a comprehensive set of diagnostics, including stream-function, isotherm, and heat-function contours, along with wall-aver…",
-    "authors": "Seetu Rana, Satyvir Singh, Lambert Theisen, Mukesh Kumar Sharma",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "heat transfer"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Effects of scarfed jet configuration on the flow field and hydrodynamic characteristics of a supercavitating vehicle",
-    "doi": "10.1063/5.0346888",
-    "url": "https://doi.org/10.1063/5.0346888",
-    "abstract": "To enhance the tail-slap stability of the supercavitating vehicle during maneuvers, an active stabilization control method using aft scarfed gas jets is proposed. By establishing an unsteady gas–vapor–liquid multiphase coupled numerical model, the reconstruction mechanisms of the coupled flow field under varying nozzle scarfed angles θ and axial positions x0/L are analyzed. The results indicate that the scarfed jet enlarges the radial clearance between the vehicle tail and the cavity boundary, thereby providing a greater deflection margin for the longitudinal pitching. Regarding the total pitching moment coefficient and the center of pressure coefficient, as θ increases from 25° to 90°, both coefficients exhibit an initial decrease before flattening, which is attributed to the coupling of …",
-    "authors": "Zehui Qu, Baiyan He, Yigan Zhang, Huaping Liu",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "A geometry-based dynamically constrained sub-grid model for large-eddy simulation",
-    "doi": "10.1063/5.0343772",
-    "url": "https://doi.org/10.1063/5.0343772",
-    "abstract": "A new sub-grid scale (SGS) model for large-eddy simulation (LES), referred to as the cascade-admissible geometric SGS (CAGS) model, is proposed based on an invariant representation of the local velocity gradient. The model interprets SGS activity through the geometric structure of the resolved deformation field using invariant ratios that quantify the volumetric richness of the velocity-gradient tensor. The model naturally suppresses SGS activity in laminar or rank-deficient flow configurations while remaining invariant under coordinate transformations. Since geometric degeneracy of the deformation field does not necessarily imply absence of turbulence, a cascade-admissibility mechanism preserves SGS activity when the local flow remains capable of sustaining vortex stretching and turbulent…",
-    "authors": "Naseem Ansari",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence",
-      "ABL",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Airfoil pitch control in the wake of a backward-facing step via spatiotemporal deep reinforcement learning",
-    "doi": "10.1063/5.0350633",
-    "url": "https://doi.org/10.1063/5.0350633",
-    "abstract": "Closed-loop lift control for an airfoil in a strongly nonuniform inflow is challenging, especially when only partial surface-pressure observations are available. This study investigates pitch control of a NACA (National Advisory Committee for Aeronautics) 0012 airfoil descending through the wake of a backward-facing step. A spatiotemporal deep-reinforcement-learning-based control framework is developed, in which the controller adopts sparse surface pressure and airfoil kinematics as feedback. The proposed MSALSTM policy, trained with proximal policy optimization, combines multi-head self-attention for spatial pressure encoding with long short-term memory for temporal inference of hidden flow states. Among the learned architectures, MSALSTM provides the most stable lift tracking and the sma…",
-    "authors": "Cheng Hu, Weiyuan Sun, Shunxiang Cao, Jingying Wang",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "wake",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Under-race lubrication of aero-engine bearings: A review of oil capture characteristics and thermal management",
-    "doi": "10.1063/5.0353133",
-    "url": "https://doi.org/10.1063/5.0353133",
-    "abstract": "As aero-engines evolve toward higher thrust-to-weight ratios, main shaft bearings inevitably operate under extreme conditions characterized by ultra-high rotational speeds and severe temperature gradients. Under-race lubrication leverages centrifugal force to actively deliver lubricating oil directly to critical internal zones. This provides an optimal solution for friction reduction and effective thermal management, successfully overcoming the aerodynamic windage limitations of conventional jet lubrication. The overall efficacy of this technology depends heavily on radial and axial oil scoops, where highly complex oil–air two-phase flows develop under intense shear rates and strong centrifugal forces. A prominent engineering challenge remains in balancing structural compactness with oil c…",
-    "authors": "Xuanxuan Wang, Kai Wang, Chunhui Qi, Chengde Xian et al.",
     "published": "2026-10-01",
     "keywords_matched": [
       "ABL"
