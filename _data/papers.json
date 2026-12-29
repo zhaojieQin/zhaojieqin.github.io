@@ -540,6 +540,30 @@
     ]
   },
   {
+    "journal": "Energy & Environmental Science",
+    "title": "Coupling Zn2+ Coordination and Halogen-Bond-Assisted Polyiodide Recognition for Ah-Scale Aqueous Zinc-Iodine Batteries",
+    "doi": "10.1039/d6ee07775g",
+    "url": "https://doi.org/10.1039/d6ee07775g",
+    "abstract": "Durable aqueous zinc-iodine batteries must simultaneously suppress polyiodide migration at the cathode and stabilize Zn deposition at the anode, despite the distinct chemistries governing these processes. Polyiodides must remain accessible,...",
+    "authors": "Xin Liu, Haoji Wen, Zhangqiuyuan Peng, Yongxin Sun et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Transition to turbulence in the oscillatory boundary layer over a rough wall – ERRATUM",
+    "doi": "10.1017/jfm.2026.12475",
+    "url": "https://doi.org/10.1017/jfm.2026.12475",
+    "abstract": "",
+    "authors": "Giovanna Vittori, Paolo Blondeaux",
+    "published": "2026-12-29",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "Low-frequency pumping of the recirculation region driven by breakdown and regeneration of coherent vortex shedding in a normal flat-plate wake",
     "doi": "10.1017/jfm.2026.12455",
@@ -636,6 +660,94 @@
     "published": "2026-12-28",
     "keywords_matched": [
       "ABL",
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "A unified mixture-theory-based smoothed particle hydrodynamics model for wave interaction with deformable porous media",
+    "doi": "10.1017/jfm.2026.12412",
+    "url": "https://doi.org/10.1017/jfm.2026.12412",
+    "abstract": "In this study, we develop a unified numerical framework for addressing wave–seabed interaction (WSI) by coupling a smoothed particle hydrodynamics (SPH) model for simulating wave motions with a total Lagrangian smoothed particle hydrodynamics (TL-SPH) model for solving the dynamics of seabeds, which are typically deformable porous media. As regards the fluid phase, the mixture-theory-based δ -large eddy simulation smoothed particle hydrodynamics ( δ -LES-SPH) model presented in Chen et al. ( Coast. Engng , 2025, vol. 196, p. 104652) for simulating waves interacting with a rigid porous structure is here extended to deformable porous media. The proposed model accounts for the impact of the porous structure’s motion on the flow dynamics inside the porous medium, including the effect of the so…",
+    "authors": "Yong-kun Chen, Yong Liu, Domenico Davide Meringolo",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "On achieving the theoretical power limit for axisymmetric multi-degree-of-freedom wave energy converters",
+    "doi": "10.1017/jfm.2026.12278",
+    "url": "https://doi.org/10.1017/jfm.2026.12278",
+    "abstract": "Wave energy is a promising source of renewable energy, yet wave energy converters (WECs) remain less cost-competitive than other renewable energy technologies. Omnidirectional, axisymmetric WECs extracting energy in surge, heave and pitch are highly promising, as their ability to operate without restraint in any mode simplifies design and reduces structural loads. The theoretical limit on the maximum extractable power of this class of wave energy converters and its associated optimality condition are well known. However, the resulting singular system prevents an explicit solution for the optimal motion. In this paper, we develop a normalised pseudo-inverse framework that matches the optimality condition to the governing equations of motion. By enforcing constraints motivated by practical d…",
+    "authors": "Emma C. Edwards, Dick K.P. Yue",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "ABL",
+      "renewable energy",
+      "wave energy"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Short-wavelength instabilities in a finite-amplitude plane inertia-gravity wave",
+    "doi": "10.1017/jfm.2026.12430",
+    "url": "https://doi.org/10.1017/jfm.2026.12430",
+    "abstract": "Inertia-gravity waves, influenced by both background rotation and stratification, are an important consideration in the ocean energy budget, and their dissipation mechanisms represent an outstanding topic in physical oceanography. In this study, we perform a linear stability analysis of a finite-amplitude plane inertia-gravity wave by considering the inviscid evolution of three-dimensional (3-D), small-amplitude, short-wavelength perturbations. Characterising the base flow plane inertia-gravity wave by its non-dimensional amplitude upper A A $A$ and the ratio of its frequency to the Coriolis frequency left parenthesis omega divided by f right parenthesis ( ω / f ) $(\\omega /f)$ , the local stability equations are solved over the entire range of perturbation wave vector orientations, theta …",
+    "authors": "D.S. Abhiram, Yohei Onuki, Manikandan Mathur",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "ocean energy"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Passive scalar dispersion in moderately stably stratified boundary layers: A wind-tunnel study",
+    "doi": "10.1017/jfm.2026.12438",
+    "url": "https://doi.org/10.1017/jfm.2026.12438",
+    "abstract": "We present wind-tunnel experiments on passive scalar dispersion in stably stratified turbulent boundary layers over a rough surface. The experiments were conducted under three stratification intensities, including a neutral reference case. The scalar was released from an elevated L-shaped source, and simultaneous measurements of concentration, temperature and velocity were carried out at increasing downwind distances from the source. These evidence the role of stability in suppressing velocity and temperature turbulence fluctuations, according to Monin–Obukhov scaling, and modifying the characteristic length and time scales of the flow. The concentration field was examined using statistical moments up to the fourth order. The resulting profiles were compared with both classical and recent …",
+    "authors": "Pietro Salizzoni, Massimo Marro, Marilina Barulli, Paul Hayden et al.",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "turbulence",
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Mixed convection in a horizontal duct heated from below under a transverse magnetic field",
+    "doi": "10.1017/jfm.2026.12416",
+    "url": "https://doi.org/10.1017/jfm.2026.12416",
+    "abstract": "Mixed convection of liquid-metal flow in a bottom-heated horizontal duct subjected to a transverse magnetic field is investigated by means of direct numerical simulations, focusing on the influence of buoyancy on magnetohydrodynamic (MHD) duct flow. We find that, while the magnetic field suppresses turbulence, the flow avoids a uniform laminar state, sustaining the large-scale buoyancy-driven rolls in a regularised laminar form. At high Hartmann number, italic Ha Ha $ \\textit{Ha}$ , quasi-two-dimensional (Q2D) convection rolls reorganise from the streamwise to the transverse orientation through Joule dissipation, locally intensifying plume coverage over the heated wall and producing high-amplitude, low-frequency magneto-convective fluctuations. A streamwise modal decomposition attributes t…",
+    "authors": "Hai-Bo Xu, Kai Wu, Long Chen, Ming-Jiu Ni",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "turbulence"
+    ]
+  },
+  {
+    "journal": "Journal of Fluid Mechanics",
+    "title": "Surface wave dissipation and current acceleration",
+    "doi": "10.1017/jfm.2026.12393",
+    "url": "https://doi.org/10.1017/jfm.2026.12393",
+    "abstract": "Surface gravity waves are dissipated by drag forces against the bottom and subsurface vegetation or other objects. The presence of waves both enhances the drag force on the currents and provides a streaming force that accelerates the currents, acting through the wave vortex force. A quasi-linear, wave-averaged theory derives these relationships for these types of wave drag. These results are then extrapolated as a general formulation for current accelerations with parameterised, often empirically based, wave dissipation rates, suitable for use in wave-averaged Large-Eddy Simulation and oceanic circulation models.",
+    "authors": "James Cyrus McWilliams",
+    "published": "2026-12-28",
+    "keywords_matched": [
+      "ABL",
+      "vortex"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Modulation of Winter Ice Days in China by the 11‐Year Solar Cycle",
+    "doi": "10.1029/2026jd048539",
+    "url": "https://doi.org/10.1029/2026jd048539",
+    "abstract": "Abstract This study investigates the influence of the 11‐year solar cycle (SC) on winter ice days (ID; days with daily maximum temperature &lt;0°C) over China during 1945–2024 using reanalysis, CMIP6 Detection and Attribution Model Intercomparison Project hist‐sol simulations, and Whole Atmosphere Community Climate Model sensitivity experiments. The leading mode of winter ID variability corresponds to warming over northern China and exhibits a significant correlation and shared 11‐year periodicity with sunspot number. The SC modulation varies on multidecadal timescales. After 1971, enhanced solar activity strengthens the polar vortex and shifts it toward Eurasia, promoting a “Cold Arctic–Warm Eurasia” (CAWE) surface temperature pattern and reducing ID over northern China. During high solar…",
+    "authors": "Jinjuan Liu, Jingsong Wang, Rui Li, Liang Zhao et al.",
+    "published": "2026-12-28",
+    "keywords_matched": [
       "vortex"
     ]
   },
@@ -6030,118 +6142,6 @@
     "abstract": "Abstract This work for the first time studies the characteristics and environment conditions of mesoscale convective systems (MCSs) that move offshore (i.e., land to sea, LS) in the Yangtze‐Huai River Basin (YHRB), East China. In the warm season (April–September), LS MCSs account for 25.5% of the total MCSs, exhibiting a decreasing trend from spring (April–May) to later summer (August–September). LS MCSs most frequently occur from late morning to early evening. Compared to land‐only (LO) MCSs, LS MCSs form closer to the coastline and have significantly longer lifetimes, greater intensities and larger areas. Both two types of MCSs develop under favorable synoptic conditions, including upper‐level jets, mid‐level troughs, low‐level southwesterly jets and surface cyclones. The environment con…",
     "authors": "Yue Wei, Zhixiao Xu, Xin Xu, Yuanzhe Zhang et al.",
     "published": "2026-10-05",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "Investigating Buoyant Plume Dynamics Induced by Localized Fire‐Simulated Heating Over Plant Canopies Using LES",
-    "doi": "10.1029/2025jd045722",
-    "url": "https://doi.org/10.1029/2025jd045722",
-    "abstract": "Abstract Plume interaction with a forest canopy results in flow features distinct from those in grasslands. Here, we model the turbulence dynamics of a buoyant plume in a homogeneous plant canopy with a crosswind using Large‐Eddy Simulations. As the plume interacts with the crosswind, we observe increased vorticity at the windward and tilted hair‐pin‐like vortical structures on the leeward sides. Strong rotational cores, representing counter‐rotating vortex pairs (CVPs), form as the flow twists and spirals into the leeward side of the buoyancy source. Flow patterns aloft exhibit helical motions as the CVPs propagate downstream, trailing the plume. We also simulate a no‐canopy environment for comparison. In the canopy case, the plume tilts less steeply near the source due to the canopy drag…",
-    "authors": "Ajinkya Desai, Antonio Quim Cervantes, Tirtha Banerjee",
-    "published": "2026-10-05",
-    "keywords_matched": [
-      "turbulence",
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "Characteristics of Energy Dissipation Rate at the Standard Weather Observatory Under Various Atmospheric Conditions and Its Application to Aviation Turbulence Intensity",
-    "doi": "10.1029/2026jd047740",
-    "url": "https://doi.org/10.1029/2026jd047740",
-    "abstract": "Abstract Accurate prediction of low‐level turbulence (LLT) is critical for aviation safety, particularly for the emerging urban air mobility industry and aircraft takeoffs and landings. To better understand and predict these hazards, the characteristics of the energy dissipation rate (EDR) in the atmospheric boundary layer (ABL) were investigated using 8‐year high‐frequency sonic anemometer observations collected at multiple altitudes of the 307‐m meteorological tower in the Boseong Standard Weather Observatory (BSWO), South Korea. EDR was estimated using the inertial dissipation technique with second‐order structure functions after applying quality control procedures to the sonic anemometer data. The probability density functions (PDFs) of EDR, representing the characteristics of EDR, exh…",
-    "authors": "Jeonghoe Kim, Jung‐Hoon Kim, Hyeyum Hailey Shin, Wiebke Deierling et al.",
-    "published": "2026-10-03",
-    "keywords_matched": [
-      "turbulence",
-      "atmospheric boundary layer",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "ShyBFM v1.0: unstructured grid advection-diffusion-reaction modelling for coastal biogeochemical processes",
-    "doi": "10.5194/gmd-19-9301-2026",
-    "url": "https://doi.org/10.5194/gmd-19-9301-2026",
-    "abstract": "This study presents ShyBFM, a high-resolution coupled physical–biogeochemical modelling system based on an unstructured grid. The physical component is the parallel computing finite element, ocean circulation model SHYFEM-MPI, while the marine ecosystem is described through the Biogeochemical Flux Model (BFM) which resolves the coupled pelagic and benthic lower trophic level interactions. The unstructured grid framework enables an accurate representation of complex coastal geometries while maintaining the influence of larger-scale dynamics through open boundary conditions. The numerical implementation of the model coupling is described, including the treatment of lateral and surface boundary conditions, and its application is illustrated through a reference case study. Model validation is …",
-    "authors": "Jacopo Alessandri, Giulia Bonino, Tomas Lovato, Momme Butenschön et al.",
-    "published": "2026-10-02",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Drag forces and flow structure around and inside a square array of emerged cylinders in an open channel",
-    "doi": "10.1017/jfm.2026.12074",
-    "url": "https://doi.org/10.1017/jfm.2026.12074",
-    "abstract": "Eddy resolving simulations are used to describe the mean flow and turbulence structure inside and around a square array of width D containing emerged (i.e., cylinder extending up, or above, the free surface), rigid cylinders of width d . The array is placed at the centre of a long open channel of width W . The study describes how the structure of the wake and shear layers forming along the lateral sides of the array, the wake spectral content and shedding modes, the bleeding velocity, the lengths of the steady and total wake regions, the coherence of the horseshoe vortices forming around the frontal face of the array, the bed shear stresses and the sediment entrainment capacity of the flow inside and outside the array change with the main geometrical parameters defining the array (i.e. the…",
-    "authors": "Andrea Del Gaudio, George Constantinescu, Francesco De Paola",
-    "published": "2026-10-02",
-    "keywords_matched": [
-      "wake",
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Spectral analysis for magnetohydrodynamic channel turbulence at low magnetic Reynolds number",
-    "doi": "10.1017/jfm.2026.12077",
-    "url": "https://doi.org/10.1017/jfm.2026.12077",
-    "abstract": "In this study, direct numerical simulations were conducted to investigate turbulent channel flow under the influence of a spanwise magnetic field, at a friction Reynolds number italic Re Subscript tau Baseline equals 180 Re τ = 180 $ \\textit{Re}_{\\tau } = 180$ and Hartmann numbers italic Ha Ha $\\textit{Ha}$ ranging from 0 to 15. The study elucidates how the spanwise magnetic field modulates energy spectra, near-wall streaks and energy transfer. With increasing italic Ha Ha $\\textit{Ha}$ , near-wall streamwise streaks elongate markedly and energetic spectral peaks move away from the wall, whereas the spanwise length of streak enlarges only marginally. At italic Ha equals 15 Ha = 15 $\\textit{Ha}=15$ , dual spectral peaks appear near the wall, reflecting coexisting high- and low-momentum regi…",
-    "authors": "Yu-Chang Fan, Long Chen, Ming-Jiu Ni",
-    "published": "2026-10-02",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Role of surface wettability in electric-field-induced instability of water droplets",
-    "doi": "10.1063/5.0339666",
-    "url": "https://doi.org/10.1063/5.0339666",
-    "abstract": "This study experimentally investigates how surface wettability and adhesion influence the deformation and stability of water droplets in a uniform external electric field. Special focus is placed on highly hydrophobic surfaces with strong adhesion (“rose petal effect”), which may arise on functional coatings during operation. Hydrophilic silicon, fluoropolymer, a natural rose petal, and a laser-textured biphilic surface with a controlled seating spot were used as model substrates. Experiments were performed with droplets of different volumes, enabling variation of the balance between capillary and electrostatic forces. The results show that droplet deformation strongly depends on adhesion and surface microstructure. On superhydrophobic and biphilic substrates, droplets exhibit significant …",
-    "authors": "Nikita I. Smirnov, Nikolay B. Miskiv, Alexey A. Rodionov, Alexey I. Safonov et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Compressibility-induced transition in momentum-based active flow control of a co-flow jet airfoil",
-    "doi": "10.1063/5.0349190",
-    "url": "https://doi.org/10.1063/5.0349190",
-    "abstract": "Active flow control through momentum injection is an effective technique for suppressing boundary layer separation and enhancing aerodynamic performance; however, the influence of compressibility on its aerodynamic performance remains insufficiently understood. This study investigates the compressibility-induced transition in momentum-based active flow control using a co-flow jet (CFJ) airfoil over a Mach number range of 0.1–0.65, spanning incompressible, compressible subsonic, and near-transonic flow regimes. Reynolds-averaged Navier–Stokes (RANS)-based computational fluid dynamics simulations are performed by solving the RANS equations with the Spalart–Allmaras turbulence model using a validated structured O-grid mesh. The analysis examines how increasing freestream Mach number modifies …",
-    "authors": "C. M. Vigneswaran",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "turbulence"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Vortex instability induced by blade-attached vortex generators in a supersonic compressor cascade under downstream throttling",
-    "doi": "10.1063/5.0349719",
-    "url": "https://doi.org/10.1063/5.0349719",
-    "abstract": "The unsteady flow related to shockwave/boundary layer interaction is one of the key factors leading to compressor instability, so it is important to develop an effective flow control method. In this study, based on three-dimensional numerical simulation, the control mechanism of blade-attached vortex generator (BVG) on shockwave oscillation in a typical C-type supersonic cascade is systematically investigated. The results show that the BVG induced vortices (VGV) can suppress 50.8% of the separation and significantly weaken the oscillation of the shockwave; therefore, the maximum pressure ratio increases by 7.8% and reduces the total pressure loss by 8.1% at the limit stall condition. The VGV shape is closely coupled with the direction of shockwave motion. When the shockwave moves upstream,…",
-    "authors": "Tianchu Song, Zhongyi Wang, Haimeng Zhou, Meng Wang et al.",
-    "published": "2026-10-01",
-    "keywords_matched": [
-      "vortex"
-    ]
-  },
-  {
-    "journal": "Physics of Fluids",
-    "title": "Vibro-acoustic coupling and multi-path interference in shallow-water scattering of flexible shells via programmable Gaussian splatting reconstruction and isogeometric boundary element method",
-    "doi": "10.1063/5.0341774",
-    "url": "https://doi.org/10.1063/5.0341774",
-    "abstract": "This study presents an automated framework integrating Programable Gaussian Splatting Reconstruction (PGSR) with isogeometric boundary element method for simulating submerged flexible structures in shallow water. The framework generates watertight, analysis-ready surface meshes directly from multi-view imagery, achieving reconstruction accuracy with Hausdorff distance below λ/100(&amp;lt;2.47 cm at 600 Hz). A coupled formulation incorporating seabed and sea-surface reflections is established for realistic environments. Numerical validations on spherical, shark, and manta ray models show that the PGSR-reconstructed meshes maintain stable acoustic predictions across 50–600 Hz. Spectral peak density varies markedly with geometry—sparse for the sphere, isolated for the shark, and dense for the…",
-    "authors": "Yanming Xu, Chengmiao Liu, Jinsheng Xuan, Wenshuai Zhang et al.",
-    "published": "2026-10-01",
     "keywords_matched": [
       "ABL"
     ]
