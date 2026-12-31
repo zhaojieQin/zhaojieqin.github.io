@@ -576,6 +576,18 @@
     ]
   },
   {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Heat Waves Drive Synergistic Anthropogenic‐Biogenic Emissions to Exacerbate Ozone Pollution in Southeast China",
+    "doi": "10.1029/2026jd046702",
+    "url": "https://doi.org/10.1029/2026jd046702",
+    "abstract": "Abstract Extreme heatwaves, intensified by synergistic forcing from the western Pacific subtropical high and typhoons, triggered severe ozone (O 3 ) pollution episodes in Southeast China during September 2022. Combining field measurements and Weather Research and Forecasting‐Community Multiscale Air Quality modeling, this study reveals that heatwave‐O 3 pollution episodes were driven by a powerful combination of enhanced vertical transport (contributing ∼39%–61% to surface O 3 ) and intensified photochemical production (gas‐phase chemistry). While anthropogenic emissions dominated O 3 formation, their synergy with biogenic emissions substantially amplified pollution, adding 5.2 ± 1.2 ppbv to O 3 concentrations, a ∼49% increase from clean days. This synergy was primarily driven by increased…",
+    "authors": "Jiao Wang, Chenlong Wang, Yao Wang, Xiuming Wang et al.",
+    "published": "2026-12-30",
+    "keywords_matched": [
+      "weather research and forecasting"
+    ]
+  },
+  {
     "journal": "Journal of Fluid Mechanics",
     "title": "Transition to turbulence in the oscillatory boundary layer over a rough wall – ERRATUM",
     "doi": "10.1017/jfm.2026.12475",
@@ -633,6 +645,31 @@
     "published": "2026-12-29",
     "keywords_matched": [
       "WRF"
+    ]
+  },
+  {
+    "journal": "Journal of Advances in Modeling Earth Systems",
+    "title": "Issue Information",
+    "doi": "10.1029/jame.70541",
+    "url": "https://doi.org/10.1029/jame.70541",
+    "abstract": "No abstract is available for this article.",
+    "authors": "",
+    "published": "2026-12-29",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Advances in Modeling Earth Systems",
+    "title": "An Adaptive Turbulence Generation Method for Nested LES of Weather",
+    "doi": "10.1029/2026ms005879",
+    "url": "https://doi.org/10.1029/2026ms005879",
+    "abstract": "Abstract Large‐eddy simulations (LES) can be nested within km‐scale models to explicitly resolve the largest turbulent eddies in the atmospheric boundary layer. However, turbulence does not develop instantly at the nesting interface, requiring turbulence generation methods (TGMs) to facilitate the transition from smoother inflow to resolved turbulence in the LES domain. Here, we present a new TGM, termed auto‐regressive force cell perturbation method (AR‐FCPM), which applies carefully designed vertical force perturbations at the open lateral boundaries. The AR‐FCPM adapts the amplitude of the vertical force perturbation to the local inflow conditions and thus can generalize to larger domains and longer simulations, where the boundary layer characteristics at the inflow may vary spatially a…",
+    "authors": "Nicolai Krieger, Christian Kühnlein",
+    "published": "2026-12-29",
+    "keywords_matched": [
+      "turbulence",
+      "atmospheric boundary layer"
     ]
   },
   {
@@ -6103,43 +6140,6 @@
     "abstract": "This study investigates the convective behaviour of two dielectric fluids with different Prandtl numbers under microgravity, each of which is confined between two parallel electrodes at a given temperature, and subjected to internal dielectric heating. Three-dimensional direct numerical simulations reveal a rich sequence of flow regimes as the electric Rayleigh–Roberts number increases: stable hexagonal patterns, mixed hexagonal-square structures, dominant rectangular convection and time-dependent convection. We derive scaling laws for key dimensionless quantities, including energy densities, convective Reynolds number and Nusselt number, with strong agreement across two magnitudes of the control parameter. Finally, we observe a shift in the onset of convection, with the critical electric …",
     "authors": "Peter Sebastian Benedek Szabo, Kushal Nagaraj, Yousuf Ali Mohammed, Matthias Strangfeld et al.",
     "published": "2026-10-08",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Geophysical Research: Atmospheres",
-    "title": "The Association Between Rain Rates in Shallow Subtropical Marine Clouds and Marine Atmospheric Boundary Layer Circulations Observed by Synthetic Aperture Radar",
-    "doi": "10.1029/2026jd047206",
-    "url": "https://doi.org/10.1029/2026jd047206",
-    "abstract": "Abstract Extensive, coherent circulations in the marine atmospheric boundary layer (MABL) are detected and classified using an automated image processing routine applied to synthetic aperture radar (SAR) images from Sentinel‐1 over subtropical oceans at sunrise and sunset. Circulations are inferred from patterns of capillary waves detected by the SAR. Classifications include wind streaks (WS, the surface imprint of roll structures), microscale convective patches (MC), combined WS/MC, cold pools, and rain columns. Using 12‐hr Lagrangian trajectories, classified MABL states are linked to warm rain rates estimated from the Advanced Microwave Scanning Radiometer (AMSR/2) sensor and to cloud variables observed by the Moderate Resolution Imaging Spectroradiometer (MODIS) in NASA's A‐Train, to as…",
-    "authors": "Ryan Eastman, Justin E. Stopa, Ralph Foster, Doug Vandemark et al.",
-    "published": "2026-10-08",
-    "keywords_matched": [
-      "atmospheric boundary layer",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "Pysammos 1.0.0: a discrete-to-continuum transformation Python tool to analyse the rheology of granular materials",
-    "doi": "10.5194/gmd-19-9519-2026",
-    "url": "https://doi.org/10.5194/gmd-19-9519-2026",
-    "abstract": "Granular flow processes involving different interstitial fluids and coupling regimes are widespread in both natural systems (e.g., landslides, rock avalanches, river sediment transport) and industrial applications (e.g., aggregates in concrete manufacturing, powder technology, animal feed). Despite this, the behaviour of complex granular flows is not fully understood. Modelling of granular media through software packages that couple the Discrete Element Method with Computational Fluid Dynamics (DEM-CFD) enables a comprehensive description of granular small-scale mechanics through simulations of particle-particle and particle-fluid interactions at high temporal and spatial resolution. These approaches are pivotal in the development of constitutive models that represent the bulk rheology of …",
-    "authors": "Claudia Elijas-Parra, Eric C. P. Breard, John P. Morrissey, P. J. Zrelak et al.",
-    "published": "2026-10-08",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "The one-Layer Antarctic model for Dynamical Downscaling of Ice–ocean Exchanges (LADDIE) version 2.0",
-    "doi": "10.5194/gmd-19-9441-2026",
-    "url": "https://doi.org/10.5194/gmd-19-9441-2026",
-    "abstract": "Projections of Antarctic mass loss and its contribution to sea-level rise are highly sensitive to the applied ocean-driven melting. As fully coupled continental-scale ocean–ice sheet models are scarce, ice sheet models are typically run in standalone configurations, forced with parameterised sub-shelf melting. To provide a physically more detailed alternative to melt parameterisations, we here present version 2.0 of the one-Layer Antarctic model for Dynamical Downscaling of Ice–ocean Exchanges (LADDIE). LADDIE is a two-dimensional model of the upper mixed layer below ice shelves and can reproduce observed spatial patterns in sub-shelf melting. Version 2.0 has improved computational performance due to parallellisation, discretisation on an unstructured mesh, and a more stable time stepping …",
-    "authors": "Erwin Lambert, Franka Jesse, Constantijn J. Berends",
-    "published": "2026-10-07",
     "keywords_matched": [
       "ABL"
     ]
