@@ -576,6 +576,42 @@
     ]
   },
   {
+    "journal": "Energy & Environmental Science",
+    "title": "A Multifunctional Electron Transport Layer Enables Inverted Organic Solar Cells over 20% Efficiency with Enhanced Stability",
+    "doi": "10.1039/d6ee06360h",
+    "url": "https://doi.org/10.1039/d6ee06360h",
+    "abstract": "Commercialization of organic solar cells (OSCs) depends on simultaneous breakthroughs in efficiency and stability. Inverted OSCs, despite their inherent advantages in printing compatibility and operational stability, urgently call for multifunctional...",
+    "authors": "Xintong Feng, Dingding Qiu, Ailing Tang, Huijuan Bi et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Mechanisms of Extreme Precipitation Over the Pamir Plateau During Different Monsoon Stages",
+    "doi": "10.1029/2026jd047102",
+    "url": "https://doi.org/10.1029/2026jd047102",
+    "abstract": "Abstract The Pamir Plateau (hereafter PP) lies at the transition between midlatitude westerlies and the Indian Summer Monsoon (hereafter ISM), with complex topography and widespread glaciers, but its monsoon‐season extreme precipitation remains poorly understood. This study investigates extreme precipitation over the PP during the monsoon unstable stage (UMS; May and September) and the monsoon stable stage (SMS; June–August) for the period 2001–2023, using IMERG precipitation observations and ERA5 reanalysis data. The results show that moisture supplying extreme precipitation over the PP is primarily transported from the Arabian Sea along Pakistan, while during SMS an additional moisture pathway from the Bay of Bengal and the South China Sea also contributes to extreme events. Comparisons …",
+    "authors": "Wenqing Zhao, Yaoming Ma, Dianbin Cao",
+    "published": "2026-12-31",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Multifactor Controls on Supercooled Water Enrichment in Mixed‐Phase Clouds: A Quantitative Case Study Using Aircraft Observations and Machine Learning",
+    "doi": "10.1029/2026jd048810",
+    "url": "https://doi.org/10.1029/2026jd048810",
+    "abstract": "Abstract Cloud liquid water content (LWC) is a microphysical variable affecting precipitation, radiative transfer, and aircraft icing. Based on in situ aircraft observations over Anhui on 12 November 2022, combined with correlation analysis and the Generalized Additive Model combined with SHapley Additive exPlanations (GAM‐SHAP) model, this study investigated the dominant controls on LWC and their evolutionary mechanisms. In this case study, supercooled water was predominantly observed at high relative humidity (RH: 80%–95%) and with fluctuating vertical wind speeds (W). When LWC exceeded 0.9 g m −3 , cloud droplets concentrated at 8–25 μm, ice crystals ranged 60–350 μm with low number concentration, and aerosol number concentration was high at 0.5–3 μm. This study divides the mixed‐phase …",
+    "authors": "Zeyi Li, Yichen Lu, Honglei Wang, Yuanyuan Li et al.",
+    "published": "2026-12-31",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
     "journal": "Journal of Geophysical Research: Atmospheres",
     "title": "Heat Waves Drive Synergistic Anthropogenic‐Biogenic Emissions to Exacerbate Ozone Pollution in Southeast China",
     "doi": "10.1029/2026jd046702",
@@ -6104,42 +6140,6 @@
     "abstract": "Particle-resolved direct numerical simulations are employed to investigate homogeneous steady liquid–solid suspensions over an extended range of particle–fluid density ratios ( 0.05 less than or slanted equals rho Superscript asterisk Baseline less than or slanted equals 5.5 0.05 ⩽ ρ ∗ ⩽ 5.5 $0.05\\leqslant \\rho ^\\ast \\leqslant 5.5$ ). This parameter span, which includes floating ( rho Superscript asterisk Baseline less than 1 ρ ∗ &lt; 1 $\\rho ^\\ast \\lt 1$ ), nearly neutrally buoyant ( rho Superscript asterisk Baseline almost equals 1 ρ ∗ ≈ 1 $\\rho ^\\ast \\approx 1$ ) and settling ( rho Superscript asterisk Baseline greater than 1 ρ ∗ &gt; 1 $\\rho ^\\ast \\gt 1$ ) regimes, enables a systematic assessment of deviations from kinetic theory for granular flows (KTGF). We show that the Richardson–Z…",
     "authors": "Yuwen Cheng, Xiaolong Yin, Guodong Liu",
     "published": "2026-10-09",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Geoscientific Model Development",
-    "title": "Adaptive observation weighting in TCKF1D-Var for  ground-based multi-sensor thermodynamic retrievals  prior to nocturnal heavy precipitation over China",
-    "doi": "10.5194/gmd-19-9555-2026",
-    "url": "https://doi.org/10.5194/gmd-19-9555-2026",
-    "abstract": "Ground-based microwave radiometers (GMWRs) and Mie–Raman lidars (MRLs) provide valuable thermodynamic observations for atmospheric profiling, but conventional variational retrieval frameworks typically rely on static observation weighting assumptions that may not adequately represent varying observation quality under precipitation conditions. To address this limitation, an adaptive observation weighting framework based on the Thermodynamic-Constrained Kalman Filter 1D-Var framework (TCKF1D-Var) is developed and evaluated using 107 nocturnal heavy-precipitation cases. The proposed method dynamically estimates the relative contribution of individual observations during the retrieval process and is applied to GMWR, MRL, and GMWR–MRL synergistic retrievals. Retrieval performance is assessed ag…",
-    "authors": "Qi Zhang, Tianmeng Chen, Jianping Guo, Bin Deng et al.",
-    "published": "2026-10-09",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "The −bold 5 divided by bold 3\n                    <mml:math xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:mnf=\"http://cambridge.org/core/manifest\" xmlns:cup=\"http://contentservices.cambridge.org\" xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:m=\"http://cambridge.org/core/metadata\" xmlns:core=\"http://cambridge.org/core\" xmlns:c=\"http://cambridge.org/core/content\">\n                      <mml:mn mathvariant=\"bold\">5</mml:mn>\n                      <mml:mrow>\n                        <mml:mo>/</mml:mo>\n                      </mml:mrow>\n                      <mml:mn mathvariant=\"bold\">3</mml:mn>\n                    </mml:math>\n                    $\\boldsymbol{5/3}$\n power law for energy spectra in the near and intermediate wake of a circular cylinder",
-    "doi": "10.1017/jfm.2026.12087",
-    "url": "https://doi.org/10.1017/jfm.2026.12087",
-    "abstract": "We investigate the occurrence and interpretation of an approximate negative 5 divided by 3 − 5 / 3 $-5/3$ power law in one-dimensional velocity spectra in the wake of a circular cylinder using three-component hot-wire measurements in the mean-shear plane at x divided by d equals 10 x / d = 10 $x/d=10$ , 20 and 40 over Reynolds number italic Re Subscript d Baseline equals 2500 Re d = 2500 $ \\textit{Re}_d=2500$ –15 000, based on the free-stream velocity upper U Subscript normal infinity U ∞ $U_\\infty$ and the cylinder diameter d d $d$ . At italic Re Subscript d Baseline equals 15 000 Re d = 15 000 $ \\textit{Re}_d=15\\,000$ and x divided by d equals 20 x / d = 20 $x/d=20$ , the spectra phi Subscript v ϕ v $\\phi _v$ and phi Subscript w ϕ w $\\phi _w$ , associated with the lateral and spanwise ve…",
-    "authors": "Chao Huang, Luminita Danaila, R.A. Antonia, Tongming Zhou et al.",
-    "published": "2026-10-08",
-    "keywords_matched": [
-      "wake"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Convection in a fluid layer driven by internal dielectric heating",
-    "doi": "10.1017/jfm.2026.12105",
-    "url": "https://doi.org/10.1017/jfm.2026.12105",
-    "abstract": "This study investigates the convective behaviour of two dielectric fluids with different Prandtl numbers under microgravity, each of which is confined between two parallel electrodes at a given temperature, and subjected to internal dielectric heating. Three-dimensional direct numerical simulations reveal a rich sequence of flow regimes as the electric Rayleigh–Roberts number increases: stable hexagonal patterns, mixed hexagonal-square structures, dominant rectangular convection and time-dependent convection. We derive scaling laws for key dimensionless quantities, including energy densities, convective Reynolds number and Nusselt number, with strong agreement across two magnitudes of the control parameter. Finally, we observe a shift in the onset of convection, with the critical electric …",
-    "authors": "Peter Sebastian Benedek Szabo, Kushal Nagaraj, Yousuf Ali Mohammed, Matthias Strangfeld et al.",
-    "published": "2026-10-08",
     "keywords_matched": [
       "ABL"
     ]
