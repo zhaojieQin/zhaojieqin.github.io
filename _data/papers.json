@@ -589,6 +589,30 @@
   },
   {
     "journal": "Journal of Geophysical Research: Atmospheres",
+    "title": "Aircraft Icing in a Mixed‐Phase Cloud Over the Southern North China Plain: In Situ Observations and Interpretable Machine Learning Diagnostics of Supercooled Liquid Water",
+    "doi": "10.1029/2026jd048271",
+    "url": "https://doi.org/10.1029/2026jd048271",
+    "abstract": "Abstract Supercooled liquid water content (LWC) in mixed‐phase clouds is the primary cause of aircraft icing, threatening aviation safety. We present in situ aircraft observations of a mixed‐phase cloud over the southern North China Plain on 10 December 2018, where severe icing occurred. Using a machine learning framework, we analyze the vertical distribution of supercooled LWC and its associations with meteorological and microphysical variables to identify factors governing icing severity. The cloud contained substantial LWC (1,676–3,659 m), with a maximum of 0.62 ± 0.11 g/m 3 near 3,600 m. Icing was first noted visually by the crew at 3,571 m, a maximum residual ice thickness of 16.2 cm was measured on the airframe after landing, providing qualitative evidence that severe icing occurred …",
+    "authors": "Honglei Wang, Zeyi Li, Yichen Lu, Chong Peng et al.",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Energy & Environmental Science",
+    "title": "Overcoming Catholyte Instability to Enable Operation of All-Solid-State Sodium-Sulfur Batteries Under Practical Conditions",
+    "doi": "10.1039/d6ee08249a",
+    "url": "https://doi.org/10.1039/d6ee08249a",
+    "abstract": "All-solid-state sodium-sulfur batteries (ASSNSBs) combine the global abundance of sulfur and sodium with the energy density and safety benefits of solid-state electrolytes (SSEs). However, few Na-SSEs have sufficient conductivity or...",
+    "authors": "Gordon Jarrold, Arumugam Manthiram",
+    "published": "2027-01-01",
+    "keywords_matched": [
+      "ABL"
+    ]
+  },
+  {
+    "journal": "Journal of Geophysical Research: Atmospheres",
     "title": "Mechanisms of Extreme Precipitation Over the Pamir Plateau During Different Monsoon Stages",
     "doi": "10.1029/2026jd047102",
     "url": "https://doi.org/10.1029/2026jd047102",
@@ -6117,30 +6141,6 @@
     "published": "2026-10-10",
     "keywords_matched": [
       "turbulence",
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Flow mode transition and heat transport in confined liquid-metal convection",
-    "doi": "10.1017/jfm.2026.12102",
-    "url": "https://doi.org/10.1017/jfm.2026.12102",
-    "abstract": "We present a comprehensive experimental investigation on flow mode transition and heat transport in confined liquid metal convection at a Prandtl number of italic probability equals 0.029 Pr = 0.029 $ \\textit{Pr} = 0.029$ , using cylindrical convection cells with aspect ratios upper Gamma equals 1 Γ = 1 $\\varGamma = 1$ , 1 divided by 2 1 / 2 $1/2$ and 1 divided by 3 1 / 3 $1/3$ . Whenever comparable data are available, the present low- italic probability Pr $ \\textit{Pr}$ results are compared with previous measurements in moderate- italic probability Pr $ \\textit{Pr}$ water convection (Xi &amp; Xia, Phys. Fluids vol. 20, 2008, p. 055104; Weiss &amp; Ahlers, J. Fluid Mech. vol. 676, 2011, pp. 5–40). It is found that the single-roll mode (SRM) dominates in the upper Gamma equals 1 Γ = 1 $\\va…",
-    "authors": "Lei Ren, Yi-Chao Xie",
-    "published": "2026-10-10",
-    "keywords_matched": [
-      "ABL"
-    ]
-  },
-  {
-    "journal": "Journal of Fluid Mechanics",
-    "title": "Particle-resolved direct numerical simulations on particle–fluid density ratio effects in liquid–solid suspensions",
-    "doi": "10.1017/jfm.2026.12079",
-    "url": "https://doi.org/10.1017/jfm.2026.12079",
-    "abstract": "Particle-resolved direct numerical simulations are employed to investigate homogeneous steady liquid–solid suspensions over an extended range of particle–fluid density ratios ( 0.05 less than or slanted equals rho Superscript asterisk Baseline less than or slanted equals 5.5 0.05 ⩽ ρ ∗ ⩽ 5.5 $0.05\\leqslant \\rho ^\\ast \\leqslant 5.5$ ). This parameter span, which includes floating ( rho Superscript asterisk Baseline less than 1 ρ ∗ &lt; 1 $\\rho ^\\ast \\lt 1$ ), nearly neutrally buoyant ( rho Superscript asterisk Baseline almost equals 1 ρ ∗ ≈ 1 $\\rho ^\\ast \\approx 1$ ) and settling ( rho Superscript asterisk Baseline greater than 1 ρ ∗ &gt; 1 $\\rho ^\\ast \\gt 1$ ) regimes, enables a systematic assessment of deviations from kinetic theory for granular flows (KTGF). We show that the Richardson–Z…",
-    "authors": "Yuwen Cheng, Xiaolong Yin, Guodong Liu",
-    "published": "2026-10-09",
-    "keywords_matched": [
       "ABL"
     ]
   }
